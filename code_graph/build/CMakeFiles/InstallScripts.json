@@ -1,0 +1,10 @@
+{
+	"InstallScripts" : 
+	[
+		"/home/sam/C_projects/code_graph/build/cmake_install.cmake",
+		"/home/sam/C_projects/code_graph/build/_deps/mgclient/cmake_install.cmake",
+		"/home/sam/C_projects/code_graph/build/_deps/mgclient/src/cmake_install.cmake",
+		"/home/sam/C_projects/code_graph/build/_deps/mgclient/mgclient_cpp/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

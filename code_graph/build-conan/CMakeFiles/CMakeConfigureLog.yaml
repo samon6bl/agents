@@ -1,0 +1,3505 @@
+
+---
+events:
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/home/sam/cmake-linux-x86/share/cmake-4.3/Modules/CMakeDetermineSystem.cmake:12 (find_program)"
+      - "CMakeLists.txt:3 (project)"
+    mode: "program"
+    variable: "CMAKE_UNAME"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "uname"
+    candidate_directories:
+      - "/home/sam/.elan/bin/"
+      - "/home/sam/flutter/bin/"
+      - "/home/linuxbrew/.linuxbrew/opt/dotnet@9/bin/"
+      - "/home/sam/.local/bin/"
+      - "/home/sam/.codex/tmp/arg0/codex-arg0ac0Dqp/"
+      - "/home/sam/.nvm/versions/node/v24.14.0/lib/node_modules/@openai/codex/node_modules/@openai/codex-linux-x64/vendor/x86_64-unknown-linux-musl/path/"
+      - "/opt/cling_2020-11-05_ROOT-ubuntu2004/bin/"
+      - "/home/sam/.bun/bin/"
+      - "/usr/local/cuda/bin/"
+      - "/home/sam/.openfang/bin/"
+      - "/home/linuxbrew/.linuxbrew/bin/"
+      - "/home/linuxbrew/.linuxbrew/sbin/"
+      - "/home/sam/miniconda3/bin/"
+      - "/home/sam/miniconda3/condabin/"
+      - "/home/sam/.nvm/versions/node/v24.14.0/bin/"
+      - "/home/sam/.juliaup/bin/"
+      - "/usr/local/sbin/"
+      - "/usr/local/bin/"
+      - "/usr/sbin/"
+      - "/usr/bin/"
+      - "/sbin/"
+      - "/bin/"
+      - "/usr/games/"
+      - "/usr/local/games/"
+      - "/snap/bin/"
+      - "/home/sam/.dotnet/tools/"
+      - "/home/sam/cmake-linux-x86/bin/"
+      - "/home/sam/Android/Sdk/emulator/"
+      - "/home/sam/Android/Sdk/platform-tools/"
+      - "/home/sam/Android/Sdk/cmdline-tools/latest/bin/"
+    searched_directories:
+      - "/home/sam/.elan/bin/uname"
+      - "/home/sam/flutter/bin/uname"
+      - "/home/linuxbrew/.linuxbrew/opt/dotnet@9/bin/uname"
+      - "/home/sam/.local/bin/uname"
+      - "/home/sam/.codex/tmp/arg0/codex-arg0ac0Dqp/uname"
+      - "/home/sam/.nvm/versions/node/v24.14.0/lib/node_modules/@openai/codex/node_modules/@openai/codex-linux-x64/vendor/x86_64-unknown-linux-musl/path/uname"
+      - "/opt/cling_2020-11-05_ROOT-ubuntu2004/bin/uname"
+      - "/home/sam/.bun/bin/uname"
+      - "/usr/local/cuda/bin/uname"
+      - "/home/sam/.openfang/bin/uname"
+      - "/home/linuxbrew/.linuxbrew/bin/uname"
+      - "/home/linuxbrew/.linuxbrew/sbin/uname"
+      - "/home/sam/miniconda3/bin/uname"
+      - "/home/sam/miniconda3/condabin/uname"
+      - "/home/sam/.nvm/versions/node/v24.14.0/bin/uname"
+      - "/home/sam/.juliaup/bin/uname"
+      - "/usr/local/sbin/uname"
+      - "/usr/local/bin/uname"
+      - "/usr/sbin/uname"
+    found: "/usr/bin/uname"
+    search_context:
+      ENV{PATH}:
+        - "/home/sam/.elan/bin"
+        - "/home/sam/flutter/bin"
+        - "/home/linuxbrew/.linuxbrew/opt/dotnet@9/bin"
+        - "/home/sam/.local/bin"
+        - "/home/sam/.codex/tmp/arg0/codex-arg0ac0Dqp"
+        - "/home/sam/.nvm/versions/node/v24.14.0/lib/node_modules/@openai/codex/node_modules/@openai/codex-linux-x64/vendor/x86_64-unknown-linux-musl/path"
+        - "/opt/cling_2020-11-05_ROOT-ubuntu2004/bin"
+        - "/home/sam/.bun/bin"
+        - "/home/sam/flutter/bin"
+        - "/usr/local/cuda/bin"
+        - "/home/sam/.openfang/bin"
+        - "/home/linuxbrew/.linuxbrew/bin"
+        - "/home/linuxbrew/.linuxbrew/sbin"
+        - "/opt/cling_2020-11-05_ROOT-ubuntu2004/bin"
+        - "/home/sam/.bun/bin"
+        - "/home/sam/miniconda3/bin"
+        - "/home/sam/miniconda3/condabin"
+        - "/home/sam/flutter/bin"
+        - "/usr/local/cuda/bin"
+        - "/home/sam/.openfang/bin"
+        - "/home/linuxbrew/.linuxbrew/bin"
+        - "/home/linuxbrew/.linuxbrew/sbin"
+        - "/home/sam/.nvm/versions/node/v24.14.0/bin"
+        - "/home/sam/.juliaup/bin"
+        - "/home/sam/.elan/bin"
+        - "/home/sam/flutter/bin"
+        - "/home/linuxbrew/.linuxbrew/opt/dotnet@9/bin"
+        - "/home/sam/.local/bin"
+        - "/usr/local/sbin"
+        - "/usr/local/bin"
+        - "/usr/sbin"
+        - "/usr/bin"
+        - "/sbin"
+        - "/bin"
+        - "/usr/games"
+        - "/usr/local/games"
+        - "/snap/bin"
+        - "/snap/bin"
+        - "/home/sam/.dotnet/tools"
+        - "/home/sam/.local/bin"
+        - "/home/sam/.local/bin"
+        - "/home/sam/cmake-linux-x86/bin"
+        - "/home/sam/Android/Sdk/emulator"
+        - "/home/sam/Android/Sdk/platform-tools"
+        - "/home/sam/Android/Sdk/cmdline-tools/latest/bin"
+        - "/home/sam/.local/bin"
+        - "/home/sam/cmake-linux-x86/bin"
+        - "/home/sam/Android/Sdk/emulator"
+        - "/home/sam/Android/Sdk/platform-tools"
+        - "/home/sam/Android/Sdk/cmdline-tools/latest/bin"
+        - "/home/sam/.local/bin"
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/home/sam/cmake-linux-x86/share/cmake-4.3/Modules/CMakeDetermineSystem.cmake:212 (message)"
+      - "CMakeLists.txt:3 (project)"
+    message: |
+      The system is: Linux - 6.17.0-14-generic - x86_64
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/home/sam/cmake-linux-x86/share/cmake-4.3/Modules/CMakeUnixFindMake.cmake:5 (find_program)"
+      - "CMakeLists.txt:3 (project)"
+    mode: "program"
+    variable: "CMAKE_MAKE_PROGRAM"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "gmake"
+      - "make"
+      - "smake"
+    candidate_directories:
+      - "/home/sam/C_projects/code_graph/build-conan/bin/"
+      - "/home/sam/C_projects/code_graph/build-conan/sbin/"
+      - "/home/sam/C_projects/code_graph/build-conan/"
+      - "/home/sam/C_projects/code_graph/.conan2/p/opensbaa576ceaa566/p/lib/cmake/bin/"
+      - "/home/sam/C_projects/code_graph/.conan2/p/opensbaa576ceaa566/p/lib/cmake/sbin/"
+      - "/home/sam/C_projects/code_graph/.conan2/p/opensbaa576ceaa566/p/lib/cmake/"
+      - "/home/sam/.elan/bin/"
+      - "/home/sam/flutter/bin/"
+      - "/home/linuxbrew/.linuxbrew/opt/dotnet@9/bin/"
+      - "/home/sam/.local/bin/"
+      - "/home/sam/.codex/tmp/arg0/codex-arg0ac0Dqp/"
+      - "/home/sam/.nvm/versions/node/v24.14.0/lib/node_modules/@openai/codex/node_modules/@openai/codex-linux-x64/vendor/x86_64-unknown-linux-musl/path/"
+      - "/opt/cling_2020-11-05_ROOT-ubuntu2004/bin/"
+      - "/home/sam/.bun/bin/"
+      - "/usr/local/cuda/bin/"
+      - "/home/sam/.openfang/bin/"
+      - "/home/linuxbrew/.linuxbrew/bin/"
+      - "/home/linuxbrew/.linuxbrew/sbin/"
+      - "/home/sam/miniconda3/bin/"
+      - "/home/sam/miniconda3/condabin/"
+      - "/home/sam/.nvm/versions/node/v24.14.0/bin/"
+      - "/home/sam/.juliaup/bin/"
+      - "/usr/local/sbin/"
+      - "/usr/local/bin/"
+      - "/usr/sbin/"
+      - "/usr/bin/"
+      - "/sbin/"
+      - "/bin/"
+      - "/usr/games/"
+      - "/usr/local/games/"
+      - "/snap/bin/"
+      - "/home/sam/.dotnet/tools/"
+      - "/home/sam/cmake-linux-x86/bin/"
+      - "/home/sam/Android/Sdk/emulator/"
+      - "/home/sam/Android/Sdk/platform-tools/"
+      - "/home/sam/Android/Sdk/cmdline-tools/latest/bin/"
+    searched_directories:
+      - "/home/sam/C_projects/code_graph/build-conan/bin/gmake"
+      - "/home/sam/C_projects/code_graph/build-conan/sbin/gmake"
+      - "/home/sam/C_projects/code_graph/build-conan/gmake"
+      - "/home/sam/C_projects/code_graph/.conan2/p/opensbaa576ceaa566/p/lib/cmake/bin/gmake"
+      - "/home/sam/C_projects/code_graph/.conan2/p/opensbaa576ceaa566/p/lib/cmake/sbin/gmake"
+      - "/home/sam/C_projects/code_graph/.conan2/p/opensbaa576ceaa566/p/lib/cmake/gmake"
+      - "/home/sam/.elan/bin/gmake"
+      - "/home/sam/flutter/bin/gmake"
+      - "/home/linuxbrew/.linuxbrew/opt/dotnet@9/bin/gmake"
+      - "/home/sam/.local/bin/gmake"
+      - "/home/sam/.codex/tmp/arg0/codex-arg0ac0Dqp/gmake"
+      - "/home/sam/.nvm/versions/node/v24.14.0/lib/node_modules/@openai/codex/node_modules/@openai/codex-linux-x64/vendor/x86_64-unknown-linux-musl/path/gmake"
+      - "/opt/cling_2020-11-05_ROOT-ubuntu2004/bin/gmake"
+      - "/home/sam/.bun/bin/gmake"
+      - "/usr/local/cuda/bin/gmake"
+      - "/home/sam/.openfang/bin/gmake"
+      - "/home/linuxbrew/.linuxbrew/bin/gmake"
+      - "/home/linuxbrew/.linuxbrew/sbin/gmake"
+      - "/home/sam/miniconda3/bin/gmake"
+      - "/home/sam/miniconda3/condabin/gmake"
+      - "/home/sam/.nvm/versions/node/v24.14.0/bin/gmake"
+      - "/home/sam/.juliaup/bin/gmake"
+      - "/usr/local/sbin/gmake"
+      - "/usr/local/bin/gmake"
+      - "/usr/sbin/gmake"
+    found: "/usr/bin/gmake"
+    search_context:
+      CMAKE_PREFIX_PATH:
+        - "/home/sam/C_projects/code_graph/build-conan"
+        - "/home/sam/C_projects/code_graph/.conan2/p/opensbaa576ceaa566/p/lib/cmake"
+      ENV{PATH}:
+        - "/home/sam/.elan/bin"
+        - "/home/sam/flutter/bin"
+        - "/home/linuxbrew/.linuxbrew/opt/dotnet@9/bin"
+        - "/home/sam/.local/bin"
+        - "/home/sam/.codex/tmp/arg0/codex-arg0ac0Dqp"
+        - "/home/sam/.nvm/versions/node/v24.14.0/lib/node_modules/@openai/codex/node_modules/@openai/codex-linux-x64/vendor/x86_64-unknown-linux-musl/path"
+        - "/opt/cling_2020-11-05_ROOT-ubuntu2004/bin"
+        - "/home/sam/.bun/bin"
+        - "/home/sam/flutter/bin"
+        - "/usr/local/cuda/bin"
+        - "/home/sam/.openfang/bin"
+        - "/home/linuxbrew/.linuxbrew/bin"
+        - "/home/linuxbrew/.linuxbrew/sbin"
+        - "/opt/cling_2020-11-05_ROOT-ubuntu2004/bin"
+        - "/home/sam/.bun/bin"
+        - "/home/sam/miniconda3/bin"
+        - "/home/sam/miniconda3/condabin"
+        - "/home/sam/flutter/bin"
+        - "/usr/local/cuda/bin"
+        - "/home/sam/.openfang/bin"
+        - "/home/linuxbrew/.linuxbrew/bin"
+        - "/home/linuxbrew/.linuxbrew/sbin"
+        - "/home/sam/.nvm/versions/node/v24.14.0/bin"
+        - "/home/sam/.juliaup/bin"
+        - "/home/sam/.elan/bin"
+        - "/home/sam/flutter/bin"
+        - "/home/linuxbrew/.linuxbrew/opt/dotnet@9/bin"
+        - "/home/sam/.local/bin"
+        - "/usr/local/sbin"
+        - "/usr/local/bin"
+        - "/usr/sbin"
+        - "/usr/bin"
+        - "/sbin"
+        - "/bin"
+        - "/usr/games"
+        - "/usr/local/games"
+        - "/snap/bin"
+        - "/snap/bin"
+        - "/home/sam/.dotnet/tools"
+        - "/home/sam/.local/bin"
+        - "/home/sam/.local/bin"
+        - "/home/sam/cmake-linux-x86/bin"
+        - "/home/sam/Android/Sdk/emulator"
+        - "/home/sam/Android/Sdk/platform-tools"
+        - "/home/sam/Android/Sdk/cmdline-tools/latest/bin"
+        - "/home/sam/.local/bin"
+        - "/home/sam/cmake-linux-x86/bin"
+        - "/home/sam/Android/Sdk/emulator"
+        - "/home/sam/Android/Sdk/platform-tools"
+        - "/home/sam/Android/Sdk/cmdline-tools/latest/bin"
+        - "/home/sam/.local/bin"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/home/sam/cmake-linux-x86/share/cmake-4.3/Modules/CMakeDetermineCompiler.cmake:73 (find_program)"
+      - "/home/sam/cmake-linux-x86/share/cmake-4.3/Modules/CMakeDetermineCXXCompiler.cmake:69 (_cmake_find_compiler)"
+      - "CMakeLists.txt:3 (project)"
+    mode: "program"
+    variable: "CMAKE_CXX_COMPILER"
+    description: "CXX compiler"
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "c++"
+      - "CC"
+      - "g++"
+      - "aCC"
+      - "cl"
+      - "bcc"
+      - "xlC"
+      - "icpx"
+      - "icx"
+      - "clang++"
+    candidate_directories:
+      - "/home/sam/C_projects/code_graph/build-conan/bin/"
+      - "/home/sam/C_projects/code_graph/build-conan/sbin/"
+      - "/home/sam/C_projects/code_graph/build-conan/"
+      - "/home/sam/C_projects/code_graph/.conan2/p/opensbaa576ceaa566/p/lib/cmake/bin/"
+      - "/home/sam/C_projects/code_graph/.conan2/p/opensbaa576ceaa566/p/lib/cmake/sbin/"
+      - "/home/sam/C_projects/code_graph/.conan2/p/opensbaa576ceaa566/p/lib/cmake/"
+      - "/home/sam/.elan/bin/"
+      - "/home/sam/flutter/bin/"
+      - "/home/linuxbrew/.linuxbrew/opt/dotnet@9/bin/"
+      - "/home/sam/.local/bin/"
+      - "/home/sam/.codex/tmp/arg0/codex-arg0ac0Dqp/"
+      - "/home/sam/.nvm/versions/node/v24.14.0/lib/node_modules/@openai/codex/node_modules/@openai/codex-linux-x64/vendor/x86_64-unknown-linux-musl/path/"
+      - "/opt/cling_2020-11-05_ROOT-ubuntu2004/bin/"
+      - "/home/sam/.bun/bin/"
+      - "/usr/local/cuda/bin/"
+      - "/home/sam/.openfang/bin/"
+      - "/home/linuxbrew/.linuxbrew/bin/"
+      - "/home/linuxbrew/.linuxbrew/sbin/"
+      - "/home/sam/miniconda3/bin/"
+      - "/home/sam/miniconda3/condabin/"
+      - "/home/sam/.nvm/versions/node/v24.14.0/bin/"
+      - "/home/sam/.juliaup/bin/"
+      - "/usr/local/sbin/"
+      - "/usr/local/bin/"
+      - "/usr/sbin/"
+      - "/usr/bin/"
+      - "/sbin/"
+      - "/bin/"
+      - "/usr/games/"
+      - "/usr/local/games/"
+      - "/snap/bin/"
+      - "/home/sam/.dotnet/tools/"
+      - "/home/sam/cmake-linux-x86/bin/"
+      - "/home/sam/Android/Sdk/emulator/"
+      - "/home/sam/Android/Sdk/platform-tools/"
+      - "/home/sam/Android/Sdk/cmdline-tools/latest/bin/"
+    searched_directories:
+      - "/home/sam/C_projects/code_graph/build-conan/bin/c++"
+      - "/home/sam/C_projects/code_graph/build-conan/sbin/c++"
+      - "/home/sam/C_projects/code_graph/build-conan/c++"
+      - "/home/sam/C_projects/code_graph/.conan2/p/opensbaa576ceaa566/p/lib/cmake/bin/c++"
+      - "/home/sam/C_projects/code_graph/.conan2/p/opensbaa576ceaa566/p/lib/cmake/sbin/c++"
+      - "/home/sam/C_projects/code_graph/.conan2/p/opensbaa576ceaa566/p/lib/cmake/c++"
+      - "/home/sam/.elan/bin/c++"
+      - "/home/sam/flutter/bin/c++"
+      - "/home/linuxbrew/.linuxbrew/opt/dotnet@9/bin/c++"
+      - "/home/sam/.local/bin/c++"
+      - "/home/sam/.codex/tmp/arg0/codex-arg0ac0Dqp/c++"
+      - "/home/sam/.nvm/versions/node/v24.14.0/lib/node_modules/@openai/codex/node_modules/@openai/codex-linux-x64/vendor/x86_64-unknown-linux-musl/path/c++"
+      - "/opt/cling_2020-11-05_ROOT-ubuntu2004/bin/c++"
+      - "/home/sam/.bun/bin/c++"
+      - "/usr/local/cuda/bin/c++"
+      - "/home/sam/.openfang/bin/c++"
+      - "/home/linuxbrew/.linuxbrew/bin/c++"
+      - "/home/linuxbrew/.linuxbrew/sbin/c++"
+      - "/home/sam/miniconda3/bin/c++"
+      - "/home/sam/miniconda3/condabin/c++"
+      - "/home/sam/.nvm/versions/node/v24.14.0/bin/c++"
+      - "/home/sam/.juliaup/bin/c++"
+      - "/usr/local/sbin/c++"
+      - "/usr/local/bin/c++"
+      - "/usr/sbin/c++"
+    found: "/usr/bin/c++"
+    search_context:
+      CMAKE_PREFIX_PATH:
+        - "/home/sam/C_projects/code_graph/build-conan"
+        - "/home/sam/C_projects/code_graph/.conan2/p/opensbaa576ceaa566/p/lib/cmake"
+      ENV{PATH}:
+        - "/home/sam/.elan/bin"
+        - "/home/sam/flutter/bin"
+        - "/home/linuxbrew/.linuxbrew/opt/dotnet@9/bin"
+        - "/home/sam/.local/bin"
+        - "/home/sam/.codex/tmp/arg0/codex-arg0ac0Dqp"
+        - "/home/sam/.nvm/versions/node/v24.14.0/lib/node_modules/@openai/codex/node_modules/@openai/codex-linux-x64/vendor/x86_64-unknown-linux-musl/path"
+        - "/opt/cling_2020-11-05_ROOT-ubuntu2004/bin"
+        - "/home/sam/.bun/bin"
+        - "/home/sam/flutter/bin"
+        - "/usr/local/cuda/bin"
+        - "/home/sam/.openfang/bin"
+        - "/home/linuxbrew/.linuxbrew/bin"
+        - "/home/linuxbrew/.linuxbrew/sbin"
+        - "/opt/cling_2020-11-05_ROOT-ubuntu2004/bin"
+        - "/home/sam/.bun/bin"
+        - "/home/sam/miniconda3/bin"
+        - "/home/sam/miniconda3/condabin"
+        - "/home/sam/flutter/bin"
+        - "/usr/local/cuda/bin"
+        - "/home/sam/.openfang/bin"
+        - "/home/linuxbrew/.linuxbrew/bin"
+        - "/home/linuxbrew/.linuxbrew/sbin"
+        - "/home/sam/.nvm/versions/node/v24.14.0/bin"
+        - "/home/sam/.juliaup/bin"
+        - "/home/sam/.elan/bin"
+        - "/home/sam/flutter/bin"
+        - "/home/linuxbrew/.linuxbrew/opt/dotnet@9/bin"
+        - "/home/sam/.local/bin"
+        - "/usr/local/sbin"
+        - "/usr/local/bin"
+        - "/usr/sbin"
+        - "/usr/bin"
+        - "/sbin"
+        - "/bin"
+        - "/usr/games"
+        - "/usr/local/games"
+        - "/snap/bin"
+        - "/snap/bin"
+        - "/home/sam/.dotnet/tools"
+        - "/home/sam/.local/bin"
+        - "/home/sam/.local/bin"
+        - "/home/sam/cmake-linux-x86/bin"
+        - "/home/sam/Android/Sdk/emulator"
+        - "/home/sam/Android/Sdk/platform-tools"
+        - "/home/sam/Android/Sdk/cmdline-tools/latest/bin"
+        - "/home/sam/.local/bin"
+        - "/home/sam/cmake-linux-x86/bin"
+        - "/home/sam/Android/Sdk/emulator"
+        - "/home/sam/Android/Sdk/platform-tools"
+        - "/home/sam/Android/Sdk/cmdline-tools/latest/bin"
+        - "/home/sam/.local/bin"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/home/sam/cmake-linux-x86/share/cmake-4.3/Modules/CMakeDetermineCompilerId.cmake:468 (find_file)"
+      - "/home/sam/cmake-linux-x86/share/cmake-4.3/Modules/CMakeDetermineCompilerId.cmake:506 (CMAKE_DETERMINE_COMPILER_ID_WRITE)"
+      - "/home/sam/cmake-linux-x86/share/cmake-4.3/Modules/CMakeDetermineCompilerId.cmake:8 (CMAKE_DETERMINE_COMPILER_ID_BUILD)"
+      - "/home/sam/cmake-linux-x86/share/cmake-4.3/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "/home/sam/cmake-linux-x86/share/cmake-4.3/Modules/CMakeDetermineCXXCompiler.cmake:125 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:3 (project)"
+    mode: "file"
+    variable: "src_in"
+    description: "Path to a file."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "CMakeCXXCompilerId.cpp.in"
+    candidate_directories:
+      - "/home/sam/cmake-linux-x86/share/cmake-4.3/Modules/"
+      - "/home/sam/C_projects/code_graph/build-conan/"
+      - "/home/sam/C_projects/code_graph/.conan2/p/opensbaa576ceaa566/p/lib/cmake/"
+    found: "/home/sam/cmake-linux-x86/share/cmake-4.3/Modules/CMakeCXXCompilerId.cpp.in"
+    search_context:
+      CMAKE_INCLUDE_PATH:
+        - "/home/sam/C_projects/code_graph/.conan2/p/mgcli1c6bc55526db9/p/include"
+        - "/home/sam/C_projects/code_graph/.conan2/p/opensbaa576ceaa566/p/include"
+        - "/home/sam/C_projects/code_graph/.conan2/p/zlib76e00a316e585/p/include"
+        - "/home/sam/C_projects/code_graph/.conan2/p/nlohmd014ef7748f4b/p/include"
+      CMAKE_PREFIX_PATH:
+        - "/home/sam/C_projects/code_graph/build-conan"
+        - "/home/sam/C_projects/code_graph/.conan2/p/opensbaa576ceaa566/p/lib/cmake"
+      ENV{PATH}:
+        - "/home/sam/.elan/bin"
+        - "/home/sam/flutter/bin"
+        - "/home/linuxbrew/.linuxbrew/opt/dotnet@9/bin"
+        - "/home/sam/.local/bin"
+        - "/home/sam/.codex/tmp/arg0/codex-arg0ac0Dqp"
+        - "/home/sam/.nvm/versions/node/v24.14.0/lib/node_modules/@openai/codex/node_modules/@openai/codex-linux-x64/vendor/x86_64-unknown-linux-musl/path"
+        - "/opt/cling_2020-11-05_ROOT-ubuntu2004/bin"
+        - "/home/sam/.bun/bin"
+        - "/home/sam/flutter/bin"
+        - "/usr/local/cuda/bin"
+        - "/home/sam/.openfang/bin"
+        - "/home/linuxbrew/.linuxbrew/bin"
+        - "/home/linuxbrew/.linuxbrew/sbin"
+        - "/opt/cling_2020-11-05_ROOT-ubuntu2004/bin"
+        - "/home/sam/.bun/bin"
+        - "/home/sam/miniconda3/bin"
+        - "/home/sam/miniconda3/condabin"
+        - "/home/sam/flutter/bin"
+        - "/usr/local/cuda/bin"
+        - "/home/sam/.openfang/bin"
+        - "/home/linuxbrew/.linuxbrew/bin"
+        - "/home/linuxbrew/.linuxbrew/sbin"
+        - "/home/sam/.nvm/versions/node/v24.14.0/bin"
+        - "/home/sam/.juliaup/bin"
+        - "/home/sam/.elan/bin"
+        - "/home/sam/flutter/bin"
+        - "/home/linuxbrew/.linuxbrew/opt/dotnet@9/bin"
+        - "/home/sam/.local/bin"
+        - "/usr/local/sbin"
+        - "/usr/local/bin"
+        - "/usr/sbin"
+        - "/usr/bin"
+        - "/sbin"
+        - "/bin"
+        - "/usr/games"
+        - "/usr/local/games"
+        - "/snap/bin"
+        - "/snap/bin"
+        - "/home/sam/.dotnet/tools"
+        - "/home/sam/.local/bin"
+        - "/home/sam/.local/bin"
+        - "/home/sam/cmake-linux-x86/bin"
+        - "/home/sam/Android/Sdk/emulator"
+        - "/home/sam/Android/Sdk/platform-tools"
+        - "/home/sam/Android/Sdk/cmdline-tools/latest/bin"
+        - "/home/sam/.local/bin"
+        - "/home/sam/cmake-linux-x86/bin"
+        - "/home/sam/Android/Sdk/emulator"
+        - "/home/sam/Android/Sdk/platform-tools"
+        - "/home/sam/Android/Sdk/cmdline-tools/latest/bin"
+        - "/home/sam/.local/bin"
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/home/sam/cmake-linux-x86/share/cmake-4.3/Modules/CMakeDetermineCompilerId.cmake:17 (message)"
+      - "/home/sam/cmake-linux-x86/share/cmake-4.3/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "/home/sam/cmake-linux-x86/share/cmake-4.3/Modules/CMakeDetermineCXXCompiler.cmake:125 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:3 (project)"
+    message: |
+      Compiling the CXX compiler identification source file "CMakeCXXCompilerId.cpp" succeeded.
+      Compiler: /usr/bin/c++ 
+      Build flags: -m64
+      Id flags:  
+      
+      The output was:
+      0
+      
+      
+      Compilation of the CXX compiler identification source "CMakeCXXCompilerId.cpp" produced "a.out"
+      
+      The CXX compiler identification is GNU, found in:
+        /home/sam/C_projects/code_graph/build-conan/CMakeFiles/4.3.0-rc2/CompilerIdCXX/a.out
+      
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/home/sam/cmake-linux-x86/share/cmake-4.3/Modules/CMakeFindBinUtils.cmake:243 (find_program)"
+      - "/home/sam/cmake-linux-x86/share/cmake-4.3/Modules/CMakeDetermineCXXCompiler.cmake:206 (include)"
+      - "CMakeLists.txt:3 (project)"
+    mode: "program"
+    variable: "CMAKE_AR"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "ar"
+    candidate_directories:
+      - "/usr/bin/"
+      - "/home/sam/.elan/bin/"
+      - "/home/sam/flutter/bin/"
+      - "/home/linuxbrew/.linuxbrew/opt/dotnet@9/bin/"
+      - "/home/sam/.local/bin/"
+      - "/home/sam/.codex/tmp/arg0/codex-arg0ac0Dqp/"
+      - "/home/sam/.nvm/versions/node/v24.14.0/lib/node_modules/@openai/codex/node_modules/@openai/codex-linux-x64/vendor/x86_64-unknown-linux-musl/path/"
+      - "/opt/cling_2020-11-05_ROOT-ubuntu2004/bin/"
+      - "/home/sam/.bun/bin/"
+      - "/usr/local/cuda/bin/"
+      - "/home/sam/.openfang/bin/"
+      - "/home/linuxbrew/.linuxbrew/bin/"
+      - "/home/linuxbrew/.linuxbrew/sbin/"
+      - "/home/sam/miniconda3/bin/"
+      - "/home/sam/miniconda3/condabin/"
+      - "/home/sam/.nvm/versions/node/v24.14.0/bin/"
+      - "/home/sam/.juliaup/bin/"
+      - "/usr/local/sbin/"
+      - "/usr/local/bin/"
+      - "/usr/sbin/"
+      - "/sbin/"
+      - "/bin/"
+      - "/usr/games/"
+      - "/usr/local/games/"
+      - "/snap/bin/"
+      - "/home/sam/.dotnet/tools/"
+      - "/home/sam/cmake-linux-x86/bin/"
+      - "/home/sam/Android/Sdk/emulator/"
+      - "/home/sam/Android/Sdk/platform-tools/"
+      - "/home/sam/Android/Sdk/cmdline-tools/latest/bin/"
+    found: "/usr/bin/ar"
+    search_context:
+      CMAKE_PREFIX_PATH:
+        - "/home/sam/C_projects/code_graph/build-conan"
+        - "/home/sam/C_projects/code_graph/.conan2/p/opensbaa576ceaa566/p/lib/cmake"
+      ENV{PATH}:
+        - "/home/sam/.elan/bin"
+        - "/home/sam/flutter/bin"
+        - "/home/linuxbrew/.linuxbrew/opt/dotnet@9/bin"
+        - "/home/sam/.local/bin"
+        - "/home/sam/.codex/tmp/arg0/codex-arg0ac0Dqp"
+        - "/home/sam/.nvm/versions/node/v24.14.0/lib/node_modules/@openai/codex/node_modules/@openai/codex-linux-x64/vendor/x86_64-unknown-linux-musl/path"
+        - "/opt/cling_2020-11-05_ROOT-ubuntu2004/bin"
+        - "/home/sam/.bun/bin"
+        - "/home/sam/flutter/bin"
+        - "/usr/local/cuda/bin"
+        - "/home/sam/.openfang/bin"
+        - "/home/linuxbrew/.linuxbrew/bin"
+        - "/home/linuxbrew/.linuxbrew/sbin"
+        - "/opt/cling_2020-11-05_ROOT-ubuntu2004/bin"
+        - "/home/sam/.bun/bin"
+        - "/home/sam/miniconda3/bin"
+        - "/home/sam/miniconda3/condabin"
+        - "/home/sam/flutter/bin"
+        - "/usr/local/cuda/bin"
+        - "/home/sam/.openfang/bin"
+        - "/home/linuxbrew/.linuxbrew/bin"
+        - "/home/linuxbrew/.linuxbrew/sbin"
+        - "/home/sam/.nvm/versions/node/v24.14.0/bin"
+        - "/home/sam/.juliaup/bin"
+        - "/home/sam/.elan/bin"
+        - "/home/sam/flutter/bin"
+        - "/home/linuxbrew/.linuxbrew/opt/dotnet@9/bin"
+        - "/home/sam/.local/bin"
+        - "/usr/local/sbin"
+        - "/usr/local/bin"
+        - "/usr/sbin"
+        - "/usr/bin"
+        - "/sbin"
+        - "/bin"
+        - "/usr/games"
+        - "/usr/local/games"
+        - "/snap/bin"
+        - "/snap/bin"
+        - "/home/sam/.dotnet/tools"
+        - "/home/sam/.local/bin"
+        - "/home/sam/.local/bin"
+        - "/home/sam/cmake-linux-x86/bin"
+        - "/home/sam/Android/Sdk/emulator"
+        - "/home/sam/Android/Sdk/platform-tools"
+        - "/home/sam/Android/Sdk/cmdline-tools/latest/bin"
+        - "/home/sam/.local/bin"
+        - "/home/sam/cmake-linux-x86/bin"
+        - "/home/sam/Android/Sdk/emulator"
+        - "/home/sam/Android/Sdk/platform-tools"
+        - "/home/sam/Android/Sdk/cmdline-tools/latest/bin"
+        - "/home/sam/.local/bin"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/home/sam/cmake-linux-x86/share/cmake-4.3/Modules/CMakeFindBinUtils.cmake:243 (find_program)"
+      - "/home/sam/cmake-linux-x86/share/cmake-4.3/Modules/CMakeDetermineCXXCompiler.cmake:206 (include)"
+      - "CMakeLists.txt:3 (project)"
+    mode: "program"
+    variable: "CMAKE_RANLIB"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "ranlib"
+    candidate_directories:
+      - "/usr/bin/"
+      - "/home/sam/.elan/bin/"
+      - "/home/sam/flutter/bin/"
+      - "/home/linuxbrew/.linuxbrew/opt/dotnet@9/bin/"
+      - "/home/sam/.local/bin/"
+      - "/home/sam/.codex/tmp/arg0/codex-arg0ac0Dqp/"
+      - "/home/sam/.nvm/versions/node/v24.14.0/lib/node_modules/@openai/codex/node_modules/@openai/codex-linux-x64/vendor/x86_64-unknown-linux-musl/path/"
+      - "/opt/cling_2020-11-05_ROOT-ubuntu2004/bin/"
+      - "/home/sam/.bun/bin/"
+      - "/usr/local/cuda/bin/"
+      - "/home/sam/.openfang/bin/"
+      - "/home/linuxbrew/.linuxbrew/bin/"
+      - "/home/linuxbrew/.linuxbrew/sbin/"
+      - "/home/sam/miniconda3/bin/"
+      - "/home/sam/miniconda3/condabin/"
+      - "/home/sam/.nvm/versions/node/v24.14.0/bin/"
+      - "/home/sam/.juliaup/bin/"
+      - "/usr/local/sbin/"
+      - "/usr/local/bin/"
+      - "/usr/sbin/"
+      - "/sbin/"
+      - "/bin/"
+      - "/usr/games/"
+      - "/usr/local/games/"
+      - "/snap/bin/"
+      - "/home/sam/.dotnet/tools/"
+      - "/home/sam/cmake-linux-x86/bin/"
+      - "/home/sam/Android/Sdk/emulator/"
+      - "/home/sam/Android/Sdk/platform-tools/"
+      - "/home/sam/Android/Sdk/cmdline-tools/latest/bin/"
+    found: "/usr/bin/ranlib"
+    search_context:
+      CMAKE_PREFIX_PATH:
+        - "/home/sam/C_projects/code_graph/build-conan"
+        - "/home/sam/C_projects/code_graph/.conan2/p/opensbaa576ceaa566/p/lib/cmake"
+      ENV{PATH}:
+        - "/home/sam/.elan/bin"
+        - "/home/sam/flutter/bin"
+        - "/home/linuxbrew/.linuxbrew/opt/dotnet@9/bin"
+        - "/home/sam/.local/bin"
+        - "/home/sam/.codex/tmp/arg0/codex-arg0ac0Dqp"
+        - "/home/sam/.nvm/versions/node/v24.14.0/lib/node_modules/@openai/codex/node_modules/@openai/codex-linux-x64/vendor/x86_64-unknown-linux-musl/path"
+        - "/opt/cling_2020-11-05_ROOT-ubuntu2004/bin"
+        - "/home/sam/.bun/bin"
+        - "/home/sam/flutter/bin"
+        - "/usr/local/cuda/bin"
+        - "/home/sam/.openfang/bin"
+        - "/home/linuxbrew/.linuxbrew/bin"
+        - "/home/linuxbrew/.linuxbrew/sbin"
+        - "/opt/cling_2020-11-05_ROOT-ubuntu2004/bin"
+        - "/home/sam/.bun/bin"
+        - "/home/sam/miniconda3/bin"
+        - "/home/sam/miniconda3/condabin"
+        - "/home/sam/flutter/bin"
+        - "/usr/local/cuda/bin"
+        - "/home/sam/.openfang/bin"
+        - "/home/linuxbrew/.linuxbrew/bin"
+        - "/home/linuxbrew/.linuxbrew/sbin"
+        - "/home/sam/.nvm/versions/node/v24.14.0/bin"
+        - "/home/sam/.juliaup/bin"
+        - "/home/sam/.elan/bin"
+        - "/home/sam/flutter/bin"
+        - "/home/linuxbrew/.linuxbrew/opt/dotnet@9/bin"
+        - "/home/sam/.local/bin"
+        - "/usr/local/sbin"
+        - "/usr/local/bin"
+        - "/usr/sbin"
+        - "/usr/bin"
+        - "/sbin"
+        - "/bin"
+        - "/usr/games"
+        - "/usr/local/games"
+        - "/snap/bin"
+        - "/snap/bin"
+        - "/home/sam/.dotnet/tools"
+        - "/home/sam/.local/bin"
+        - "/home/sam/.local/bin"
+        - "/home/sam/cmake-linux-x86/bin"
+        - "/home/sam/Android/Sdk/emulator"
+        - "/home/sam/Android/Sdk/platform-tools"
+        - "/home/sam/Android/Sdk/cmdline-tools/latest/bin"
+        - "/home/sam/.local/bin"
+        - "/home/sam/cmake-linux-x86/bin"
+        - "/home/sam/Android/Sdk/emulator"
+        - "/home/sam/Android/Sdk/platform-tools"
+        - "/home/sam/Android/Sdk/cmdline-tools/latest/bin"
+        - "/home/sam/.local/bin"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/home/sam/cmake-linux-x86/share/cmake-4.3/Modules/CMakeFindBinUtils.cmake:243 (find_program)"
+      - "/home/sam/cmake-linux-x86/share/cmake-4.3/Modules/CMakeDetermineCXXCompiler.cmake:206 (include)"
+      - "CMakeLists.txt:3 (project)"
+    mode: "program"
+    variable: "CMAKE_STRIP"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "strip"
+    candidate_directories:
+      - "/usr/bin/"
+      - "/home/sam/.elan/bin/"
+      - "/home/sam/flutter/bin/"
+      - "/home/linuxbrew/.linuxbrew/opt/dotnet@9/bin/"
+      - "/home/sam/.local/bin/"
+      - "/home/sam/.codex/tmp/arg0/codex-arg0ac0Dqp/"
+      - "/home/sam/.nvm/versions/node/v24.14.0/lib/node_modules/@openai/codex/node_modules/@openai/codex-linux-x64/vendor/x86_64-unknown-linux-musl/path/"
+      - "/opt/cling_2020-11-05_ROOT-ubuntu2004/bin/"
+      - "/home/sam/.bun/bin/"
+      - "/usr/local/cuda/bin/"
+      - "/home/sam/.openfang/bin/"
+      - "/home/linuxbrew/.linuxbrew/bin/"
+      - "/home/linuxbrew/.linuxbrew/sbin/"
+      - "/home/sam/miniconda3/bin/"
+      - "/home/sam/miniconda3/condabin/"
+      - "/home/sam/.nvm/versions/node/v24.14.0/bin/"
+      - "/home/sam/.juliaup/bin/"
+      - "/usr/local/sbin/"
+      - "/usr/local/bin/"
+      - "/usr/sbin/"
+      - "/sbin/"
+      - "/bin/"
+      - "/usr/games/"
+      - "/usr/local/games/"
+      - "/snap/bin/"
+      - "/home/sam/.dotnet/tools/"
+      - "/home/sam/cmake-linux-x86/bin/"
+      - "/home/sam/Android/Sdk/emulator/"
+      - "/home/sam/Android/Sdk/platform-tools/"
+      - "/home/sam/Android/Sdk/cmdline-tools/latest/bin/"
+    found: "/usr/bin/strip"
+    search_context:
+      CMAKE_PREFIX_PATH:
+        - "/home/sam/C_projects/code_graph/build-conan"
+        - "/home/sam/C_projects/code_graph/.conan2/p/opensbaa576ceaa566/p/lib/cmake"
+      ENV{PATH}:
+        - "/home/sam/.elan/bin"
+        - "/home/sam/flutter/bin"
+        - "/home/linuxbrew/.linuxbrew/opt/dotnet@9/bin"
+        - "/home/sam/.local/bin"
+        - "/home/sam/.codex/tmp/arg0/codex-arg0ac0Dqp"
+        - "/home/sam/.nvm/versions/node/v24.14.0/lib/node_modules/@openai/codex/node_modules/@openai/codex-linux-x64/vendor/x86_64-unknown-linux-musl/path"
+        - "/opt/cling_2020-11-05_ROOT-ubuntu2004/bin"
+        - "/home/sam/.bun/bin"
+        - "/home/sam/flutter/bin"
+        - "/usr/local/cuda/bin"
+        - "/home/sam/.openfang/bin"
+        - "/home/linuxbrew/.linuxbrew/bin"
+        - "/home/linuxbrew/.linuxbrew/sbin"
+        - "/opt/cling_2020-11-05_ROOT-ubuntu2004/bin"
+        - "/home/sam/.bun/bin"
+        - "/home/sam/miniconda3/bin"
+        - "/home/sam/miniconda3/condabin"
+        - "/home/sam/flutter/bin"
+        - "/usr/local/cuda/bin"
+        - "/home/sam/.openfang/bin"
+        - "/home/linuxbrew/.linuxbrew/bin"
+        - "/home/linuxbrew/.linuxbrew/sbin"
+        - "/home/sam/.nvm/versions/node/v24.14.0/bin"
+        - "/home/sam/.juliaup/bin"
+        - "/home/sam/.elan/bin"
+        - "/home/sam/flutter/bin"
+        - "/home/linuxbrew/.linuxbrew/opt/dotnet@9/bin"
+        - "/home/sam/.local/bin"
+        - "/usr/local/sbin"
+        - "/usr/local/bin"
+        - "/usr/sbin"
+        - "/usr/bin"
+        - "/sbin"
+        - "/bin"
+        - "/usr/games"
+        - "/usr/local/games"
+        - "/snap/bin"
+        - "/snap/bin"
+        - "/home/sam/.dotnet/tools"
+        - "/home/sam/.local/bin"
+        - "/home/sam/.local/bin"
+        - "/home/sam/cmake-linux-x86/bin"
+        - "/home/sam/Android/Sdk/emulator"
+        - "/home/sam/Android/Sdk/platform-tools"
+        - "/home/sam/Android/Sdk/cmdline-tools/latest/bin"
+        - "/home/sam/.local/bin"
+        - "/home/sam/cmake-linux-x86/bin"
+        - "/home/sam/Android/Sdk/emulator"
+        - "/home/sam/Android/Sdk/platform-tools"
+        - "/home/sam/Android/Sdk/cmdline-tools/latest/bin"
+        - "/home/sam/.local/bin"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/home/sam/cmake-linux-x86/share/cmake-4.3/Modules/CMakeFindBinUtils.cmake:243 (find_program)"
+      - "/home/sam/cmake-linux-x86/share/cmake-4.3/Modules/CMakeDetermineCXXCompiler.cmake:206 (include)"
+      - "CMakeLists.txt:3 (project)"
+    mode: "program"
+    variable: "CMAKE_LINKER"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "ld"
+    candidate_directories:
+      - "/usr/bin/"
+      - "/home/sam/.elan/bin/"
+      - "/home/sam/flutter/bin/"
+      - "/home/linuxbrew/.linuxbrew/opt/dotnet@9/bin/"
+      - "/home/sam/.local/bin/"
+      - "/home/sam/.codex/tmp/arg0/codex-arg0ac0Dqp/"
+      - "/home/sam/.nvm/versions/node/v24.14.0/lib/node_modules/@openai/codex/node_modules/@openai/codex-linux-x64/vendor/x86_64-unknown-linux-musl/path/"
+      - "/opt/cling_2020-11-05_ROOT-ubuntu2004/bin/"
+      - "/home/sam/.bun/bin/"
+      - "/usr/local/cuda/bin/"
+      - "/home/sam/.openfang/bin/"
+      - "/home/linuxbrew/.linuxbrew/bin/"
+      - "/home/linuxbrew/.linuxbrew/sbin/"
+      - "/home/sam/miniconda3/bin/"
+      - "/home/sam/miniconda3/condabin/"
+      - "/home/sam/.nvm/versions/node/v24.14.0/bin/"
+      - "/home/sam/.juliaup/bin/"
+      - "/usr/local/sbin/"
+      - "/usr/local/bin/"
+      - "/usr/sbin/"
+      - "/sbin/"
+      - "/bin/"
+      - "/usr/games/"
+      - "/usr/local/games/"
+      - "/snap/bin/"
+      - "/home/sam/.dotnet/tools/"
+      - "/home/sam/cmake-linux-x86/bin/"
+      - "/home/sam/Android/Sdk/emulator/"
+      - "/home/sam/Android/Sdk/platform-tools/"
+      - "/home/sam/Android/Sdk/cmdline-tools/latest/bin/"
+    found: "/usr/bin/ld"
+    search_context:
+      CMAKE_PREFIX_PATH:
+        - "/home/sam/C_projects/code_graph/build-conan"
+        - "/home/sam/C_projects/code_graph/.conan2/p/opensbaa576ceaa566/p/lib/cmake"
+      ENV{PATH}:
+        - "/home/sam/.elan/bin"
+        - "/home/sam/flutter/bin"
+        - "/home/linuxbrew/.linuxbrew/opt/dotnet@9/bin"
+        - "/home/sam/.local/bin"
+        - "/home/sam/.codex/tmp/arg0/codex-arg0ac0Dqp"
+        - "/home/sam/.nvm/versions/node/v24.14.0/lib/node_modules/@openai/codex/node_modules/@openai/codex-linux-x64/vendor/x86_64-unknown-linux-musl/path"
+        - "/opt/cling_2020-11-05_ROOT-ubuntu2004/bin"
+        - "/home/sam/.bun/bin"
+        - "/home/sam/flutter/bin"
+        - "/usr/local/cuda/bin"
+        - "/home/sam/.openfang/bin"
+        - "/home/linuxbrew/.linuxbrew/bin"
+        - "/home/linuxbrew/.linuxbrew/sbin"
+        - "/opt/cling_2020-11-05_ROOT-ubuntu2004/bin"
+        - "/home/sam/.bun/bin"
+        - "/home/sam/miniconda3/bin"
+        - "/home/sam/miniconda3/condabin"
+        - "/home/sam/flutter/bin"
+        - "/usr/local/cuda/bin"
+        - "/home/sam/.openfang/bin"
+        - "/home/linuxbrew/.linuxbrew/bin"
+        - "/home/linuxbrew/.linuxbrew/sbin"
+        - "/home/sam/.nvm/versions/node/v24.14.0/bin"
+        - "/home/sam/.juliaup/bin"
+        - "/home/sam/.elan/bin"
+        - "/home/sam/flutter/bin"
+        - "/home/linuxbrew/.linuxbrew/opt/dotnet@9/bin"
+        - "/home/sam/.local/bin"
+        - "/usr/local/sbin"
+        - "/usr/local/bin"
+        - "/usr/sbin"
+        - "/usr/bin"
+        - "/sbin"
+        - "/bin"
+        - "/usr/games"
+        - "/usr/local/games"
+        - "/snap/bin"
+        - "/snap/bin"
+        - "/home/sam/.dotnet/tools"
+        - "/home/sam/.local/bin"
+        - "/home/sam/.local/bin"
+        - "/home/sam/cmake-linux-x86/bin"
+        - "/home/sam/Android/Sdk/emulator"
+        - "/home/sam/Android/Sdk/platform-tools"
+        - "/home/sam/Android/Sdk/cmdline-tools/latest/bin"
+        - "/home/sam/.local/bin"
+        - "/home/sam/cmake-linux-x86/bin"
+        - "/home/sam/Android/Sdk/emulator"
+        - "/home/sam/Android/Sdk/platform-tools"
+        - "/home/sam/Android/Sdk/cmdline-tools/latest/bin"
+        - "/home/sam/.local/bin"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/home/sam/cmake-linux-x86/share/cmake-4.3/Modules/CMakeFindBinUtils.cmake:243 (find_program)"
+      - "/home/sam/cmake-linux-x86/share/cmake-4.3/Modules/CMakeDetermineCXXCompiler.cmake:206 (include)"
+      - "CMakeLists.txt:3 (project)"
+    mode: "program"
+    variable: "CMAKE_NM"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "nm"
+    candidate_directories:
+      - "/usr/bin/"
+      - "/home/sam/.elan/bin/"
+      - "/home/sam/flutter/bin/"
+      - "/home/linuxbrew/.linuxbrew/opt/dotnet@9/bin/"
+      - "/home/sam/.local/bin/"
+      - "/home/sam/.codex/tmp/arg0/codex-arg0ac0Dqp/"
+      - "/home/sam/.nvm/versions/node/v24.14.0/lib/node_modules/@openai/codex/node_modules/@openai/codex-linux-x64/vendor/x86_64-unknown-linux-musl/path/"
+      - "/opt/cling_2020-11-05_ROOT-ubuntu2004/bin/"
+      - "/home/sam/.bun/bin/"
+      - "/usr/local/cuda/bin/"
+      - "/home/sam/.openfang/bin/"
+      - "/home/linuxbrew/.linuxbrew/bin/"
+      - "/home/linuxbrew/.linuxbrew/sbin/"
+      - "/home/sam/miniconda3/bin/"
+      - "/home/sam/miniconda3/condabin/"
+      - "/home/sam/.nvm/versions/node/v24.14.0/bin/"
+      - "/home/sam/.juliaup/bin/"
+      - "/usr/local/sbin/"
+      - "/usr/local/bin/"
+      - "/usr/sbin/"
+      - "/sbin/"
+      - "/bin/"
+      - "/usr/games/"
+      - "/usr/local/games/"
+      - "/snap/bin/"
+      - "/home/sam/.dotnet/tools/"
+      - "/home/sam/cmake-linux-x86/bin/"
+      - "/home/sam/Android/Sdk/emulator/"
+      - "/home/sam/Android/Sdk/platform-tools/"
+      - "/home/sam/Android/Sdk/cmdline-tools/latest/bin/"
+    found: "/usr/bin/nm"
+    search_context:
+      CMAKE_PREFIX_PATH:
+        - "/home/sam/C_projects/code_graph/build-conan"
+        - "/home/sam/C_projects/code_graph/.conan2/p/opensbaa576ceaa566/p/lib/cmake"
+      ENV{PATH}:
+        - "/home/sam/.elan/bin"
+        - "/home/sam/flutter/bin"
+        - "/home/linuxbrew/.linuxbrew/opt/dotnet@9/bin"
+        - "/home/sam/.local/bin"
+        - "/home/sam/.codex/tmp/arg0/codex-arg0ac0Dqp"
+        - "/home/sam/.nvm/versions/node/v24.14.0/lib/node_modules/@openai/codex/node_modules/@openai/codex-linux-x64/vendor/x86_64-unknown-linux-musl/path"
+        - "/opt/cling_2020-11-05_ROOT-ubuntu2004/bin"
+        - "/home/sam/.bun/bin"
+        - "/home/sam/flutter/bin"
+        - "/usr/local/cuda/bin"
+        - "/home/sam/.openfang/bin"
+        - "/home/linuxbrew/.linuxbrew/bin"
+        - "/home/linuxbrew/.linuxbrew/sbin"
+        - "/opt/cling_2020-11-05_ROOT-ubuntu2004/bin"
+        - "/home/sam/.bun/bin"
+        - "/home/sam/miniconda3/bin"
+        - "/home/sam/miniconda3/condabin"
+        - "/home/sam/flutter/bin"
+        - "/usr/local/cuda/bin"
+        - "/home/sam/.openfang/bin"
+        - "/home/linuxbrew/.linuxbrew/bin"
+        - "/home/linuxbrew/.linuxbrew/sbin"
+        - "/home/sam/.nvm/versions/node/v24.14.0/bin"
+        - "/home/sam/.juliaup/bin"
+        - "/home/sam/.elan/bin"
+        - "/home/sam/flutter/bin"
+        - "/home/linuxbrew/.linuxbrew/opt/dotnet@9/bin"
+        - "/home/sam/.local/bin"
+        - "/usr/local/sbin"
+        - "/usr/local/bin"
+        - "/usr/sbin"
+        - "/usr/bin"
+        - "/sbin"
+        - "/bin"
+        - "/usr/games"
+        - "/usr/local/games"
+        - "/snap/bin"
+        - "/snap/bin"
+        - "/home/sam/.dotnet/tools"
+        - "/home/sam/.local/bin"
+        - "/home/sam/.local/bin"
+        - "/home/sam/cmake-linux-x86/bin"
+        - "/home/sam/Android/Sdk/emulator"
+        - "/home/sam/Android/Sdk/platform-tools"
+        - "/home/sam/Android/Sdk/cmdline-tools/latest/bin"
+        - "/home/sam/.local/bin"
+        - "/home/sam/cmake-linux-x86/bin"
+        - "/home/sam/Android/Sdk/emulator"
+        - "/home/sam/Android/Sdk/platform-tools"
+        - "/home/sam/Android/Sdk/cmdline-tools/latest/bin"
+        - "/home/sam/.local/bin"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/home/sam/cmake-linux-x86/share/cmake-4.3/Modules/CMakeFindBinUtils.cmake:243 (find_program)"
+      - "/home/sam/cmake-linux-x86/share/cmake-4.3/Modules/CMakeDetermineCXXCompiler.cmake:206 (include)"
+      - "CMakeLists.txt:3 (project)"
+    mode: "program"
+    variable: "CMAKE_OBJDUMP"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "objdump"
+    candidate_directories:
+      - "/usr/bin/"
+      - "/home/sam/.elan/bin/"
+      - "/home/sam/flutter/bin/"
+      - "/home/linuxbrew/.linuxbrew/opt/dotnet@9/bin/"
+      - "/home/sam/.local/bin/"
+      - "/home/sam/.codex/tmp/arg0/codex-arg0ac0Dqp/"
+      - "/home/sam/.nvm/versions/node/v24.14.0/lib/node_modules/@openai/codex/node_modules/@openai/codex-linux-x64/vendor/x86_64-unknown-linux-musl/path/"
+      - "/opt/cling_2020-11-05_ROOT-ubuntu2004/bin/"
+      - "/home/sam/.bun/bin/"
+      - "/usr/local/cuda/bin/"
+      - "/home/sam/.openfang/bin/"
+      - "/home/linuxbrew/.linuxbrew/bin/"
+      - "/home/linuxbrew/.linuxbrew/sbin/"
+      - "/home/sam/miniconda3/bin/"
+      - "/home/sam/miniconda3/condabin/"
+      - "/home/sam/.nvm/versions/node/v24.14.0/bin/"
+      - "/home/sam/.juliaup/bin/"
+      - "/usr/local/sbin/"
+      - "/usr/local/bin/"
+      - "/usr/sbin/"
+      - "/sbin/"
+      - "/bin/"
+      - "/usr/games/"
+      - "/usr/local/games/"
+      - "/snap/bin/"
+      - "/home/sam/.dotnet/tools/"
+      - "/home/sam/cmake-linux-x86/bin/"
+      - "/home/sam/Android/Sdk/emulator/"
+      - "/home/sam/Android/Sdk/platform-tools/"
+      - "/home/sam/Android/Sdk/cmdline-tools/latest/bin/"
+    found: "/usr/bin/objdump"
+    search_context:
+      CMAKE_PREFIX_PATH:
+        - "/home/sam/C_projects/code_graph/build-conan"
+        - "/home/sam/C_projects/code_graph/.conan2/p/opensbaa576ceaa566/p/lib/cmake"
+      ENV{PATH}:
+        - "/home/sam/.elan/bin"
+        - "/home/sam/flutter/bin"
+        - "/home/linuxbrew/.linuxbrew/opt/dotnet@9/bin"
+        - "/home/sam/.local/bin"
+        - "/home/sam/.codex/tmp/arg0/codex-arg0ac0Dqp"
+        - "/home/sam/.nvm/versions/node/v24.14.0/lib/node_modules/@openai/codex/node_modules/@openai/codex-linux-x64/vendor/x86_64-unknown-linux-musl/path"
+        - "/opt/cling_2020-11-05_ROOT-ubuntu2004/bin"
+        - "/home/sam/.bun/bin"
+        - "/home/sam/flutter/bin"
+        - "/usr/local/cuda/bin"
+        - "/home/sam/.openfang/bin"
+        - "/home/linuxbrew/.linuxbrew/bin"
+        - "/home/linuxbrew/.linuxbrew/sbin"
+        - "/opt/cling_2020-11-05_ROOT-ubuntu2004/bin"
+        - "/home/sam/.bun/bin"
+        - "/home/sam/miniconda3/bin"
+        - "/home/sam/miniconda3/condabin"
+        - "/home/sam/flutter/bin"
+        - "/usr/local/cuda/bin"
+        - "/home/sam/.openfang/bin"
+        - "/home/linuxbrew/.linuxbrew/bin"
+        - "/home/linuxbrew/.linuxbrew/sbin"
+        - "/home/sam/.nvm/versions/node/v24.14.0/bin"
+        - "/home/sam/.juliaup/bin"
+        - "/home/sam/.elan/bin"
+        - "/home/sam/flutter/bin"
+        - "/home/linuxbrew/.linuxbrew/opt/dotnet@9/bin"
+        - "/home/sam/.local/bin"
+        - "/usr/local/sbin"
+        - "/usr/local/bin"
+        - "/usr/sbin"
+        - "/usr/bin"
+        - "/sbin"
+        - "/bin"
+        - "/usr/games"
+        - "/usr/local/games"
+        - "/snap/bin"
+        - "/snap/bin"
+        - "/home/sam/.dotnet/tools"
+        - "/home/sam/.local/bin"
+        - "/home/sam/.local/bin"
+        - "/home/sam/cmake-linux-x86/bin"
+        - "/home/sam/Android/Sdk/emulator"
+        - "/home/sam/Android/Sdk/platform-tools"
+        - "/home/sam/Android/Sdk/cmdline-tools/latest/bin"
+        - "/home/sam/.local/bin"
+        - "/home/sam/cmake-linux-x86/bin"
+        - "/home/sam/Android/Sdk/emulator"
+        - "/home/sam/Android/Sdk/platform-tools"
+        - "/home/sam/Android/Sdk/cmdline-tools/latest/bin"
+        - "/home/sam/.local/bin"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/home/sam/cmake-linux-x86/share/cmake-4.3/Modules/CMakeFindBinUtils.cmake:243 (find_program)"
+      - "/home/sam/cmake-linux-x86/share/cmake-4.3/Modules/CMakeDetermineCXXCompiler.cmake:206 (include)"
+      - "CMakeLists.txt:3 (project)"
+    mode: "program"
+    variable: "CMAKE_OBJCOPY"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "objcopy"
+    candidate_directories:
+      - "/usr/bin/"
+      - "/home/sam/.elan/bin/"
+      - "/home/sam/flutter/bin/"
+      - "/home/linuxbrew/.linuxbrew/opt/dotnet@9/bin/"
+      - "/home/sam/.local/bin/"
+      - "/home/sam/.codex/tmp/arg0/codex-arg0ac0Dqp/"
+      - "/home/sam/.nvm/versions/node/v24.14.0/lib/node_modules/@openai/codex/node_modules/@openai/codex-linux-x64/vendor/x86_64-unknown-linux-musl/path/"
+      - "/opt/cling_2020-11-05_ROOT-ubuntu2004/bin/"
+      - "/home/sam/.bun/bin/"
+      - "/usr/local/cuda/bin/"
+      - "/home/sam/.openfang/bin/"
+      - "/home/linuxbrew/.linuxbrew/bin/"
+      - "/home/linuxbrew/.linuxbrew/sbin/"
+      - "/home/sam/miniconda3/bin/"
+      - "/home/sam/miniconda3/condabin/"
+      - "/home/sam/.nvm/versions/node/v24.14.0/bin/"
+      - "/home/sam/.juliaup/bin/"
+      - "/usr/local/sbin/"
+      - "/usr/local/bin/"
+      - "/usr/sbin/"
+      - "/sbin/"
+      - "/bin/"
+      - "/usr/games/"
+      - "/usr/local/games/"
+      - "/snap/bin/"
+      - "/home/sam/.dotnet/tools/"
+      - "/home/sam/cmake-linux-x86/bin/"
+      - "/home/sam/Android/Sdk/emulator/"
+      - "/home/sam/Android/Sdk/platform-tools/"
+      - "/home/sam/Android/Sdk/cmdline-tools/latest/bin/"
+    found: "/usr/bin/objcopy"
+    search_context:
+      CMAKE_PREFIX_PATH:
+        - "/home/sam/C_projects/code_graph/build-conan"
+        - "/home/sam/C_projects/code_graph/.conan2/p/opensbaa576ceaa566/p/lib/cmake"
+      ENV{PATH}:
+        - "/home/sam/.elan/bin"
+        - "/home/sam/flutter/bin"
+        - "/home/linuxbrew/.linuxbrew/opt/dotnet@9/bin"
+        - "/home/sam/.local/bin"
+        - "/home/sam/.codex/tmp/arg0/codex-arg0ac0Dqp"
+        - "/home/sam/.nvm/versions/node/v24.14.0/lib/node_modules/@openai/codex/node_modules/@openai/codex-linux-x64/vendor/x86_64-unknown-linux-musl/path"
+        - "/opt/cling_2020-11-05_ROOT-ubuntu2004/bin"
+        - "/home/sam/.bun/bin"
+        - "/home/sam/flutter/bin"
+        - "/usr/local/cuda/bin"
+        - "/home/sam/.openfang/bin"
+        - "/home/linuxbrew/.linuxbrew/bin"
+        - "/home/linuxbrew/.linuxbrew/sbin"
+        - "/opt/cling_2020-11-05_ROOT-ubuntu2004/bin"
+        - "/home/sam/.bun/bin"
+        - "/home/sam/miniconda3/bin"
+        - "/home/sam/miniconda3/condabin"
+        - "/home/sam/flutter/bin"
+        - "/usr/local/cuda/bin"
+        - "/home/sam/.openfang/bin"
+        - "/home/linuxbrew/.linuxbrew/bin"
+        - "/home/linuxbrew/.linuxbrew/sbin"
+        - "/home/sam/.nvm/versions/node/v24.14.0/bin"
+        - "/home/sam/.juliaup/bin"
+        - "/home/sam/.elan/bin"
+        - "/home/sam/flutter/bin"
+        - "/home/linuxbrew/.linuxbrew/opt/dotnet@9/bin"
+        - "/home/sam/.local/bin"
+        - "/usr/local/sbin"
+        - "/usr/local/bin"
+        - "/usr/sbin"
+        - "/usr/bin"
+        - "/sbin"
+        - "/bin"
+        - "/usr/games"
+        - "/usr/local/games"
+        - "/snap/bin"
+        - "/snap/bin"
+        - "/home/sam/.dotnet/tools"
+        - "/home/sam/.local/bin"
+        - "/home/sam/.local/bin"
+        - "/home/sam/cmake-linux-x86/bin"
+        - "/home/sam/Android/Sdk/emulator"
+        - "/home/sam/Android/Sdk/platform-tools"
+        - "/home/sam/Android/Sdk/cmdline-tools/latest/bin"
+        - "/home/sam/.local/bin"
+        - "/home/sam/cmake-linux-x86/bin"
+        - "/home/sam/Android/Sdk/emulator"
+        - "/home/sam/Android/Sdk/platform-tools"
+        - "/home/sam/Android/Sdk/cmdline-tools/latest/bin"
+        - "/home/sam/.local/bin"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/home/sam/cmake-linux-x86/share/cmake-4.3/Modules/CMakeFindBinUtils.cmake:243 (find_program)"
+      - "/home/sam/cmake-linux-x86/share/cmake-4.3/Modules/CMakeDetermineCXXCompiler.cmake:206 (include)"
+      - "CMakeLists.txt:3 (project)"
+    mode: "program"
+    variable: "CMAKE_READELF"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "readelf"
+    candidate_directories:
+      - "/usr/bin/"
+      - "/home/sam/.elan/bin/"
+      - "/home/sam/flutter/bin/"
+      - "/home/linuxbrew/.linuxbrew/opt/dotnet@9/bin/"
+      - "/home/sam/.local/bin/"
+      - "/home/sam/.codex/tmp/arg0/codex-arg0ac0Dqp/"
+      - "/home/sam/.nvm/versions/node/v24.14.0/lib/node_modules/@openai/codex/node_modules/@openai/codex-linux-x64/vendor/x86_64-unknown-linux-musl/path/"
+      - "/opt/cling_2020-11-05_ROOT-ubuntu2004/bin/"
+      - "/home/sam/.bun/bin/"
+      - "/usr/local/cuda/bin/"
+      - "/home/sam/.openfang/bin/"
+      - "/home/linuxbrew/.linuxbrew/bin/"
+      - "/home/linuxbrew/.linuxbrew/sbin/"
+      - "/home/sam/miniconda3/bin/"
+      - "/home/sam/miniconda3/condabin/"
+      - "/home/sam/.nvm/versions/node/v24.14.0/bin/"
+      - "/home/sam/.juliaup/bin/"
+      - "/usr/local/sbin/"
+      - "/usr/local/bin/"
+      - "/usr/sbin/"
+      - "/sbin/"
+      - "/bin/"
+      - "/usr/games/"
+      - "/usr/local/games/"
+      - "/snap/bin/"
+      - "/home/sam/.dotnet/tools/"
+      - "/home/sam/cmake-linux-x86/bin/"
+      - "/home/sam/Android/Sdk/emulator/"
+      - "/home/sam/Android/Sdk/platform-tools/"
+      - "/home/sam/Android/Sdk/cmdline-tools/latest/bin/"
+    found: "/usr/bin/readelf"
+    search_context:
+      CMAKE_PREFIX_PATH:
+        - "/home/sam/C_projects/code_graph/build-conan"
+        - "/home/sam/C_projects/code_graph/.conan2/p/opensbaa576ceaa566/p/lib/cmake"
+      ENV{PATH}:
+        - "/home/sam/.elan/bin"
+        - "/home/sam/flutter/bin"
+        - "/home/linuxbrew/.linuxbrew/opt/dotnet@9/bin"
+        - "/home/sam/.local/bin"
+        - "/home/sam/.codex/tmp/arg0/codex-arg0ac0Dqp"
+        - "/home/sam/.nvm/versions/node/v24.14.0/lib/node_modules/@openai/codex/node_modules/@openai/codex-linux-x64/vendor/x86_64-unknown-linux-musl/path"
+        - "/opt/cling_2020-11-05_ROOT-ubuntu2004/bin"
+        - "/home/sam/.bun/bin"
+        - "/home/sam/flutter/bin"
+        - "/usr/local/cuda/bin"
+        - "/home/sam/.openfang/bin"
+        - "/home/linuxbrew/.linuxbrew/bin"
+        - "/home/linuxbrew/.linuxbrew/sbin"
+        - "/opt/cling_2020-11-05_ROOT-ubuntu2004/bin"
+        - "/home/sam/.bun/bin"
+        - "/home/sam/miniconda3/bin"
+        - "/home/sam/miniconda3/condabin"
+        - "/home/sam/flutter/bin"
+        - "/usr/local/cuda/bin"
+        - "/home/sam/.openfang/bin"
+        - "/home/linuxbrew/.linuxbrew/bin"
+        - "/home/linuxbrew/.linuxbrew/sbin"
+        - "/home/sam/.nvm/versions/node/v24.14.0/bin"
+        - "/home/sam/.juliaup/bin"
+        - "/home/sam/.elan/bin"
+        - "/home/sam/flutter/bin"
+        - "/home/linuxbrew/.linuxbrew/opt/dotnet@9/bin"
+        - "/home/sam/.local/bin"
+        - "/usr/local/sbin"
+        - "/usr/local/bin"
+        - "/usr/sbin"
+        - "/usr/bin"
+        - "/sbin"
+        - "/bin"
+        - "/usr/games"
+        - "/usr/local/games"
+        - "/snap/bin"
+        - "/snap/bin"
+        - "/home/sam/.dotnet/tools"
+        - "/home/sam/.local/bin"
+        - "/home/sam/.local/bin"
+        - "/home/sam/cmake-linux-x86/bin"
+        - "/home/sam/Android/Sdk/emulator"
+        - "/home/sam/Android/Sdk/platform-tools"
+        - "/home/sam/Android/Sdk/cmdline-tools/latest/bin"
+        - "/home/sam/.local/bin"
+        - "/home/sam/cmake-linux-x86/bin"
+        - "/home/sam/Android/Sdk/emulator"
+        - "/home/sam/Android/Sdk/platform-tools"
+        - "/home/sam/Android/Sdk/cmdline-tools/latest/bin"
+        - "/home/sam/.local/bin"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/home/sam/cmake-linux-x86/share/cmake-4.3/Modules/CMakeFindBinUtils.cmake:243 (find_program)"
+      - "/home/sam/cmake-linux-x86/share/cmake-4.3/Modules/CMakeDetermineCXXCompiler.cmake:206 (include)"
+      - "CMakeLists.txt:3 (project)"
+    mode: "program"
+    variable: "CMAKE_DLLTOOL"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "dlltool"
+    candidate_directories:
+      - "/usr/bin/"
+      - "/home/sam/.elan/bin/"
+      - "/home/sam/flutter/bin/"
+      - "/home/linuxbrew/.linuxbrew/opt/dotnet@9/bin/"
+      - "/home/sam/.local/bin/"
+      - "/home/sam/.codex/tmp/arg0/codex-arg0ac0Dqp/"
+      - "/home/sam/.nvm/versions/node/v24.14.0/lib/node_modules/@openai/codex/node_modules/@openai/codex-linux-x64/vendor/x86_64-unknown-linux-musl/path/"
+      - "/opt/cling_2020-11-05_ROOT-ubuntu2004/bin/"
+      - "/home/sam/.bun/bin/"
+      - "/usr/local/cuda/bin/"
+      - "/home/sam/.openfang/bin/"
+      - "/home/linuxbrew/.linuxbrew/bin/"
+      - "/home/linuxbrew/.linuxbrew/sbin/"
+      - "/home/sam/miniconda3/bin/"
+      - "/home/sam/miniconda3/condabin/"
+      - "/home/sam/.nvm/versions/node/v24.14.0/bin/"
+      - "/home/sam/.juliaup/bin/"
+      - "/usr/local/sbin/"
+      - "/usr/local/bin/"
+      - "/usr/sbin/"
+      - "/sbin/"
+      - "/bin/"
+      - "/usr/games/"
+      - "/usr/local/games/"
+      - "/snap/bin/"
+      - "/home/sam/.dotnet/tools/"
+      - "/home/sam/cmake-linux-x86/bin/"
+      - "/home/sam/Android/Sdk/emulator/"
+      - "/home/sam/Android/Sdk/platform-tools/"
+      - "/home/sam/Android/Sdk/cmdline-tools/latest/bin/"
+    searched_directories:
+      - "/usr/bin/dlltool"
+      - "/home/sam/.elan/bin/dlltool"
+      - "/home/sam/flutter/bin/dlltool"
+      - "/home/linuxbrew/.linuxbrew/opt/dotnet@9/bin/dlltool"
+      - "/home/sam/.local/bin/dlltool"
+      - "/home/sam/.codex/tmp/arg0/codex-arg0ac0Dqp/dlltool"
+      - "/home/sam/.nvm/versions/node/v24.14.0/lib/node_modules/@openai/codex/node_modules/@openai/codex-linux-x64/vendor/x86_64-unknown-linux-musl/path/dlltool"
+      - "/opt/cling_2020-11-05_ROOT-ubuntu2004/bin/dlltool"
+      - "/home/sam/.bun/bin/dlltool"
+      - "/usr/local/cuda/bin/dlltool"
+      - "/home/sam/.openfang/bin/dlltool"
+      - "/home/linuxbrew/.linuxbrew/bin/dlltool"
+      - "/home/linuxbrew/.linuxbrew/sbin/dlltool"
+      - "/home/sam/miniconda3/bin/dlltool"
+      - "/home/sam/miniconda3/condabin/dlltool"
+      - "/home/sam/.nvm/versions/node/v24.14.0/bin/dlltool"
+      - "/home/sam/.juliaup/bin/dlltool"
+      - "/usr/local/sbin/dlltool"
+      - "/usr/local/bin/dlltool"
+      - "/usr/sbin/dlltool"
+      - "/sbin/dlltool"
+      - "/bin/dlltool"
+      - "/usr/games/dlltool"
+      - "/usr/local/games/dlltool"
+      - "/snap/bin/dlltool"
+      - "/home/sam/.dotnet/tools/dlltool"
+      - "/home/sam/cmake-linux-x86/bin/dlltool"
+      - "/home/sam/Android/Sdk/emulator/dlltool"
+      - "/home/sam/Android/Sdk/platform-tools/dlltool"
+      - "/home/sam/Android/Sdk/cmdline-tools/latest/bin/dlltool"
+    found: false
+    search_context:
+      CMAKE_PREFIX_PATH:
+        - "/home/sam/C_projects/code_graph/build-conan"
+        - "/home/sam/C_projects/code_graph/.conan2/p/opensbaa576ceaa566/p/lib/cmake"
+      ENV{PATH}:
+        - "/home/sam/.elan/bin"
+        - "/home/sam/flutter/bin"
+        - "/home/linuxbrew/.linuxbrew/opt/dotnet@9/bin"
+        - "/home/sam/.local/bin"
+        - "/home/sam/.codex/tmp/arg0/codex-arg0ac0Dqp"
+        - "/home/sam/.nvm/versions/node/v24.14.0/lib/node_modules/@openai/codex/node_modules/@openai/codex-linux-x64/vendor/x86_64-unknown-linux-musl/path"
+        - "/opt/cling_2020-11-05_ROOT-ubuntu2004/bin"
+        - "/home/sam/.bun/bin"
+        - "/home/sam/flutter/bin"
+        - "/usr/local/cuda/bin"
+        - "/home/sam/.openfang/bin"
+        - "/home/linuxbrew/.linuxbrew/bin"
+        - "/home/linuxbrew/.linuxbrew/sbin"
+        - "/opt/cling_2020-11-05_ROOT-ubuntu2004/bin"
+        - "/home/sam/.bun/bin"
+        - "/home/sam/miniconda3/bin"
+        - "/home/sam/miniconda3/condabin"
+        - "/home/sam/flutter/bin"
+        - "/usr/local/cuda/bin"
+        - "/home/sam/.openfang/bin"
+        - "/home/linuxbrew/.linuxbrew/bin"
+        - "/home/linuxbrew/.linuxbrew/sbin"
+        - "/home/sam/.nvm/versions/node/v24.14.0/bin"
+        - "/home/sam/.juliaup/bin"
+        - "/home/sam/.elan/bin"
+        - "/home/sam/flutter/bin"
+        - "/home/linuxbrew/.linuxbrew/opt/dotnet@9/bin"
+        - "/home/sam/.local/bin"
+        - "/usr/local/sbin"
+        - "/usr/local/bin"
+        - "/usr/sbin"
+        - "/usr/bin"
+        - "/sbin"
+        - "/bin"
+        - "/usr/games"
+        - "/usr/local/games"
+        - "/snap/bin"
+        - "/snap/bin"
+        - "/home/sam/.dotnet/tools"
+        - "/home/sam/.local/bin"
+        - "/home/sam/.local/bin"
+        - "/home/sam/cmake-linux-x86/bin"
+        - "/home/sam/Android/Sdk/emulator"
+        - "/home/sam/Android/Sdk/platform-tools"
+        - "/home/sam/Android/Sdk/cmdline-tools/latest/bin"
+        - "/home/sam/.local/bin"
+        - "/home/sam/cmake-linux-x86/bin"
+        - "/home/sam/Android/Sdk/emulator"
+        - "/home/sam/Android/Sdk/platform-tools"
+        - "/home/sam/Android/Sdk/cmdline-tools/latest/bin"
+        - "/home/sam/.local/bin"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/home/sam/cmake-linux-x86/share/cmake-4.3/Modules/CMakeFindBinUtils.cmake:243 (find_program)"
+      - "/home/sam/cmake-linux-x86/share/cmake-4.3/Modules/CMakeDetermineCXXCompiler.cmake:206 (include)"
+      - "CMakeLists.txt:3 (project)"
+    mode: "program"
+    variable: "CMAKE_ADDR2LINE"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "addr2line"
+    candidate_directories:
+      - "/usr/bin/"
+      - "/home/sam/.elan/bin/"
+      - "/home/sam/flutter/bin/"
+      - "/home/linuxbrew/.linuxbrew/opt/dotnet@9/bin/"
+      - "/home/sam/.local/bin/"
+      - "/home/sam/.codex/tmp/arg0/codex-arg0ac0Dqp/"
+      - "/home/sam/.nvm/versions/node/v24.14.0/lib/node_modules/@openai/codex/node_modules/@openai/codex-linux-x64/vendor/x86_64-unknown-linux-musl/path/"
+      - "/opt/cling_2020-11-05_ROOT-ubuntu2004/bin/"
+      - "/home/sam/.bun/bin/"
+      - "/usr/local/cuda/bin/"
+      - "/home/sam/.openfang/bin/"
+      - "/home/linuxbrew/.linuxbrew/bin/"
+      - "/home/linuxbrew/.linuxbrew/sbin/"
+      - "/home/sam/miniconda3/bin/"
+      - "/home/sam/miniconda3/condabin/"
+      - "/home/sam/.nvm/versions/node/v24.14.0/bin/"
+      - "/home/sam/.juliaup/bin/"
+      - "/usr/local/sbin/"
+      - "/usr/local/bin/"
+      - "/usr/sbin/"
+      - "/sbin/"
+      - "/bin/"
+      - "/usr/games/"
+      - "/usr/local/games/"
+      - "/snap/bin/"
+      - "/home/sam/.dotnet/tools/"
+      - "/home/sam/cmake-linux-x86/bin/"
+      - "/home/sam/Android/Sdk/emulator/"
+      - "/home/sam/Android/Sdk/platform-tools/"
+      - "/home/sam/Android/Sdk/cmdline-tools/latest/bin/"
+    found: "/usr/bin/addr2line"
+    search_context:
+      CMAKE_PREFIX_PATH:
+        - "/home/sam/C_projects/code_graph/build-conan"
+        - "/home/sam/C_projects/code_graph/.conan2/p/opensbaa576ceaa566/p/lib/cmake"
+      ENV{PATH}:
+        - "/home/sam/.elan/bin"
+        - "/home/sam/flutter/bin"
+        - "/home/linuxbrew/.linuxbrew/opt/dotnet@9/bin"
+        - "/home/sam/.local/bin"
+        - "/home/sam/.codex/tmp/arg0/codex-arg0ac0Dqp"
+        - "/home/sam/.nvm/versions/node/v24.14.0/lib/node_modules/@openai/codex/node_modules/@openai/codex-linux-x64/vendor/x86_64-unknown-linux-musl/path"
+        - "/opt/cling_2020-11-05_ROOT-ubuntu2004/bin"
+        - "/home/sam/.bun/bin"
+        - "/home/sam/flutter/bin"
+        - "/usr/local/cuda/bin"
+        - "/home/sam/.openfang/bin"
+        - "/home/linuxbrew/.linuxbrew/bin"
+        - "/home/linuxbrew/.linuxbrew/sbin"
+        - "/opt/cling_2020-11-05_ROOT-ubuntu2004/bin"
+        - "/home/sam/.bun/bin"
+        - "/home/sam/miniconda3/bin"
+        - "/home/sam/miniconda3/condabin"
+        - "/home/sam/flutter/bin"
+        - "/usr/local/cuda/bin"
+        - "/home/sam/.openfang/bin"
+        - "/home/linuxbrew/.linuxbrew/bin"
+        - "/home/linuxbrew/.linuxbrew/sbin"
+        - "/home/sam/.nvm/versions/node/v24.14.0/bin"
+        - "/home/sam/.juliaup/bin"
+        - "/home/sam/.elan/bin"
+        - "/home/sam/flutter/bin"
+        - "/home/linuxbrew/.linuxbrew/opt/dotnet@9/bin"
+        - "/home/sam/.local/bin"
+        - "/usr/local/sbin"
+        - "/usr/local/bin"
+        - "/usr/sbin"
+        - "/usr/bin"
+        - "/sbin"
+        - "/bin"
+        - "/usr/games"
+        - "/usr/local/games"
+        - "/snap/bin"
+        - "/snap/bin"
+        - "/home/sam/.dotnet/tools"
+        - "/home/sam/.local/bin"
+        - "/home/sam/.local/bin"
+        - "/home/sam/cmake-linux-x86/bin"
+        - "/home/sam/Android/Sdk/emulator"
+        - "/home/sam/Android/Sdk/platform-tools"
+        - "/home/sam/Android/Sdk/cmdline-tools/latest/bin"
+        - "/home/sam/.local/bin"
+        - "/home/sam/cmake-linux-x86/bin"
+        - "/home/sam/Android/Sdk/emulator"
+        - "/home/sam/Android/Sdk/platform-tools"
+        - "/home/sam/Android/Sdk/cmdline-tools/latest/bin"
+        - "/home/sam/.local/bin"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/home/sam/cmake-linux-x86/share/cmake-4.3/Modules/CMakeFindBinUtils.cmake:243 (find_program)"
+      - "/home/sam/cmake-linux-x86/share/cmake-4.3/Modules/CMakeDetermineCXXCompiler.cmake:206 (include)"
+      - "CMakeLists.txt:3 (project)"
+    mode: "program"
+    variable: "CMAKE_TAPI"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "tapi"
+    candidate_directories:
+      - "/usr/bin/"
+      - "/home/sam/.elan/bin/"
+      - "/home/sam/flutter/bin/"
+      - "/home/linuxbrew/.linuxbrew/opt/dotnet@9/bin/"
+      - "/home/sam/.local/bin/"
+      - "/home/sam/.codex/tmp/arg0/codex-arg0ac0Dqp/"
+      - "/home/sam/.nvm/versions/node/v24.14.0/lib/node_modules/@openai/codex/node_modules/@openai/codex-linux-x64/vendor/x86_64-unknown-linux-musl/path/"
+      - "/opt/cling_2020-11-05_ROOT-ubuntu2004/bin/"
+      - "/home/sam/.bun/bin/"
+      - "/usr/local/cuda/bin/"
+      - "/home/sam/.openfang/bin/"
+      - "/home/linuxbrew/.linuxbrew/bin/"
+      - "/home/linuxbrew/.linuxbrew/sbin/"
+      - "/home/sam/miniconda3/bin/"
+      - "/home/sam/miniconda3/condabin/"
+      - "/home/sam/.nvm/versions/node/v24.14.0/bin/"
+      - "/home/sam/.juliaup/bin/"
+      - "/usr/local/sbin/"
+      - "/usr/local/bin/"
+      - "/usr/sbin/"
+      - "/sbin/"
+      - "/bin/"
+      - "/usr/games/"
+      - "/usr/local/games/"
+      - "/snap/bin/"
+      - "/home/sam/.dotnet/tools/"
+      - "/home/sam/cmake-linux-x86/bin/"
+      - "/home/sam/Android/Sdk/emulator/"
+      - "/home/sam/Android/Sdk/platform-tools/"
+      - "/home/sam/Android/Sdk/cmdline-tools/latest/bin/"
+    searched_directories:
+      - "/usr/bin/tapi"
+      - "/home/sam/.elan/bin/tapi"
+      - "/home/sam/flutter/bin/tapi"
+      - "/home/linuxbrew/.linuxbrew/opt/dotnet@9/bin/tapi"
+      - "/home/sam/.local/bin/tapi"
+      - "/home/sam/.codex/tmp/arg0/codex-arg0ac0Dqp/tapi"
+      - "/home/sam/.nvm/versions/node/v24.14.0/lib/node_modules/@openai/codex/node_modules/@openai/codex-linux-x64/vendor/x86_64-unknown-linux-musl/path/tapi"
+      - "/opt/cling_2020-11-05_ROOT-ubuntu2004/bin/tapi"
+      - "/home/sam/.bun/bin/tapi"
+      - "/usr/local/cuda/bin/tapi"
+      - "/home/sam/.openfang/bin/tapi"
+      - "/home/linuxbrew/.linuxbrew/bin/tapi"
+      - "/home/linuxbrew/.linuxbrew/sbin/tapi"
+      - "/home/sam/miniconda3/bin/tapi"
+      - "/home/sam/miniconda3/condabin/tapi"
+      - "/home/sam/.nvm/versions/node/v24.14.0/bin/tapi"
+      - "/home/sam/.juliaup/bin/tapi"
+      - "/usr/local/sbin/tapi"
+      - "/usr/local/bin/tapi"
+      - "/usr/sbin/tapi"
+      - "/sbin/tapi"
+      - "/bin/tapi"
+      - "/usr/games/tapi"
+      - "/usr/local/games/tapi"
+      - "/snap/bin/tapi"
+      - "/home/sam/.dotnet/tools/tapi"
+      - "/home/sam/cmake-linux-x86/bin/tapi"
+      - "/home/sam/Android/Sdk/emulator/tapi"
+      - "/home/sam/Android/Sdk/platform-tools/tapi"
+      - "/home/sam/Android/Sdk/cmdline-tools/latest/bin/tapi"
+    found: false
+    search_context:
+      CMAKE_PREFIX_PATH:
+        - "/home/sam/C_projects/code_graph/build-conan"
+        - "/home/sam/C_projects/code_graph/.conan2/p/opensbaa576ceaa566/p/lib/cmake"
+      ENV{PATH}:
+        - "/home/sam/.elan/bin"
+        - "/home/sam/flutter/bin"
+        - "/home/linuxbrew/.linuxbrew/opt/dotnet@9/bin"
+        - "/home/sam/.local/bin"
+        - "/home/sam/.codex/tmp/arg0/codex-arg0ac0Dqp"
+        - "/home/sam/.nvm/versions/node/v24.14.0/lib/node_modules/@openai/codex/node_modules/@openai/codex-linux-x64/vendor/x86_64-unknown-linux-musl/path"
+        - "/opt/cling_2020-11-05_ROOT-ubuntu2004/bin"
+        - "/home/sam/.bun/bin"
+        - "/home/sam/flutter/bin"
+        - "/usr/local/cuda/bin"
+        - "/home/sam/.openfang/bin"
+        - "/home/linuxbrew/.linuxbrew/bin"
+        - "/home/linuxbrew/.linuxbrew/sbin"
+        - "/opt/cling_2020-11-05_ROOT-ubuntu2004/bin"
+        - "/home/sam/.bun/bin"
+        - "/home/sam/miniconda3/bin"
+        - "/home/sam/miniconda3/condabin"
+        - "/home/sam/flutter/bin"
+        - "/usr/local/cuda/bin"
+        - "/home/sam/.openfang/bin"
+        - "/home/linuxbrew/.linuxbrew/bin"
+        - "/home/linuxbrew/.linuxbrew/sbin"
+        - "/home/sam/.nvm/versions/node/v24.14.0/bin"
+        - "/home/sam/.juliaup/bin"
+        - "/home/sam/.elan/bin"
+        - "/home/sam/flutter/bin"
+        - "/home/linuxbrew/.linuxbrew/opt/dotnet@9/bin"
+        - "/home/sam/.local/bin"
+        - "/usr/local/sbin"
+        - "/usr/local/bin"
+        - "/usr/sbin"
+        - "/usr/bin"
+        - "/sbin"
+        - "/bin"
+        - "/usr/games"
+        - "/usr/local/games"
+        - "/snap/bin"
+        - "/snap/bin"
+        - "/home/sam/.dotnet/tools"
+        - "/home/sam/.local/bin"
+        - "/home/sam/.local/bin"
+        - "/home/sam/cmake-linux-x86/bin"
+        - "/home/sam/Android/Sdk/emulator"
+        - "/home/sam/Android/Sdk/platform-tools"
+        - "/home/sam/Android/Sdk/cmdline-tools/latest/bin"
+        - "/home/sam/.local/bin"
+        - "/home/sam/cmake-linux-x86/bin"
+        - "/home/sam/Android/Sdk/emulator"
+        - "/home/sam/Android/Sdk/platform-tools"
+        - "/home/sam/Android/Sdk/cmdline-tools/latest/bin"
+        - "/home/sam/.local/bin"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/home/sam/cmake-linux-x86/share/cmake-4.3/Modules/Compiler/GNU-FindBinUtils.cmake:18 (find_program)"
+      - "/home/sam/cmake-linux-x86/share/cmake-4.3/Modules/CMakeDetermineCXXCompiler.cmake:207 (include)"
+      - "CMakeLists.txt:3 (project)"
+    mode: "program"
+    variable: "CMAKE_CXX_COMPILER_AR"
+    description: "A wrapper around 'ar' adding the appropriate '--plugin' option for the GCC compiler"
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "gcc-ar-13.3"
+      - "gcc-ar-13"
+      - "gcc-ar13"
+      - "gcc-ar"
+    candidate_directories:
+      - "/usr/bin/"
+      - "/home/sam/.elan/bin/"
+      - "/home/sam/flutter/bin/"
+      - "/home/linuxbrew/.linuxbrew/opt/dotnet@9/bin/"
+      - "/home/sam/.local/bin/"
+      - "/home/sam/.codex/tmp/arg0/codex-arg0ac0Dqp/"
+      - "/home/sam/.nvm/versions/node/v24.14.0/lib/node_modules/@openai/codex/node_modules/@openai/codex-linux-x64/vendor/x86_64-unknown-linux-musl/path/"
+      - "/opt/cling_2020-11-05_ROOT-ubuntu2004/bin/"
+      - "/home/sam/.bun/bin/"
+      - "/usr/local/cuda/bin/"
+      - "/home/sam/.openfang/bin/"
+      - "/home/linuxbrew/.linuxbrew/bin/"
+      - "/home/linuxbrew/.linuxbrew/sbin/"
+      - "/home/sam/miniconda3/bin/"
+      - "/home/sam/miniconda3/condabin/"
+      - "/home/sam/.nvm/versions/node/v24.14.0/bin/"
+      - "/home/sam/.juliaup/bin/"
+      - "/usr/local/sbin/"
+      - "/usr/local/bin/"
+      - "/usr/sbin/"
+      - "/sbin/"
+      - "/bin/"
+      - "/usr/games/"
+      - "/usr/local/games/"
+      - "/snap/bin/"
+      - "/home/sam/.dotnet/tools/"
+      - "/home/sam/cmake-linux-x86/bin/"
+      - "/home/sam/Android/Sdk/emulator/"
+      - "/home/sam/Android/Sdk/platform-tools/"
+      - "/home/sam/Android/Sdk/cmdline-tools/latest/bin/"
+    searched_directories:
+      - "/usr/bin/gcc-ar-13.3"
+      - "/home/sam/.elan/bin/gcc-ar-13.3"
+      - "/home/sam/flutter/bin/gcc-ar-13.3"
+      - "/home/linuxbrew/.linuxbrew/opt/dotnet@9/bin/gcc-ar-13.3"
+      - "/home/sam/.local/bin/gcc-ar-13.3"
+      - "/home/sam/.codex/tmp/arg0/codex-arg0ac0Dqp/gcc-ar-13.3"
+      - "/home/sam/.nvm/versions/node/v24.14.0/lib/node_modules/@openai/codex/node_modules/@openai/codex-linux-x64/vendor/x86_64-unknown-linux-musl/path/gcc-ar-13.3"
+      - "/opt/cling_2020-11-05_ROOT-ubuntu2004/bin/gcc-ar-13.3"
+      - "/home/sam/.bun/bin/gcc-ar-13.3"
+      - "/usr/local/cuda/bin/gcc-ar-13.3"
+      - "/home/sam/.openfang/bin/gcc-ar-13.3"
+      - "/home/linuxbrew/.linuxbrew/bin/gcc-ar-13.3"
+      - "/home/linuxbrew/.linuxbrew/sbin/gcc-ar-13.3"
+      - "/home/sam/miniconda3/bin/gcc-ar-13.3"
+      - "/home/sam/miniconda3/condabin/gcc-ar-13.3"
+      - "/home/sam/.nvm/versions/node/v24.14.0/bin/gcc-ar-13.3"
+      - "/home/sam/.juliaup/bin/gcc-ar-13.3"
+      - "/usr/local/sbin/gcc-ar-13.3"
+      - "/usr/local/bin/gcc-ar-13.3"
+      - "/usr/sbin/gcc-ar-13.3"
+      - "/sbin/gcc-ar-13.3"
+      - "/bin/gcc-ar-13.3"
+      - "/usr/games/gcc-ar-13.3"
+      - "/usr/local/games/gcc-ar-13.3"
+      - "/snap/bin/gcc-ar-13.3"
+      - "/home/sam/.dotnet/tools/gcc-ar-13.3"
+      - "/home/sam/cmake-linux-x86/bin/gcc-ar-13.3"
+      - "/home/sam/Android/Sdk/emulator/gcc-ar-13.3"
+      - "/home/sam/Android/Sdk/platform-tools/gcc-ar-13.3"
+      - "/home/sam/Android/Sdk/cmdline-tools/latest/bin/gcc-ar-13.3"
+    found: "/usr/bin/gcc-ar-13"
+    search_context:
+      CMAKE_PREFIX_PATH:
+        - "/home/sam/C_projects/code_graph/build-conan"
+        - "/home/sam/C_projects/code_graph/.conan2/p/opensbaa576ceaa566/p/lib/cmake"
+      ENV{PATH}:
+        - "/home/sam/.elan/bin"
+        - "/home/sam/flutter/bin"
+        - "/home/linuxbrew/.linuxbrew/opt/dotnet@9/bin"
+        - "/home/sam/.local/bin"
+        - "/home/sam/.codex/tmp/arg0/codex-arg0ac0Dqp"
+        - "/home/sam/.nvm/versions/node/v24.14.0/lib/node_modules/@openai/codex/node_modules/@openai/codex-linux-x64/vendor/x86_64-unknown-linux-musl/path"
+        - "/opt/cling_2020-11-05_ROOT-ubuntu2004/bin"
+        - "/home/sam/.bun/bin"
+        - "/home/sam/flutter/bin"
+        - "/usr/local/cuda/bin"
+        - "/home/sam/.openfang/bin"
+        - "/home/linuxbrew/.linuxbrew/bin"
+        - "/home/linuxbrew/.linuxbrew/sbin"
+        - "/opt/cling_2020-11-05_ROOT-ubuntu2004/bin"
+        - "/home/sam/.bun/bin"
+        - "/home/sam/miniconda3/bin"
+        - "/home/sam/miniconda3/condabin"
+        - "/home/sam/flutter/bin"
+        - "/usr/local/cuda/bin"
+        - "/home/sam/.openfang/bin"
+        - "/home/linuxbrew/.linuxbrew/bin"
+        - "/home/linuxbrew/.linuxbrew/sbin"
+        - "/home/sam/.nvm/versions/node/v24.14.0/bin"
+        - "/home/sam/.juliaup/bin"
+        - "/home/sam/.elan/bin"
+        - "/home/sam/flutter/bin"
+        - "/home/linuxbrew/.linuxbrew/opt/dotnet@9/bin"
+        - "/home/sam/.local/bin"
+        - "/usr/local/sbin"
+        - "/usr/local/bin"
+        - "/usr/sbin"
+        - "/usr/bin"
+        - "/sbin"
+        - "/bin"
+        - "/usr/games"
+        - "/usr/local/games"
+        - "/snap/bin"
+        - "/snap/bin"
+        - "/home/sam/.dotnet/tools"
+        - "/home/sam/.local/bin"
+        - "/home/sam/.local/bin"
+        - "/home/sam/cmake-linux-x86/bin"
+        - "/home/sam/Android/Sdk/emulator"
+        - "/home/sam/Android/Sdk/platform-tools"
+        - "/home/sam/Android/Sdk/cmdline-tools/latest/bin"
+        - "/home/sam/.local/bin"
+        - "/home/sam/cmake-linux-x86/bin"
+        - "/home/sam/Android/Sdk/emulator"
+        - "/home/sam/Android/Sdk/platform-tools"
+        - "/home/sam/Android/Sdk/cmdline-tools/latest/bin"
+        - "/home/sam/.local/bin"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/home/sam/cmake-linux-x86/share/cmake-4.3/Modules/Compiler/GNU-FindBinUtils.cmake:30 (find_program)"
+      - "/home/sam/cmake-linux-x86/share/cmake-4.3/Modules/CMakeDetermineCXXCompiler.cmake:207 (include)"
+      - "CMakeLists.txt:3 (project)"
+    mode: "program"
+    variable: "CMAKE_CXX_COMPILER_RANLIB"
+    description: "A wrapper around 'ranlib' adding the appropriate '--plugin' option for the GCC compiler"
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "gcc-ranlib-13.3"
+      - "gcc-ranlib-13"
+      - "gcc-ranlib13"
+      - "gcc-ranlib"
+    candidate_directories:
+      - "/usr/bin/"
+      - "/home/sam/.elan/bin/"
+      - "/home/sam/flutter/bin/"
+      - "/home/linuxbrew/.linuxbrew/opt/dotnet@9/bin/"
+      - "/home/sam/.local/bin/"
+      - "/home/sam/.codex/tmp/arg0/codex-arg0ac0Dqp/"
+      - "/home/sam/.nvm/versions/node/v24.14.0/lib/node_modules/@openai/codex/node_modules/@openai/codex-linux-x64/vendor/x86_64-unknown-linux-musl/path/"
+      - "/opt/cling_2020-11-05_ROOT-ubuntu2004/bin/"
+      - "/home/sam/.bun/bin/"
+      - "/usr/local/cuda/bin/"
+      - "/home/sam/.openfang/bin/"
+      - "/home/linuxbrew/.linuxbrew/bin/"
+      - "/home/linuxbrew/.linuxbrew/sbin/"
+      - "/home/sam/miniconda3/bin/"
+      - "/home/sam/miniconda3/condabin/"
+      - "/home/sam/.nvm/versions/node/v24.14.0/bin/"
+      - "/home/sam/.juliaup/bin/"
+      - "/usr/local/sbin/"
+      - "/usr/local/bin/"
+      - "/usr/sbin/"
+      - "/sbin/"
+      - "/bin/"
+      - "/usr/games/"
+      - "/usr/local/games/"
+      - "/snap/bin/"
+      - "/home/sam/.dotnet/tools/"
+      - "/home/sam/cmake-linux-x86/bin/"
+      - "/home/sam/Android/Sdk/emulator/"
+      - "/home/sam/Android/Sdk/platform-tools/"
+      - "/home/sam/Android/Sdk/cmdline-tools/latest/bin/"
+    searched_directories:
+      - "/usr/bin/gcc-ranlib-13.3"
+      - "/home/sam/.elan/bin/gcc-ranlib-13.3"
+      - "/home/sam/flutter/bin/gcc-ranlib-13.3"
+      - "/home/linuxbrew/.linuxbrew/opt/dotnet@9/bin/gcc-ranlib-13.3"
+      - "/home/sam/.local/bin/gcc-ranlib-13.3"
+      - "/home/sam/.codex/tmp/arg0/codex-arg0ac0Dqp/gcc-ranlib-13.3"
+      - "/home/sam/.nvm/versions/node/v24.14.0/lib/node_modules/@openai/codex/node_modules/@openai/codex-linux-x64/vendor/x86_64-unknown-linux-musl/path/gcc-ranlib-13.3"
+      - "/opt/cling_2020-11-05_ROOT-ubuntu2004/bin/gcc-ranlib-13.3"
+      - "/home/sam/.bun/bin/gcc-ranlib-13.3"
+      - "/usr/local/cuda/bin/gcc-ranlib-13.3"
+      - "/home/sam/.openfang/bin/gcc-ranlib-13.3"
+      - "/home/linuxbrew/.linuxbrew/bin/gcc-ranlib-13.3"
+      - "/home/linuxbrew/.linuxbrew/sbin/gcc-ranlib-13.3"
+      - "/home/sam/miniconda3/bin/gcc-ranlib-13.3"
+      - "/home/sam/miniconda3/condabin/gcc-ranlib-13.3"
+      - "/home/sam/.nvm/versions/node/v24.14.0/bin/gcc-ranlib-13.3"
+      - "/home/sam/.juliaup/bin/gcc-ranlib-13.3"
+      - "/usr/local/sbin/gcc-ranlib-13.3"
+      - "/usr/local/bin/gcc-ranlib-13.3"
+      - "/usr/sbin/gcc-ranlib-13.3"
+      - "/sbin/gcc-ranlib-13.3"
+      - "/bin/gcc-ranlib-13.3"
+      - "/usr/games/gcc-ranlib-13.3"
+      - "/usr/local/games/gcc-ranlib-13.3"
+      - "/snap/bin/gcc-ranlib-13.3"
+      - "/home/sam/.dotnet/tools/gcc-ranlib-13.3"
+      - "/home/sam/cmake-linux-x86/bin/gcc-ranlib-13.3"
+      - "/home/sam/Android/Sdk/emulator/gcc-ranlib-13.3"
+      - "/home/sam/Android/Sdk/platform-tools/gcc-ranlib-13.3"
+      - "/home/sam/Android/Sdk/cmdline-tools/latest/bin/gcc-ranlib-13.3"
+    found: "/usr/bin/gcc-ranlib-13"
+    search_context:
+      CMAKE_PREFIX_PATH:
+        - "/home/sam/C_projects/code_graph/build-conan"
+        - "/home/sam/C_projects/code_graph/.conan2/p/opensbaa576ceaa566/p/lib/cmake"
+      ENV{PATH}:
+        - "/home/sam/.elan/bin"
+        - "/home/sam/flutter/bin"
+        - "/home/linuxbrew/.linuxbrew/opt/dotnet@9/bin"
+        - "/home/sam/.local/bin"
+        - "/home/sam/.codex/tmp/arg0/codex-arg0ac0Dqp"
+        - "/home/sam/.nvm/versions/node/v24.14.0/lib/node_modules/@openai/codex/node_modules/@openai/codex-linux-x64/vendor/x86_64-unknown-linux-musl/path"
+        - "/opt/cling_2020-11-05_ROOT-ubuntu2004/bin"
+        - "/home/sam/.bun/bin"
+        - "/home/sam/flutter/bin"
+        - "/usr/local/cuda/bin"
+        - "/home/sam/.openfang/bin"
+        - "/home/linuxbrew/.linuxbrew/bin"
+        - "/home/linuxbrew/.linuxbrew/sbin"
+        - "/opt/cling_2020-11-05_ROOT-ubuntu2004/bin"
+        - "/home/sam/.bun/bin"
+        - "/home/sam/miniconda3/bin"
+        - "/home/sam/miniconda3/condabin"
+        - "/home/sam/flutter/bin"
+        - "/usr/local/cuda/bin"
+        - "/home/sam/.openfang/bin"
+        - "/home/linuxbrew/.linuxbrew/bin"
+        - "/home/linuxbrew/.linuxbrew/sbin"
+        - "/home/sam/.nvm/versions/node/v24.14.0/bin"
+        - "/home/sam/.juliaup/bin"
+        - "/home/sam/.elan/bin"
+        - "/home/sam/flutter/bin"
+        - "/home/linuxbrew/.linuxbrew/opt/dotnet@9/bin"
+        - "/home/sam/.local/bin"
+        - "/usr/local/sbin"
+        - "/usr/local/bin"
+        - "/usr/sbin"
+        - "/usr/bin"
+        - "/sbin"
+        - "/bin"
+        - "/usr/games"
+        - "/usr/local/games"
+        - "/snap/bin"
+        - "/snap/bin"
+        - "/home/sam/.dotnet/tools"
+        - "/home/sam/.local/bin"
+        - "/home/sam/.local/bin"
+        - "/home/sam/cmake-linux-x86/bin"
+        - "/home/sam/Android/Sdk/emulator"
+        - "/home/sam/Android/Sdk/platform-tools"
+        - "/home/sam/Android/Sdk/cmdline-tools/latest/bin"
+        - "/home/sam/.local/bin"
+        - "/home/sam/cmake-linux-x86/bin"
+        - "/home/sam/Android/Sdk/emulator"
+        - "/home/sam/Android/Sdk/platform-tools"
+        - "/home/sam/Android/Sdk/cmdline-tools/latest/bin"
+        - "/home/sam/.local/bin"
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/home/sam/cmake-linux-x86/share/cmake-4.3/Modules/CMakeDetermineCompilerABI.cmake:83 (try_compile)"
+      - "/home/sam/cmake-linux-x86/share/cmake-4.3/Modules/CMakeTestCXXCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:3 (project)"
+    checks:
+      - "Detecting CXX compiler ABI info"
+    directories:
+      source: "/home/sam/C_projects/code_graph/build-conan/CMakeFiles/CMakeScratch/TryCompile-LijQbf"
+      binary: "/home/sam/C_projects/code_graph/build-conan/CMakeFiles/CMakeScratch/TryCompile-LijQbf"
+    cmakeVariables:
+      CMAKE_CXX_FLAGS: "-m64"
+      CMAKE_CXX_FLAGS_DEBUG: "-g"
+      CMAKE_CXX_SCAN_FOR_MODULES: "OFF"
+      CMAKE_CXX_STDLIB_MODULES_JSON: ""
+      CMAKE_EXE_LINKER_FLAGS: "-m64"
+      CMAKE_MODULE_PATH: "/home/sam/C_projects/code_graph/build-conan;/home/sam/C_projects/code_graph/.conan2/p/opensbaa576ceaa566/p/lib/cmake"
+    buildResult:
+      variable: "CMAKE_CXX_ABI_COMPILED"
+      cached: true
+      stdout: |
+        Change Dir: '/home/sam/C_projects/code_graph/build-conan/CMakeFiles/CMakeScratch/TryCompile-LijQbf'
+        
+        Run Build Command(s): /home/sam/cmake-linux-x86/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_ac201/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_ac201.dir/build.make CMakeFiles/cmTC_ac201.dir/build
+        gmake[1]: Entering directory '/home/sam/C_projects/code_graph/build-conan/CMakeFiles/CMakeScratch/TryCompile-LijQbf'
+        Building CXX object CMakeFiles/cmTC_ac201.dir/CMakeCXXCompilerABI.cpp.o
+        /usr/bin/c++   -m64  -std=gnu++17   -v -o CMakeFiles/cmTC_ac201.dir/CMakeCXXCompilerABI.cpp.o -c /home/sam/cmake-linux-x86/share/cmake-4.3/Modules/CMakeCXXCompilerABI.cpp
+        Using built-in specs.
+        COLLECT_GCC=/usr/bin/c++
+        OFFLOAD_TARGET_NAMES=nvptx-none:amdgcn-amdhsa
+        OFFLOAD_TARGET_DEFAULT=1
+        Target: x86_64-linux-gnu
+        Configured with: ../src/configure -v --with-pkgversion='Ubuntu 13.3.0-6ubuntu2~24.04.1' --with-bugurl=file:///usr/share/doc/gcc-13/README.Bugs --enable-languages=c,ada,c++,go,d,fortran,objc,obj-c++,m2 --prefix=/usr --with-gcc-major-version-only --program-suffix=-13 --program-prefix=x86_64-linux-gnu- --enable-shared --enable-linker-build-id --libexecdir=/usr/libexec --without-included-gettext --enable-threads=posix --libdir=/usr/lib --enable-nls --enable-bootstrap --enable-clocale=gnu --enable-libstdcxx-debug --enable-libstdcxx-time=yes --with-default-libstdcxx-abi=new --enable-libstdcxx-backtrace --enable-gnu-unique-object --disable-vtable-verify --enable-plugin --enable-default-pie --with-system-zlib --enable-libphobos-checking=release --with-target-system-zlib=auto --enable-objc-gc=auto --enable-multiarch --disable-werror --enable-cet --with-arch-32=i686 --with-abi=m64 --with-multilib-list=m32,m64,mx32 --enable-multilib --with-tune=generic --enable-offload-targets=nvptx-none=/build/gcc-13-EldibY/gcc-13-13.3.0/debian/tmp-nvptx/usr,amdgcn-amdhsa=/build/gcc-13-EldibY/gcc-13-13.3.0/debian/tmp-gcn/usr --enable-offload-defaulted --without-cuda-driver --enable-checking=release --build=x86_64-linux-gnu --host=x86_64-linux-gnu --target=x86_64-linux-gnu --with-build-config=bootstrap-lto-lean --enable-link-serialization=2
+        Thread model: posix
+        Supported LTO compression algorithms: zlib zstd
+        gcc version 13.3.0 (Ubuntu 13.3.0-6ubuntu2~24.04.1) 
+        COLLECT_GCC_OPTIONS='-m64' '-std=gnu++17' '-v' '-o' 'CMakeFiles/cmTC_ac201.dir/CMakeCXXCompilerABI.cpp.o' '-c' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_ac201.dir/'
+         /usr/libexec/gcc/x86_64-linux-gnu/13/cc1plus -quiet -v -imultiarch x86_64-linux-gnu -D_GNU_SOURCE /home/sam/cmake-linux-x86/share/cmake-4.3/Modules/CMakeCXXCompilerABI.cpp -quiet -dumpdir CMakeFiles/cmTC_ac201.dir/ -dumpbase CMakeCXXCompilerABI.cpp.cpp -dumpbase-ext .cpp -m64 -mtune=generic -march=x86-64 -std=gnu++17 -version -fasynchronous-unwind-tables -fstack-protector-strong -Wformat -Wformat-security -fstack-clash-protection -fcf-protection -o /tmp/ccl7OFlD.s
+        GNU C++17 (Ubuntu 13.3.0-6ubuntu2~24.04.1) version 13.3.0 (x86_64-linux-gnu)
+        	compiled by GNU C version 13.3.0, GMP version 6.3.0, MPFR version 4.2.1, MPC version 1.3.1, isl version isl-0.26-GMP
+        
+        GGC heuristics: --param ggc-min-expand=100 --param ggc-min-heapsize=131072
+        ignoring duplicate directory "/usr/include/x86_64-linux-gnu/c++/13"
+        ignoring nonexistent directory "/usr/local/include/x86_64-linux-gnu"
+        ignoring nonexistent directory "/usr/lib/gcc/x86_64-linux-gnu/13/include-fixed/x86_64-linux-gnu"
+        ignoring nonexistent directory "/usr/lib/gcc/x86_64-linux-gnu/13/include-fixed"
+        ignoring nonexistent directory "/usr/lib/gcc/x86_64-linux-gnu/13/../../../../x86_64-linux-gnu/include"
+        #include "..." search starts here:
+        #include <...> search starts here:
+         /usr/include/c++/13
+         /usr/include/x86_64-linux-gnu/c++/13
+         /usr/include/c++/13/backward
+         /usr/lib/gcc/x86_64-linux-gnu/13/include
+         /usr/local/include
+         /usr/include/x86_64-linux-gnu
+         /usr/include
+        End of search list.
+        Compiler executable checksum: 7896445e4990772fdae9dc0659a99266
+        COLLECT_GCC_OPTIONS='-m64' '-std=gnu++17' '-v' '-o' 'CMakeFiles/cmTC_ac201.dir/CMakeCXXCompilerABI.cpp.o' '-c' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_ac201.dir/'
+         as -v --64 -o CMakeFiles/cmTC_ac201.dir/CMakeCXXCompilerABI.cpp.o /tmp/ccl7OFlD.s
+        GNU assembler version 2.42 (x86_64-linux-gnu) using BFD version (GNU Binutils for Ubuntu) 2.42
+        COMPILER_PATH=/usr/libexec/gcc/x86_64-linux-gnu/13/:/usr/libexec/gcc/x86_64-linux-gnu/13/:/usr/libexec/gcc/x86_64-linux-gnu/:/usr/lib/gcc/x86_64-linux-gnu/13/:/usr/lib/gcc/x86_64-linux-gnu/
+        LIBRARY_PATH=/usr/lib/gcc/x86_64-linux-gnu/13/:/usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/:/usr/lib/gcc/x86_64-linux-gnu/13/../../../../lib/:/lib/x86_64-linux-gnu/:/lib/../lib/:/usr/lib/x86_64-linux-gnu/:/usr/lib/../lib/:/usr/lib/gcc/x86_64-linux-gnu/13/../../../:/lib/:/usr/lib/
+        COLLECT_GCC_OPTIONS='-m64' '-std=gnu++17' '-v' '-o' 'CMakeFiles/cmTC_ac201.dir/CMakeCXXCompilerABI.cpp.o' '-c' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_ac201.dir/CMakeCXXCompilerABI.cpp.'
+        Linking CXX executable cmTC_ac201
+        /home/sam/cmake-linux-x86/bin/cmake -E cmake_link_script CMakeFiles/cmTC_ac201.dir/link.txt --verbose=1
+        Using built-in specs.
+        COLLECT_GCC=/usr/bin/c++
+        COLLECT_LTO_WRAPPER=/usr/libexec/gcc/x86_64-linux-gnu/13/lto-wrapper
+        OFFLOAD_TARGET_NAMES=nvptx-none:amdgcn-amdhsa
+        OFFLOAD_TARGET_DEFAULT=1
+        Target: x86_64-linux-gnu
+        Configured with: ../src/configure -v --with-pkgversion='Ubuntu 13.3.0-6ubuntu2~24.04.1' --with-bugurl=file:///usr/share/doc/gcc-13/README.Bugs --enable-languages=c,ada,c++,go,d,fortran,objc,obj-c++,m2 --prefix=/usr --with-gcc-major-version-only --program-suffix=-13 --program-prefix=x86_64-linux-gnu- --enable-shared --enable-linker-build-id --libexecdir=/usr/libexec --without-included-gettext --enable-threads=posix --libdir=/usr/lib --enable-nls --enable-bootstrap --enable-clocale=gnu --enable-libstdcxx-debug --enable-libstdcxx-time=yes --with-default-libstdcxx-abi=new --enable-libstdcxx-backtrace --enable-gnu-unique-object --disable-vtable-verify --enable-plugin --enable-default-pie --with-system-zlib --enable-libphobos-checking=release --with-target-system-zlib=auto --enable-objc-gc=auto --enable-multiarch --disable-werror --enable-cet --with-arch-32=i686 --with-abi=m64 --with-multilib-list=m32,m64,mx32 --enable-multilib --with-tune=generic --enable-offload-targets=nvptx-none=/build/gcc-13-EldibY/gcc-13-13.3.0/debian/tmp-nvptx/usr,amdgcn-amdhsa=/build/gcc-13-EldibY/gcc-13-13.3.0/debian/tmp-gcn/usr --enable-offload-defaulted --without-cuda-driver --enable-checking=release --build=x86_64-linux-gnu --host=x86_64-linux-gnu --target=x86_64-linux-gnu --with-build-config=bootstrap-lto-lean --enable-link-serialization=2
+        Thread model: posix
+        Supported LTO compression algorithms: zlib zstd
+        gcc version 13.3.0 (Ubuntu 13.3.0-6ubuntu2~24.04.1) 
+        COMPILER_PATH=/usr/libexec/gcc/x86_64-linux-gnu/13/:/usr/libexec/gcc/x86_64-linux-gnu/13/:/usr/libexec/gcc/x86_64-linux-gnu/:/usr/lib/gcc/x86_64-linux-gnu/13/:/usr/lib/gcc/x86_64-linux-gnu/
+        LIBRARY_PATH=/usr/lib/gcc/x86_64-linux-gnu/13/:/usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/:/usr/lib/gcc/x86_64-linux-gnu/13/../../../../lib/:/lib/x86_64-linux-gnu/:/lib/../lib/:/usr/lib/x86_64-linux-gnu/:/usr/lib/../lib/:/usr/lib/gcc/x86_64-linux-gnu/13/../../../:/lib/:/usr/lib/
+        COLLECT_GCC_OPTIONS='-m64' '-v' '-o' 'cmTC_ac201' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'cmTC_ac201.'
+         /usr/libexec/gcc/x86_64-linux-gnu/13/collect2 -plugin /usr/libexec/gcc/x86_64-linux-gnu/13/liblto_plugin.so -plugin-opt=/usr/libexec/gcc/x86_64-linux-gnu/13/lto-wrapper -plugin-opt=-fresolution=/tmp/ccAbWm4c.res -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc --build-id --eh-frame-hdr -m elf_x86_64 --hash-style=gnu --as-needed -dynamic-linker /lib64/ld-linux-x86-64.so.2 -pie -z now -z relro -o cmTC_ac201 /usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/Scrt1.o /usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/crti.o /usr/lib/gcc/x86_64-linux-gnu/13/crtbeginS.o -L/usr/lib/gcc/x86_64-linux-gnu/13 -L/usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu -L/usr/lib/gcc/x86_64-linux-gnu/13/../../../../lib -L/lib/x86_64-linux-gnu -L/lib/../lib -L/usr/lib/x86_64-linux-gnu -L/usr/lib/../lib -L/usr/lib/gcc/x86_64-linux-gnu/13/../../.. -v CMakeFiles/cmTC_ac201.dir/CMakeCXXCompilerABI.cpp.o -lstdc++ -lm -lgcc_s -lgcc -lc -lgcc_s -lgcc /usr/lib/gcc/x86_64-linux-gnu/13/crtendS.o /usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/crtn.o
+        collect2 version 13.3.0
+        /usr/bin/ld -plugin /usr/libexec/gcc/x86_64-linux-gnu/13/liblto_plugin.so -plugin-opt=/usr/libexec/gcc/x86_64-linux-gnu/13/lto-wrapper -plugin-opt=-fresolution=/tmp/ccAbWm4c.res -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc --build-id --eh-frame-hdr -m elf_x86_64 --hash-style=gnu --as-needed -dynamic-linker /lib64/ld-linux-x86-64.so.2 -pie -z now -z relro -o cmTC_ac201 /usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/Scrt1.o /usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/crti.o /usr/lib/gcc/x86_64-linux-gnu/13/crtbeginS.o -L/usr/lib/gcc/x86_64-linux-gnu/13 -L/usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu -L/usr/lib/gcc/x86_64-linux-gnu/13/../../../../lib -L/lib/x86_64-linux-gnu -L/lib/../lib -L/usr/lib/x86_64-linux-gnu -L/usr/lib/../lib -L/usr/lib/gcc/x86_64-linux-gnu/13/../../.. -v CMakeFiles/cmTC_ac201.dir/CMakeCXXCompilerABI.cpp.o -lstdc++ -lm -lgcc_s -lgcc -lc -lgcc_s -lgcc /usr/lib/gcc/x86_64-linux-gnu/13/crtendS.o /usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/crtn.o
+        GNU ld (GNU Binutils for Ubuntu) 2.42
+        COLLECT_GCC_OPTIONS='-m64' '-v' '-o' 'cmTC_ac201' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'cmTC_ac201.'
+        /usr/bin/c++ -m64  -m64 -v -Wl,-v CMakeFiles/cmTC_ac201.dir/CMakeCXXCompilerABI.cpp.o -o cmTC_ac201
+        gmake[1]: Leaving directory '/home/sam/C_projects/code_graph/build-conan/CMakeFiles/CMakeScratch/TryCompile-LijQbf'
+        
+      exitCode: 0
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/home/sam/cmake-linux-x86/share/cmake-4.3/Modules/CMakeDetermineCompilerABI.cmake:217 (message)"
+      - "/home/sam/cmake-linux-x86/share/cmake-4.3/Modules/CMakeTestCXXCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:3 (project)"
+    message: |
+      Parsed CXX implicit include dir info: rv=done
+        found start of include info
+        found start of implicit include info
+          add: [/usr/include/c++/13]
+          add: [/usr/include/x86_64-linux-gnu/c++/13]
+          add: [/usr/include/c++/13/backward]
+          add: [/usr/lib/gcc/x86_64-linux-gnu/13/include]
+          add: [/usr/local/include]
+          add: [/usr/include/x86_64-linux-gnu]
+          add: [/usr/include]
+        end of search list found
+        collapse include dir [/usr/include/c++/13] ==> [/usr/include/c++/13]
+        collapse include dir [/usr/include/x86_64-linux-gnu/c++/13] ==> [/usr/include/x86_64-linux-gnu/c++/13]
+        collapse include dir [/usr/include/c++/13/backward] ==> [/usr/include/c++/13/backward]
+        collapse include dir [/usr/lib/gcc/x86_64-linux-gnu/13/include] ==> [/usr/lib/gcc/x86_64-linux-gnu/13/include]
+        collapse include dir [/usr/local/include] ==> [/usr/local/include]
+        collapse include dir [/usr/include/x86_64-linux-gnu] ==> [/usr/include/x86_64-linux-gnu]
+        collapse include dir [/usr/include] ==> [/usr/include]
+        implicit include dirs: [/usr/include/c++/13;/usr/include/x86_64-linux-gnu/c++/13;/usr/include/c++/13/backward;/usr/lib/gcc/x86_64-linux-gnu/13/include;/usr/local/include;/usr/include/x86_64-linux-gnu;/usr/include]
+      
+      
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/home/sam/cmake-linux-x86/share/cmake-4.3/Modules/CMakeDetermineCompilerABI.cmake:253 (message)"
+      - "/home/sam/cmake-linux-x86/share/cmake-4.3/Modules/CMakeTestCXXCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:3 (project)"
+    message: |
+      Parsed CXX implicit link information:
+        link line regex: [^( *|.*[/\\])(ld[0-9]*(|\\.[a-rt-z][a-z]*|\\.s[a-np-z][a-z]*|\\.so[a-z]+)|CMAKE_LINK_STARTFILE-NOTFOUND|([^/\\]+-)?ld|collect2)[^/\\]*( |$)]
+        linker tool regex: [^[ 	]*(->|"|[0-9]+>[ 	-]*Build:[ 	0-9]+ ms[ 	]*)?[ 	]*(([^"]*[/\\])?(ld[0-9]*(|\\.[a-rt-z][a-z]*|\\.s[a-np-z][a-z]*|\\.so[a-z]+)))("|,| |$)]
+        ignore line: [Change Dir: '/home/sam/C_projects/code_graph/build-conan/CMakeFiles/CMakeScratch/TryCompile-LijQbf']
+        ignore line: []
+        ignore line: [Run Build Command(s): /home/sam/cmake-linux-x86/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_ac201/fast]
+        ignore line: [/usr/bin/gmake  -f CMakeFiles/cmTC_ac201.dir/build.make CMakeFiles/cmTC_ac201.dir/build]
+        ignore line: [gmake[1]: Entering directory '/home/sam/C_projects/code_graph/build-conan/CMakeFiles/CMakeScratch/TryCompile-LijQbf']
+        ignore line: [Building CXX object CMakeFiles/cmTC_ac201.dir/CMakeCXXCompilerABI.cpp.o]
+        ignore line: [/usr/bin/c++   -m64  -std=gnu++17   -v -o CMakeFiles/cmTC_ac201.dir/CMakeCXXCompilerABI.cpp.o -c /home/sam/cmake-linux-x86/share/cmake-4.3/Modules/CMakeCXXCompilerABI.cpp]
+        ignore line: [Using built-in specs.]
+        ignore line: [COLLECT_GCC=/usr/bin/c++]
+        ignore line: [OFFLOAD_TARGET_NAMES=nvptx-none:amdgcn-amdhsa]
+        ignore line: [OFFLOAD_TARGET_DEFAULT=1]
+        ignore line: [Target: x86_64-linux-gnu]
+        ignore line: [Configured with: ../src/configure -v --with-pkgversion='Ubuntu 13.3.0-6ubuntu2~24.04.1' --with-bugurl=file:///usr/share/doc/gcc-13/README.Bugs --enable-languages=c ada c++ go d fortran objc obj-c++ m2 --prefix=/usr --with-gcc-major-version-only --program-suffix=-13 --program-prefix=x86_64-linux-gnu- --enable-shared --enable-linker-build-id --libexecdir=/usr/libexec --without-included-gettext --enable-threads=posix --libdir=/usr/lib --enable-nls --enable-bootstrap --enable-clocale=gnu --enable-libstdcxx-debug --enable-libstdcxx-time=yes --with-default-libstdcxx-abi=new --enable-libstdcxx-backtrace --enable-gnu-unique-object --disable-vtable-verify --enable-plugin --enable-default-pie --with-system-zlib --enable-libphobos-checking=release --with-target-system-zlib=auto --enable-objc-gc=auto --enable-multiarch --disable-werror --enable-cet --with-arch-32=i686 --with-abi=m64 --with-multilib-list=m32 m64 mx32 --enable-multilib --with-tune=generic --enable-offload-targets=nvptx-none=/build/gcc-13-EldibY/gcc-13-13.3.0/debian/tmp-nvptx/usr amdgcn-amdhsa=/build/gcc-13-EldibY/gcc-13-13.3.0/debian/tmp-gcn/usr --enable-offload-defaulted --without-cuda-driver --enable-checking=release --build=x86_64-linux-gnu --host=x86_64-linux-gnu --target=x86_64-linux-gnu --with-build-config=bootstrap-lto-lean --enable-link-serialization=2]
+        ignore line: [Thread model: posix]
+        ignore line: [Supported LTO compression algorithms: zlib zstd]
+        ignore line: [gcc version 13.3.0 (Ubuntu 13.3.0-6ubuntu2~24.04.1) ]
+        ignore line: [COLLECT_GCC_OPTIONS='-m64' '-std=gnu++17' '-v' '-o' 'CMakeFiles/cmTC_ac201.dir/CMakeCXXCompilerABI.cpp.o' '-c' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_ac201.dir/']
+        ignore line: [ /usr/libexec/gcc/x86_64-linux-gnu/13/cc1plus -quiet -v -imultiarch x86_64-linux-gnu -D_GNU_SOURCE /home/sam/cmake-linux-x86/share/cmake-4.3/Modules/CMakeCXXCompilerABI.cpp -quiet -dumpdir CMakeFiles/cmTC_ac201.dir/ -dumpbase CMakeCXXCompilerABI.cpp.cpp -dumpbase-ext .cpp -m64 -mtune=generic -march=x86-64 -std=gnu++17 -version -fasynchronous-unwind-tables -fstack-protector-strong -Wformat -Wformat-security -fstack-clash-protection -fcf-protection -o /tmp/ccl7OFlD.s]
+        ignore line: [GNU C++17 (Ubuntu 13.3.0-6ubuntu2~24.04.1) version 13.3.0 (x86_64-linux-gnu)]
+        ignore line: [	compiled by GNU C version 13.3.0  GMP version 6.3.0  MPFR version 4.2.1  MPC version 1.3.1  isl version isl-0.26-GMP]
+        ignore line: []
+        ignore line: [GGC heuristics: --param ggc-min-expand=100 --param ggc-min-heapsize=131072]
+        ignore line: [ignoring duplicate directory "/usr/include/x86_64-linux-gnu/c++/13"]
+        ignore line: [ignoring nonexistent directory "/usr/local/include/x86_64-linux-gnu"]
+        ignore line: [ignoring nonexistent directory "/usr/lib/gcc/x86_64-linux-gnu/13/include-fixed/x86_64-linux-gnu"]
+        ignore line: [ignoring nonexistent directory "/usr/lib/gcc/x86_64-linux-gnu/13/include-fixed"]
+        ignore line: [ignoring nonexistent directory "/usr/lib/gcc/x86_64-linux-gnu/13/../../../../x86_64-linux-gnu/include"]
+        ignore line: [#include "..." search starts here:]
+        ignore line: [#include <...> search starts here:]
+        ignore line: [ /usr/include/c++/13]
+        ignore line: [ /usr/include/x86_64-linux-gnu/c++/13]
+        ignore line: [ /usr/include/c++/13/backward]
+        ignore line: [ /usr/lib/gcc/x86_64-linux-gnu/13/include]
+        ignore line: [ /usr/local/include]
+        ignore line: [ /usr/include/x86_64-linux-gnu]
+        ignore line: [ /usr/include]
+        ignore line: [End of search list.]
+        ignore line: [Compiler executable checksum: 7896445e4990772fdae9dc0659a99266]
+        ignore line: [COLLECT_GCC_OPTIONS='-m64' '-std=gnu++17' '-v' '-o' 'CMakeFiles/cmTC_ac201.dir/CMakeCXXCompilerABI.cpp.o' '-c' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_ac201.dir/']
+        ignore line: [ as -v --64 -o CMakeFiles/cmTC_ac201.dir/CMakeCXXCompilerABI.cpp.o /tmp/ccl7OFlD.s]
+        ignore line: [GNU assembler version 2.42 (x86_64-linux-gnu) using BFD version (GNU Binutils for Ubuntu) 2.42]
+        ignore line: [COMPILER_PATH=/usr/libexec/gcc/x86_64-linux-gnu/13/:/usr/libexec/gcc/x86_64-linux-gnu/13/:/usr/libexec/gcc/x86_64-linux-gnu/:/usr/lib/gcc/x86_64-linux-gnu/13/:/usr/lib/gcc/x86_64-linux-gnu/]
+        ignore line: [LIBRARY_PATH=/usr/lib/gcc/x86_64-linux-gnu/13/:/usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/:/usr/lib/gcc/x86_64-linux-gnu/13/../../../../lib/:/lib/x86_64-linux-gnu/:/lib/../lib/:/usr/lib/x86_64-linux-gnu/:/usr/lib/../lib/:/usr/lib/gcc/x86_64-linux-gnu/13/../../../:/lib/:/usr/lib/]
+        ignore line: [COLLECT_GCC_OPTIONS='-m64' '-std=gnu++17' '-v' '-o' 'CMakeFiles/cmTC_ac201.dir/CMakeCXXCompilerABI.cpp.o' '-c' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_ac201.dir/CMakeCXXCompilerABI.cpp.']
+        ignore line: [Linking CXX executable cmTC_ac201]
+        ignore line: [/home/sam/cmake-linux-x86/bin/cmake -E cmake_link_script CMakeFiles/cmTC_ac201.dir/link.txt --verbose=1]
+        ignore line: [Using built-in specs.]
+        ignore line: [COLLECT_GCC=/usr/bin/c++]
+        ignore line: [COLLECT_LTO_WRAPPER=/usr/libexec/gcc/x86_64-linux-gnu/13/lto-wrapper]
+        ignore line: [OFFLOAD_TARGET_NAMES=nvptx-none:amdgcn-amdhsa]
+        ignore line: [OFFLOAD_TARGET_DEFAULT=1]
+        ignore line: [Target: x86_64-linux-gnu]
+        ignore line: [Configured with: ../src/configure -v --with-pkgversion='Ubuntu 13.3.0-6ubuntu2~24.04.1' --with-bugurl=file:///usr/share/doc/gcc-13/README.Bugs --enable-languages=c ada c++ go d fortran objc obj-c++ m2 --prefix=/usr --with-gcc-major-version-only --program-suffix=-13 --program-prefix=x86_64-linux-gnu- --enable-shared --enable-linker-build-id --libexecdir=/usr/libexec --without-included-gettext --enable-threads=posix --libdir=/usr/lib --enable-nls --enable-bootstrap --enable-clocale=gnu --enable-libstdcxx-debug --enable-libstdcxx-time=yes --with-default-libstdcxx-abi=new --enable-libstdcxx-backtrace --enable-gnu-unique-object --disable-vtable-verify --enable-plugin --enable-default-pie --with-system-zlib --enable-libphobos-checking=release --with-target-system-zlib=auto --enable-objc-gc=auto --enable-multiarch --disable-werror --enable-cet --with-arch-32=i686 --with-abi=m64 --with-multilib-list=m32 m64 mx32 --enable-multilib --with-tune=generic --enable-offload-targets=nvptx-none=/build/gcc-13-EldibY/gcc-13-13.3.0/debian/tmp-nvptx/usr amdgcn-amdhsa=/build/gcc-13-EldibY/gcc-13-13.3.0/debian/tmp-gcn/usr --enable-offload-defaulted --without-cuda-driver --enable-checking=release --build=x86_64-linux-gnu --host=x86_64-linux-gnu --target=x86_64-linux-gnu --with-build-config=bootstrap-lto-lean --enable-link-serialization=2]
+        ignore line: [Thread model: posix]
+        ignore line: [Supported LTO compression algorithms: zlib zstd]
+        ignore line: [gcc version 13.3.0 (Ubuntu 13.3.0-6ubuntu2~24.04.1) ]
+        ignore line: [COMPILER_PATH=/usr/libexec/gcc/x86_64-linux-gnu/13/:/usr/libexec/gcc/x86_64-linux-gnu/13/:/usr/libexec/gcc/x86_64-linux-gnu/:/usr/lib/gcc/x86_64-linux-gnu/13/:/usr/lib/gcc/x86_64-linux-gnu/]
+        ignore line: [LIBRARY_PATH=/usr/lib/gcc/x86_64-linux-gnu/13/:/usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/:/usr/lib/gcc/x86_64-linux-gnu/13/../../../../lib/:/lib/x86_64-linux-gnu/:/lib/../lib/:/usr/lib/x86_64-linux-gnu/:/usr/lib/../lib/:/usr/lib/gcc/x86_64-linux-gnu/13/../../../:/lib/:/usr/lib/]
+        ignore line: [COLLECT_GCC_OPTIONS='-m64' '-v' '-o' 'cmTC_ac201' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'cmTC_ac201.']
+        link line: [ /usr/libexec/gcc/x86_64-linux-gnu/13/collect2 -plugin /usr/libexec/gcc/x86_64-linux-gnu/13/liblto_plugin.so -plugin-opt=/usr/libexec/gcc/x86_64-linux-gnu/13/lto-wrapper -plugin-opt=-fresolution=/tmp/ccAbWm4c.res -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc --build-id --eh-frame-hdr -m elf_x86_64 --hash-style=gnu --as-needed -dynamic-linker /lib64/ld-linux-x86-64.so.2 -pie -z now -z relro -o cmTC_ac201 /usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/Scrt1.o /usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/crti.o /usr/lib/gcc/x86_64-linux-gnu/13/crtbeginS.o -L/usr/lib/gcc/x86_64-linux-gnu/13 -L/usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu -L/usr/lib/gcc/x86_64-linux-gnu/13/../../../../lib -L/lib/x86_64-linux-gnu -L/lib/../lib -L/usr/lib/x86_64-linux-gnu -L/usr/lib/../lib -L/usr/lib/gcc/x86_64-linux-gnu/13/../../.. -v CMakeFiles/cmTC_ac201.dir/CMakeCXXCompilerABI.cpp.o -lstdc++ -lm -lgcc_s -lgcc -lc -lgcc_s -lgcc /usr/lib/gcc/x86_64-linux-gnu/13/crtendS.o /usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/crtn.o]
+          arg [/usr/libexec/gcc/x86_64-linux-gnu/13/collect2] ==> ignore
+          arg [-plugin] ==> ignore
+          arg [/usr/libexec/gcc/x86_64-linux-gnu/13/liblto_plugin.so] ==> ignore
+          arg [-plugin-opt=/usr/libexec/gcc/x86_64-linux-gnu/13/lto-wrapper] ==> ignore
+          arg [-plugin-opt=-fresolution=/tmp/ccAbWm4c.res] ==> ignore
+          arg [-plugin-opt=-pass-through=-lgcc_s] ==> ignore
+          arg [-plugin-opt=-pass-through=-lgcc] ==> ignore
+          arg [-plugin-opt=-pass-through=-lc] ==> ignore
+          arg [-plugin-opt=-pass-through=-lgcc_s] ==> ignore
+          arg [-plugin-opt=-pass-through=-lgcc] ==> ignore
+          arg [--build-id] ==> ignore
+          arg [--eh-frame-hdr] ==> ignore
+          arg [-m] ==> ignore
+          arg [elf_x86_64] ==> ignore
+          arg [--hash-style=gnu] ==> ignore
+          arg [--as-needed] ==> ignore
+          arg [-dynamic-linker] ==> ignore
+          arg [/lib64/ld-linux-x86-64.so.2] ==> ignore
+          arg [-pie] ==> ignore
+          arg [-znow] ==> ignore
+          arg [-zrelro] ==> ignore
+          arg [-o] ==> ignore
+          arg [cmTC_ac201] ==> ignore
+          arg [/usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/Scrt1.o] ==> obj [/usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/Scrt1.o]
+          arg [/usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/crti.o] ==> obj [/usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/crti.o]
+          arg [/usr/lib/gcc/x86_64-linux-gnu/13/crtbeginS.o] ==> obj [/usr/lib/gcc/x86_64-linux-gnu/13/crtbeginS.o]
+          arg [-L/usr/lib/gcc/x86_64-linux-gnu/13] ==> dir [/usr/lib/gcc/x86_64-linux-gnu/13]
+          arg [-L/usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu] ==> dir [/usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu]
+          arg [-L/usr/lib/gcc/x86_64-linux-gnu/13/../../../../lib] ==> dir [/usr/lib/gcc/x86_64-linux-gnu/13/../../../../lib]
+          arg [-L/lib/x86_64-linux-gnu] ==> dir [/lib/x86_64-linux-gnu]
+          arg [-L/lib/../lib] ==> dir [/lib/../lib]
+          arg [-L/usr/lib/x86_64-linux-gnu] ==> dir [/usr/lib/x86_64-linux-gnu]
+          arg [-L/usr/lib/../lib] ==> dir [/usr/lib/../lib]
+          arg [-L/usr/lib/gcc/x86_64-linux-gnu/13/../../..] ==> dir [/usr/lib/gcc/x86_64-linux-gnu/13/../../..]
+          arg [-v] ==> ignore
+          arg [CMakeFiles/cmTC_ac201.dir/CMakeCXXCompilerABI.cpp.o] ==> ignore
+          arg [-lstdc++] ==> lib [stdc++]
+          arg [-lm] ==> lib [m]
+          arg [-lgcc_s] ==> lib [gcc_s]
+          arg [-lgcc] ==> lib [gcc]
+          arg [-lc] ==> lib [c]
+          arg [-lgcc_s] ==> lib [gcc_s]
+          arg [-lgcc] ==> lib [gcc]
+          arg [/usr/lib/gcc/x86_64-linux-gnu/13/crtendS.o] ==> obj [/usr/lib/gcc/x86_64-linux-gnu/13/crtendS.o]
+          arg [/usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/crtn.o] ==> obj [/usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/crtn.o]
+        ignore line: [collect2 version 13.3.0]
+        ignore line: [/usr/bin/ld -plugin /usr/libexec/gcc/x86_64-linux-gnu/13/liblto_plugin.so -plugin-opt=/usr/libexec/gcc/x86_64-linux-gnu/13/lto-wrapper -plugin-opt=-fresolution=/tmp/ccAbWm4c.res -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc --build-id --eh-frame-hdr -m elf_x86_64 --hash-style=gnu --as-needed -dynamic-linker /lib64/ld-linux-x86-64.so.2 -pie -z now -z relro -o cmTC_ac201 /usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/Scrt1.o /usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/crti.o /usr/lib/gcc/x86_64-linux-gnu/13/crtbeginS.o -L/usr/lib/gcc/x86_64-linux-gnu/13 -L/usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu -L/usr/lib/gcc/x86_64-linux-gnu/13/../../../../lib -L/lib/x86_64-linux-gnu -L/lib/../lib -L/usr/lib/x86_64-linux-gnu -L/usr/lib/../lib -L/usr/lib/gcc/x86_64-linux-gnu/13/../../.. -v CMakeFiles/cmTC_ac201.dir/CMakeCXXCompilerABI.cpp.o -lstdc++ -lm -lgcc_s -lgcc -lc -lgcc_s -lgcc /usr/lib/gcc/x86_64-linux-gnu/13/crtendS.o /usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/crtn.o]
+        linker tool for 'CXX': /usr/bin/ld
+        collapse obj [/usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/Scrt1.o] ==> [/usr/lib/x86_64-linux-gnu/Scrt1.o]
+        collapse obj [/usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/crti.o] ==> [/usr/lib/x86_64-linux-gnu/crti.o]
+        collapse obj [/usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/crtn.o] ==> [/usr/lib/x86_64-linux-gnu/crtn.o]
+        collapse library dir [/usr/lib/gcc/x86_64-linux-gnu/13] ==> [/usr/lib/gcc/x86_64-linux-gnu/13]
+        collapse library dir [/usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu] ==> [/usr/lib/x86_64-linux-gnu]
+        collapse library dir [/usr/lib/gcc/x86_64-linux-gnu/13/../../../../lib] ==> [/usr/lib]
+        collapse library dir [/lib/x86_64-linux-gnu] ==> [/lib/x86_64-linux-gnu]
+        collapse library dir [/lib/../lib] ==> [/lib]
+        collapse library dir [/usr/lib/x86_64-linux-gnu] ==> [/usr/lib/x86_64-linux-gnu]
+        collapse library dir [/usr/lib/../lib] ==> [/usr/lib]
+        collapse library dir [/usr/lib/gcc/x86_64-linux-gnu/13/../../..] ==> [/usr/lib]
+        implicit libs: [stdc++;m;gcc_s;gcc;c;gcc_s;gcc]
+        implicit objs: [/usr/lib/x86_64-linux-gnu/Scrt1.o;/usr/lib/x86_64-linux-gnu/crti.o;/usr/lib/gcc/x86_64-linux-gnu/13/crtbeginS.o;/usr/lib/gcc/x86_64-linux-gnu/13/crtendS.o;/usr/lib/x86_64-linux-gnu/crtn.o]
+        implicit dirs: [/usr/lib/gcc/x86_64-linux-gnu/13;/usr/lib/x86_64-linux-gnu;/usr/lib;/lib/x86_64-linux-gnu;/lib]
+        implicit fwks: []
+      
+      
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/home/sam/cmake-linux-x86/share/cmake-4.3/Modules/Internal/CMakeDetermineLinkerId.cmake:38 (message)"
+      - "/home/sam/cmake-linux-x86/share/cmake-4.3/Modules/CMakeDetermineCompilerABI.cmake:299 (cmake_determine_linker_id)"
+      - "/home/sam/cmake-linux-x86/share/cmake-4.3/Modules/CMakeTestCXXCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:3 (project)"
+    message: |
+      Running the CXX compiler's linker: "/usr/bin/ld" "-v"
+      GNU ld (GNU Binutils for Ubuntu) 2.42
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/home/sam/cmake-linux-x86/share/cmake-4.3/Modules/Internal/CheckSourceCompiles.cmake:104 (try_compile)"
+      - "/home/sam/cmake-linux-x86/share/cmake-4.3/Modules/CheckCXXSourceCompiles.cmake:103 (cmake_check_source_compiles)"
+      - "/home/sam/cmake-linux-x86/share/cmake-4.3/Modules/FindThreads.cmake:162 (check_cxx_source_compiles)"
+      - "/home/sam/cmake-linux-x86/share/cmake-4.3/Modules/FindThreads.cmake:226 (_threads_check_libc)"
+      - "CMakeLists.txt:9 (find_package)"
+    checks:
+      - "Performing Test CMAKE_HAVE_LIBC_PTHREAD"
+    directories:
+      source: "/home/sam/C_projects/code_graph/build-conan/CMakeFiles/CMakeScratch/TryCompile-b1MR07"
+      binary: "/home/sam/C_projects/code_graph/build-conan/CMakeFiles/CMakeScratch/TryCompile-b1MR07"
+    cmakeVariables:
+      CMAKE_CXX_FLAGS: "-m64"
+      CMAKE_CXX_FLAGS_DEBUG: "-g"
+      CMAKE_CXX_STDLIB_MODULES_JSON: ""
+      CMAKE_EXE_LINKER_FLAGS: "-m64"
+      CMAKE_MODULE_PATH: "/home/sam/C_projects/code_graph/build-conan;/home/sam/C_projects/code_graph/.conan2/p/opensbaa576ceaa566/p/lib/cmake"
+    buildResult:
+      variable: "CMAKE_HAVE_LIBC_PTHREAD"
+      cached: true
+      stdout: |
+        Change Dir: '/home/sam/C_projects/code_graph/build-conan/CMakeFiles/CMakeScratch/TryCompile-b1MR07'
+        
+        Run Build Command(s): /home/sam/cmake-linux-x86/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_72f64/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_72f64.dir/build.make CMakeFiles/cmTC_72f64.dir/build
+        gmake[1]: Entering directory '/home/sam/C_projects/code_graph/build-conan/CMakeFiles/CMakeScratch/TryCompile-b1MR07'
+        Building CXX object CMakeFiles/cmTC_72f64.dir/src.cxx.o
+        /usr/bin/c++ -DCMAKE_HAVE_LIBC_PTHREAD  -m64  -std=c++20 -o CMakeFiles/cmTC_72f64.dir/src.cxx.o -c /home/sam/C_projects/code_graph/build-conan/CMakeFiles/CMakeScratch/TryCompile-b1MR07/src.cxx
+        Linking CXX executable cmTC_72f64
+        /home/sam/cmake-linux-x86/bin/cmake -E cmake_link_script CMakeFiles/cmTC_72f64.dir/link.txt --verbose=1
+        /usr/bin/c++ -m64  -m64  CMakeFiles/cmTC_72f64.dir/src.cxx.o -o cmTC_72f64
+        gmake[1]: Leaving directory '/home/sam/C_projects/code_graph/build-conan/CMakeFiles/CMakeScratch/TryCompile-b1MR07'
+        
+      exitCode: 0
+  -
+    kind: "find-v1"
+    backtrace:
+      - "build-conan/cmakedeps_macros.cmake:32 (find_library)"
+      - "build-conan/mgclient-Target-release.cmake:23 (conan_package_library_targets)"
+      - "build-conan/mgclientTargets.cmake:24 (include)"
+      - "build-conan/mgclient-config.cmake:16 (include)"
+      - "CMakeLists.txt:10 (find_package)"
+    mode: "library"
+    variable: "CONAN_FOUND_LIBRARY"
+    description: "Path to a library."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "mgclient"
+    candidate_directories:
+      - "/home/sam/C_projects/code_graph/.conan2/p/mgcli1c6bc55526db9/p/lib/"
+    found: "/home/sam/C_projects/code_graph/.conan2/p/mgcli1c6bc55526db9/p/lib/libmgclient.a"
+    search_context:
+      CMAKE_LIBRARY_PATH:
+        - "/home/sam/C_projects/code_graph/.conan2/p/mgcli1c6bc55526db9/p/lib"
+        - "/home/sam/C_projects/code_graph/.conan2/p/opensbaa576ceaa566/p/lib"
+        - "/home/sam/C_projects/code_graph/.conan2/p/zlib76e00a316e585/p/lib"
+      CMAKE_PREFIX_PATH:
+        - "/home/sam/C_projects/code_graph/build-conan"
+        - "/home/sam/C_projects/code_graph/.conan2/p/opensbaa576ceaa566/p/lib/cmake"
+      ENV{PATH}:
+        - "/home/sam/.elan/bin"
+        - "/home/sam/flutter/bin"
+        - "/home/linuxbrew/.linuxbrew/opt/dotnet@9/bin"
+        - "/home/sam/.local/bin"
+        - "/home/sam/.codex/tmp/arg0/codex-arg0ac0Dqp"
+        - "/home/sam/.nvm/versions/node/v24.14.0/lib/node_modules/@openai/codex/node_modules/@openai/codex-linux-x64/vendor/x86_64-unknown-linux-musl/path"
+        - "/opt/cling_2020-11-05_ROOT-ubuntu2004/bin"
+        - "/home/sam/.bun/bin"
+        - "/home/sam/flutter/bin"
+        - "/usr/local/cuda/bin"
+        - "/home/sam/.openfang/bin"
+        - "/home/linuxbrew/.linuxbrew/bin"
+        - "/home/linuxbrew/.linuxbrew/sbin"
+        - "/opt/cling_2020-11-05_ROOT-ubuntu2004/bin"
+        - "/home/sam/.bun/bin"
+        - "/home/sam/miniconda3/bin"
+        - "/home/sam/miniconda3/condabin"
+        - "/home/sam/flutter/bin"
+        - "/usr/local/cuda/bin"
+        - "/home/sam/.openfang/bin"
+        - "/home/linuxbrew/.linuxbrew/bin"
+        - "/home/linuxbrew/.linuxbrew/sbin"
+        - "/home/sam/.nvm/versions/node/v24.14.0/bin"
+        - "/home/sam/.juliaup/bin"
+        - "/home/sam/.elan/bin"
+        - "/home/sam/flutter/bin"
+        - "/home/linuxbrew/.linuxbrew/opt/dotnet@9/bin"
+        - "/home/sam/.local/bin"
+        - "/usr/local/sbin"
+        - "/usr/local/bin"
+        - "/usr/sbin"
+        - "/usr/bin"
+        - "/sbin"
+        - "/bin"
+        - "/usr/games"
+        - "/usr/local/games"
+        - "/snap/bin"
+        - "/snap/bin"
+        - "/home/sam/.dotnet/tools"
+        - "/home/sam/.local/bin"
+        - "/home/sam/.local/bin"
+        - "/home/sam/cmake-linux-x86/bin"
+        - "/home/sam/Android/Sdk/emulator"
+        - "/home/sam/Android/Sdk/platform-tools"
+        - "/home/sam/Android/Sdk/cmdline-tools/latest/bin"
+        - "/home/sam/.local/bin"
+        - "/home/sam/cmake-linux-x86/bin"
+        - "/home/sam/Android/Sdk/emulator"
+        - "/home/sam/Android/Sdk/platform-tools"
+        - "/home/sam/Android/Sdk/cmdline-tools/latest/bin"
+        - "/home/sam/.local/bin"
+      CMAKE_INSTALL_PREFIX: "/usr/local"
+      CMAKE_SYSTEM_PREFIX_PATH:
+        - "/usr/local"
+        - "/usr"
+        - "/"
+        - "/home/sam/cmake-linux-x86"
+        - "/usr/local"
+        - "/usr/X11R6"
+        - "/usr/pkg"
+        - "/opt"
+      CMAKE_SYSTEM_LIBRARY_PATH:
+        - "/usr/lib/X11"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "build-conan/cmakedeps_macros.cmake:32 (find_library)"
+      - "build-conan/OpenSSL-Target-release.cmake:23 (conan_package_library_targets)"
+      - "build-conan/OpenSSLTargets.cmake:24 (include)"
+      - "build-conan/OpenSSLConfig.cmake:16 (include)"
+      - "/home/sam/cmake-linux-x86/share/cmake-4.3/Modules/CMakeFindDependencyMacro.cmake:93 (find_package)"
+      - "/home/sam/cmake-linux-x86/share/cmake-4.3/Modules/CMakeFindDependencyMacro.cmake:125 (__find_dependency_common)"
+      - "build-conan/mgclient-config.cmake:24 (find_dependency)"
+      - "CMakeLists.txt:10 (find_package)"
+    mode: "library"
+    variable: "CONAN_FOUND_LIBRARY"
+    description: "Path to a library."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "ssl"
+    candidate_directories:
+      - "/home/sam/C_projects/code_graph/.conan2/p/opensbaa576ceaa566/p/lib/"
+    found: "/home/sam/C_projects/code_graph/.conan2/p/opensbaa576ceaa566/p/lib/libssl.a"
+    search_context:
+      CMAKE_LIBRARY_PATH:
+        - "/home/sam/C_projects/code_graph/.conan2/p/mgcli1c6bc55526db9/p/lib"
+        - "/home/sam/C_projects/code_graph/.conan2/p/opensbaa576ceaa566/p/lib"
+        - "/home/sam/C_projects/code_graph/.conan2/p/zlib76e00a316e585/p/lib"
+      CMAKE_PREFIX_PATH:
+        - "/home/sam/C_projects/code_graph/build-conan"
+        - "/home/sam/C_projects/code_graph/.conan2/p/opensbaa576ceaa566/p/lib/cmake"
+      ENV{PATH}:
+        - "/home/sam/.elan/bin"
+        - "/home/sam/flutter/bin"
+        - "/home/linuxbrew/.linuxbrew/opt/dotnet@9/bin"
+        - "/home/sam/.local/bin"
+        - "/home/sam/.codex/tmp/arg0/codex-arg0ac0Dqp"
+        - "/home/sam/.nvm/versions/node/v24.14.0/lib/node_modules/@openai/codex/node_modules/@openai/codex-linux-x64/vendor/x86_64-unknown-linux-musl/path"
+        - "/opt/cling_2020-11-05_ROOT-ubuntu2004/bin"
+        - "/home/sam/.bun/bin"
+        - "/home/sam/flutter/bin"
+        - "/usr/local/cuda/bin"
+        - "/home/sam/.openfang/bin"
+        - "/home/linuxbrew/.linuxbrew/bin"
+        - "/home/linuxbrew/.linuxbrew/sbin"
+        - "/opt/cling_2020-11-05_ROOT-ubuntu2004/bin"
+        - "/home/sam/.bun/bin"
+        - "/home/sam/miniconda3/bin"
+        - "/home/sam/miniconda3/condabin"
+        - "/home/sam/flutter/bin"
+        - "/usr/local/cuda/bin"
+        - "/home/sam/.openfang/bin"
+        - "/home/linuxbrew/.linuxbrew/bin"
+        - "/home/linuxbrew/.linuxbrew/sbin"
+        - "/home/sam/.nvm/versions/node/v24.14.0/bin"
+        - "/home/sam/.juliaup/bin"
+        - "/home/sam/.elan/bin"
+        - "/home/sam/flutter/bin"
+        - "/home/linuxbrew/.linuxbrew/opt/dotnet@9/bin"
+        - "/home/sam/.local/bin"
+        - "/usr/local/sbin"
+        - "/usr/local/bin"
+        - "/usr/sbin"
+        - "/usr/bin"
+        - "/sbin"
+        - "/bin"
+        - "/usr/games"
+        - "/usr/local/games"
+        - "/snap/bin"
+        - "/snap/bin"
+        - "/home/sam/.dotnet/tools"
+        - "/home/sam/.local/bin"
+        - "/home/sam/.local/bin"
+        - "/home/sam/cmake-linux-x86/bin"
+        - "/home/sam/Android/Sdk/emulator"
+        - "/home/sam/Android/Sdk/platform-tools"
+        - "/home/sam/Android/Sdk/cmdline-tools/latest/bin"
+        - "/home/sam/.local/bin"
+        - "/home/sam/cmake-linux-x86/bin"
+        - "/home/sam/Android/Sdk/emulator"
+        - "/home/sam/Android/Sdk/platform-tools"
+        - "/home/sam/Android/Sdk/cmdline-tools/latest/bin"
+        - "/home/sam/.local/bin"
+      CMAKE_INSTALL_PREFIX: "/usr/local"
+      CMAKE_SYSTEM_PREFIX_PATH:
+        - "/usr/local"
+        - "/usr"
+        - "/"
+        - "/home/sam/cmake-linux-x86"
+        - "/usr/local"
+        - "/usr/X11R6"
+        - "/usr/pkg"
+        - "/opt"
+      CMAKE_SYSTEM_LIBRARY_PATH:
+        - "/usr/lib/X11"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "build-conan/cmakedeps_macros.cmake:32 (find_library)"
+      - "build-conan/OpenSSL-Target-release.cmake:23 (conan_package_library_targets)"
+      - "build-conan/OpenSSLTargets.cmake:24 (include)"
+      - "build-conan/OpenSSLConfig.cmake:16 (include)"
+      - "/home/sam/cmake-linux-x86/share/cmake-4.3/Modules/CMakeFindDependencyMacro.cmake:93 (find_package)"
+      - "/home/sam/cmake-linux-x86/share/cmake-4.3/Modules/CMakeFindDependencyMacro.cmake:125 (__find_dependency_common)"
+      - "build-conan/mgclient-config.cmake:24 (find_dependency)"
+      - "CMakeLists.txt:10 (find_package)"
+    mode: "library"
+    variable: "CONAN_FOUND_LIBRARY"
+    description: "Path to a library."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "crypto"
+    candidate_directories:
+      - "/home/sam/C_projects/code_graph/.conan2/p/opensbaa576ceaa566/p/lib/"
+    found: "/home/sam/C_projects/code_graph/.conan2/p/opensbaa576ceaa566/p/lib/libcrypto.a"
+    search_context:
+      CMAKE_LIBRARY_PATH:
+        - "/home/sam/C_projects/code_graph/.conan2/p/mgcli1c6bc55526db9/p/lib"
+        - "/home/sam/C_projects/code_graph/.conan2/p/opensbaa576ceaa566/p/lib"
+        - "/home/sam/C_projects/code_graph/.conan2/p/zlib76e00a316e585/p/lib"
+      CMAKE_PREFIX_PATH:
+        - "/home/sam/C_projects/code_graph/build-conan"
+        - "/home/sam/C_projects/code_graph/.conan2/p/opensbaa576ceaa566/p/lib/cmake"
+      ENV{PATH}:
+        - "/home/sam/.elan/bin"
+        - "/home/sam/flutter/bin"
+        - "/home/linuxbrew/.linuxbrew/opt/dotnet@9/bin"
+        - "/home/sam/.local/bin"
+        - "/home/sam/.codex/tmp/arg0/codex-arg0ac0Dqp"
+        - "/home/sam/.nvm/versions/node/v24.14.0/lib/node_modules/@openai/codex/node_modules/@openai/codex-linux-x64/vendor/x86_64-unknown-linux-musl/path"
+        - "/opt/cling_2020-11-05_ROOT-ubuntu2004/bin"
+        - "/home/sam/.bun/bin"
+        - "/home/sam/flutter/bin"
+        - "/usr/local/cuda/bin"
+        - "/home/sam/.openfang/bin"
+        - "/home/linuxbrew/.linuxbrew/bin"
+        - "/home/linuxbrew/.linuxbrew/sbin"
+        - "/opt/cling_2020-11-05_ROOT-ubuntu2004/bin"
+        - "/home/sam/.bun/bin"
+        - "/home/sam/miniconda3/bin"
+        - "/home/sam/miniconda3/condabin"
+        - "/home/sam/flutter/bin"
+        - "/usr/local/cuda/bin"
+        - "/home/sam/.openfang/bin"
+        - "/home/linuxbrew/.linuxbrew/bin"
+        - "/home/linuxbrew/.linuxbrew/sbin"
+        - "/home/sam/.nvm/versions/node/v24.14.0/bin"
+        - "/home/sam/.juliaup/bin"
+        - "/home/sam/.elan/bin"
+        - "/home/sam/flutter/bin"
+        - "/home/linuxbrew/.linuxbrew/opt/dotnet@9/bin"
+        - "/home/sam/.local/bin"
+        - "/usr/local/sbin"
+        - "/usr/local/bin"
+        - "/usr/sbin"
+        - "/usr/bin"
+        - "/sbin"
+        - "/bin"
+        - "/usr/games"
+        - "/usr/local/games"
+        - "/snap/bin"
+        - "/snap/bin"
+        - "/home/sam/.dotnet/tools"
+        - "/home/sam/.local/bin"
+        - "/home/sam/.local/bin"
+        - "/home/sam/cmake-linux-x86/bin"
+        - "/home/sam/Android/Sdk/emulator"
+        - "/home/sam/Android/Sdk/platform-tools"
+        - "/home/sam/Android/Sdk/cmdline-tools/latest/bin"
+        - "/home/sam/.local/bin"
+        - "/home/sam/cmake-linux-x86/bin"
+        - "/home/sam/Android/Sdk/emulator"
+        - "/home/sam/Android/Sdk/platform-tools"
+        - "/home/sam/Android/Sdk/cmdline-tools/latest/bin"
+        - "/home/sam/.local/bin"
+      CMAKE_INSTALL_PREFIX: "/usr/local"
+      CMAKE_SYSTEM_PREFIX_PATH:
+        - "/usr/local"
+        - "/usr"
+        - "/"
+        - "/home/sam/cmake-linux-x86"
+        - "/usr/local"
+        - "/usr/X11R6"
+        - "/usr/pkg"
+        - "/opt"
+      CMAKE_SYSTEM_LIBRARY_PATH:
+        - "/usr/lib/X11"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "build-conan/cmakedeps_macros.cmake:32 (find_library)"
+      - "build-conan/OpenSSL-Target-release.cmake:60 (conan_package_library_targets)"
+      - "build-conan/OpenSSLTargets.cmake:24 (include)"
+      - "build-conan/OpenSSLConfig.cmake:16 (include)"
+      - "/home/sam/cmake-linux-x86/share/cmake-4.3/Modules/CMakeFindDependencyMacro.cmake:93 (find_package)"
+      - "/home/sam/cmake-linux-x86/share/cmake-4.3/Modules/CMakeFindDependencyMacro.cmake:125 (__find_dependency_common)"
+      - "build-conan/mgclient-config.cmake:24 (find_dependency)"
+      - "CMakeLists.txt:10 (find_package)"
+    mode: "library"
+    variable: "CONAN_FOUND_LIBRARY"
+    description: "Path to a library."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "ssl"
+    candidate_directories:
+      - "/home/sam/C_projects/code_graph/.conan2/p/opensbaa576ceaa566/p/lib/"
+    found: "/home/sam/C_projects/code_graph/.conan2/p/opensbaa576ceaa566/p/lib/libssl.a"
+    search_context:
+      CMAKE_LIBRARY_PATH:
+        - "/home/sam/C_projects/code_graph/.conan2/p/mgcli1c6bc55526db9/p/lib"
+        - "/home/sam/C_projects/code_graph/.conan2/p/opensbaa576ceaa566/p/lib"
+        - "/home/sam/C_projects/code_graph/.conan2/p/zlib76e00a316e585/p/lib"
+      CMAKE_PREFIX_PATH:
+        - "/home/sam/C_projects/code_graph/build-conan"
+        - "/home/sam/C_projects/code_graph/.conan2/p/opensbaa576ceaa566/p/lib/cmake"
+      ENV{PATH}:
+        - "/home/sam/.elan/bin"
+        - "/home/sam/flutter/bin"
+        - "/home/linuxbrew/.linuxbrew/opt/dotnet@9/bin"
+        - "/home/sam/.local/bin"
+        - "/home/sam/.codex/tmp/arg0/codex-arg0ac0Dqp"
+        - "/home/sam/.nvm/versions/node/v24.14.0/lib/node_modules/@openai/codex/node_modules/@openai/codex-linux-x64/vendor/x86_64-unknown-linux-musl/path"
+        - "/opt/cling_2020-11-05_ROOT-ubuntu2004/bin"
+        - "/home/sam/.bun/bin"
+        - "/home/sam/flutter/bin"
+        - "/usr/local/cuda/bin"
+        - "/home/sam/.openfang/bin"
+        - "/home/linuxbrew/.linuxbrew/bin"
+        - "/home/linuxbrew/.linuxbrew/sbin"
+        - "/opt/cling_2020-11-05_ROOT-ubuntu2004/bin"
+        - "/home/sam/.bun/bin"
+        - "/home/sam/miniconda3/bin"
+        - "/home/sam/miniconda3/condabin"
+        - "/home/sam/flutter/bin"
+        - "/usr/local/cuda/bin"
+        - "/home/sam/.openfang/bin"
+        - "/home/linuxbrew/.linuxbrew/bin"
+        - "/home/linuxbrew/.linuxbrew/sbin"
+        - "/home/sam/.nvm/versions/node/v24.14.0/bin"
+        - "/home/sam/.juliaup/bin"
+        - "/home/sam/.elan/bin"
+        - "/home/sam/flutter/bin"
+        - "/home/linuxbrew/.linuxbrew/opt/dotnet@9/bin"
+        - "/home/sam/.local/bin"
+        - "/usr/local/sbin"
+        - "/usr/local/bin"
+        - "/usr/sbin"
+        - "/usr/bin"
+        - "/sbin"
+        - "/bin"
+        - "/usr/games"
+        - "/usr/local/games"
+        - "/snap/bin"
+        - "/snap/bin"
+        - "/home/sam/.dotnet/tools"
+        - "/home/sam/.local/bin"
+        - "/home/sam/.local/bin"
+        - "/home/sam/cmake-linux-x86/bin"
+        - "/home/sam/Android/Sdk/emulator"
+        - "/home/sam/Android/Sdk/platform-tools"
+        - "/home/sam/Android/Sdk/cmdline-tools/latest/bin"
+        - "/home/sam/.local/bin"
+        - "/home/sam/cmake-linux-x86/bin"
+        - "/home/sam/Android/Sdk/emulator"
+        - "/home/sam/Android/Sdk/platform-tools"
+        - "/home/sam/Android/Sdk/cmdline-tools/latest/bin"
+        - "/home/sam/.local/bin"
+      CMAKE_INSTALL_PREFIX: "/usr/local"
+      CMAKE_SYSTEM_PREFIX_PATH:
+        - "/usr/local"
+        - "/usr"
+        - "/"
+        - "/home/sam/cmake-linux-x86"
+        - "/usr/local"
+        - "/usr/X11R6"
+        - "/usr/pkg"
+        - "/opt"
+      CMAKE_SYSTEM_LIBRARY_PATH:
+        - "/usr/lib/X11"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "build-conan/cmakedeps_macros.cmake:32 (find_library)"
+      - "build-conan/OpenSSL-Target-release.cmake:120 (conan_package_library_targets)"
+      - "build-conan/OpenSSLTargets.cmake:24 (include)"
+      - "build-conan/OpenSSLConfig.cmake:16 (include)"
+      - "/home/sam/cmake-linux-x86/share/cmake-4.3/Modules/CMakeFindDependencyMacro.cmake:93 (find_package)"
+      - "/home/sam/cmake-linux-x86/share/cmake-4.3/Modules/CMakeFindDependencyMacro.cmake:125 (__find_dependency_common)"
+      - "build-conan/mgclient-config.cmake:24 (find_dependency)"
+      - "CMakeLists.txt:10 (find_package)"
+    mode: "library"
+    variable: "CONAN_FOUND_LIBRARY"
+    description: "Path to a library."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "crypto"
+    candidate_directories:
+      - "/home/sam/C_projects/code_graph/.conan2/p/opensbaa576ceaa566/p/lib/"
+    found: "/home/sam/C_projects/code_graph/.conan2/p/opensbaa576ceaa566/p/lib/libcrypto.a"
+    search_context:
+      CMAKE_LIBRARY_PATH:
+        - "/home/sam/C_projects/code_graph/.conan2/p/mgcli1c6bc55526db9/p/lib"
+        - "/home/sam/C_projects/code_graph/.conan2/p/opensbaa576ceaa566/p/lib"
+        - "/home/sam/C_projects/code_graph/.conan2/p/zlib76e00a316e585/p/lib"
+      CMAKE_PREFIX_PATH:
+        - "/home/sam/C_projects/code_graph/build-conan"
+        - "/home/sam/C_projects/code_graph/.conan2/p/opensbaa576ceaa566/p/lib/cmake"
+      ENV{PATH}:
+        - "/home/sam/.elan/bin"
+        - "/home/sam/flutter/bin"
+        - "/home/linuxbrew/.linuxbrew/opt/dotnet@9/bin"
+        - "/home/sam/.local/bin"
+        - "/home/sam/.codex/tmp/arg0/codex-arg0ac0Dqp"
+        - "/home/sam/.nvm/versions/node/v24.14.0/lib/node_modules/@openai/codex/node_modules/@openai/codex-linux-x64/vendor/x86_64-unknown-linux-musl/path"
+        - "/opt/cling_2020-11-05_ROOT-ubuntu2004/bin"
+        - "/home/sam/.bun/bin"
+        - "/home/sam/flutter/bin"
+        - "/usr/local/cuda/bin"
+        - "/home/sam/.openfang/bin"
+        - "/home/linuxbrew/.linuxbrew/bin"
+        - "/home/linuxbrew/.linuxbrew/sbin"
+        - "/opt/cling_2020-11-05_ROOT-ubuntu2004/bin"
+        - "/home/sam/.bun/bin"
+        - "/home/sam/miniconda3/bin"
+        - "/home/sam/miniconda3/condabin"
+        - "/home/sam/flutter/bin"
+        - "/usr/local/cuda/bin"
+        - "/home/sam/.openfang/bin"
+        - "/home/linuxbrew/.linuxbrew/bin"
+        - "/home/linuxbrew/.linuxbrew/sbin"
+        - "/home/sam/.nvm/versions/node/v24.14.0/bin"
+        - "/home/sam/.juliaup/bin"
+        - "/home/sam/.elan/bin"
+        - "/home/sam/flutter/bin"
+        - "/home/linuxbrew/.linuxbrew/opt/dotnet@9/bin"
+        - "/home/sam/.local/bin"
+        - "/usr/local/sbin"
+        - "/usr/local/bin"
+        - "/usr/sbin"
+        - "/usr/bin"
+        - "/sbin"
+        - "/bin"
+        - "/usr/games"
+        - "/usr/local/games"
+        - "/snap/bin"
+        - "/snap/bin"
+        - "/home/sam/.dotnet/tools"
+        - "/home/sam/.local/bin"
+        - "/home/sam/.local/bin"
+        - "/home/sam/cmake-linux-x86/bin"
+        - "/home/sam/Android/Sdk/emulator"
+        - "/home/sam/Android/Sdk/platform-tools"
+        - "/home/sam/Android/Sdk/cmdline-tools/latest/bin"
+        - "/home/sam/.local/bin"
+        - "/home/sam/cmake-linux-x86/bin"
+        - "/home/sam/Android/Sdk/emulator"
+        - "/home/sam/Android/Sdk/platform-tools"
+        - "/home/sam/Android/Sdk/cmdline-tools/latest/bin"
+        - "/home/sam/.local/bin"
+      CMAKE_INSTALL_PREFIX: "/usr/local"
+      CMAKE_SYSTEM_PREFIX_PATH:
+        - "/usr/local"
+        - "/usr"
+        - "/"
+        - "/home/sam/cmake-linux-x86"
+        - "/usr/local"
+        - "/usr/X11R6"
+        - "/usr/pkg"
+        - "/opt"
+      CMAKE_SYSTEM_LIBRARY_PATH:
+        - "/usr/lib/X11"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "build-conan/cmakedeps_macros.cmake:32 (find_library)"
+      - "build-conan/ZLIB-Target-release.cmake:23 (conan_package_library_targets)"
+      - "build-conan/ZLIBTargets.cmake:24 (include)"
+      - "build-conan/ZLIBConfig.cmake:16 (include)"
+      - "/home/sam/cmake-linux-x86/share/cmake-4.3/Modules/CMakeFindDependencyMacro.cmake:93 (find_package)"
+      - "/home/sam/cmake-linux-x86/share/cmake-4.3/Modules/CMakeFindDependencyMacro.cmake:125 (__find_dependency_common)"
+      - "build-conan/OpenSSLConfig.cmake:24 (find_dependency)"
+      - "/home/sam/cmake-linux-x86/share/cmake-4.3/Modules/CMakeFindDependencyMacro.cmake:93 (find_package)"
+      - "/home/sam/cmake-linux-x86/share/cmake-4.3/Modules/CMakeFindDependencyMacro.cmake:125 (__find_dependency_common)"
+      - "build-conan/mgclient-config.cmake:24 (find_dependency)"
+      - "CMakeLists.txt:10 (find_package)"
+    mode: "library"
+    variable: "CONAN_FOUND_LIBRARY"
+    description: "Path to a library."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "z"
+    candidate_directories:
+      - "/home/sam/C_projects/code_graph/.conan2/p/zlib76e00a316e585/p/lib/"
+    found: "/home/sam/C_projects/code_graph/.conan2/p/zlib76e00a316e585/p/lib/libz.a"
+    search_context:
+      CMAKE_LIBRARY_PATH:
+        - "/home/sam/C_projects/code_graph/.conan2/p/mgcli1c6bc55526db9/p/lib"
+        - "/home/sam/C_projects/code_graph/.conan2/p/opensbaa576ceaa566/p/lib"
+        - "/home/sam/C_projects/code_graph/.conan2/p/zlib76e00a316e585/p/lib"
+      CMAKE_PREFIX_PATH:
+        - "/home/sam/C_projects/code_graph/build-conan"
+        - "/home/sam/C_projects/code_graph/.conan2/p/opensbaa576ceaa566/p/lib/cmake"
+      ENV{PATH}:
+        - "/home/sam/.elan/bin"
+        - "/home/sam/flutter/bin"
+        - "/home/linuxbrew/.linuxbrew/opt/dotnet@9/bin"
+        - "/home/sam/.local/bin"
+        - "/home/sam/.codex/tmp/arg0/codex-arg0ac0Dqp"
+        - "/home/sam/.nvm/versions/node/v24.14.0/lib/node_modules/@openai/codex/node_modules/@openai/codex-linux-x64/vendor/x86_64-unknown-linux-musl/path"
+        - "/opt/cling_2020-11-05_ROOT-ubuntu2004/bin"
+        - "/home/sam/.bun/bin"
+        - "/home/sam/flutter/bin"
+        - "/usr/local/cuda/bin"
+        - "/home/sam/.openfang/bin"
+        - "/home/linuxbrew/.linuxbrew/bin"
+        - "/home/linuxbrew/.linuxbrew/sbin"
+        - "/opt/cling_2020-11-05_ROOT-ubuntu2004/bin"
+        - "/home/sam/.bun/bin"
+        - "/home/sam/miniconda3/bin"
+        - "/home/sam/miniconda3/condabin"
+        - "/home/sam/flutter/bin"
+        - "/usr/local/cuda/bin"
+        - "/home/sam/.openfang/bin"
+        - "/home/linuxbrew/.linuxbrew/bin"
+        - "/home/linuxbrew/.linuxbrew/sbin"
+        - "/home/sam/.nvm/versions/node/v24.14.0/bin"
+        - "/home/sam/.juliaup/bin"
+        - "/home/sam/.elan/bin"
+        - "/home/sam/flutter/bin"
+        - "/home/linuxbrew/.linuxbrew/opt/dotnet@9/bin"
+        - "/home/sam/.local/bin"
+        - "/usr/local/sbin"
+        - "/usr/local/bin"
+        - "/usr/sbin"
+        - "/usr/bin"
+        - "/sbin"
+        - "/bin"
+        - "/usr/games"
+        - "/usr/local/games"
+        - "/snap/bin"
+        - "/snap/bin"
+        - "/home/sam/.dotnet/tools"
+        - "/home/sam/.local/bin"
+        - "/home/sam/.local/bin"
+        - "/home/sam/cmake-linux-x86/bin"
+        - "/home/sam/Android/Sdk/emulator"
+        - "/home/sam/Android/Sdk/platform-tools"
+        - "/home/sam/Android/Sdk/cmdline-tools/latest/bin"
+        - "/home/sam/.local/bin"
+        - "/home/sam/cmake-linux-x86/bin"
+        - "/home/sam/Android/Sdk/emulator"
+        - "/home/sam/Android/Sdk/platform-tools"
+        - "/home/sam/Android/Sdk/cmdline-tools/latest/bin"
+        - "/home/sam/.local/bin"
+      CMAKE_INSTALL_PREFIX: "/usr/local"
+      CMAKE_SYSTEM_PREFIX_PATH:
+        - "/usr/local"
+        - "/usr"
+        - "/"
+        - "/home/sam/cmake-linux-x86"
+        - "/usr/local"
+        - "/usr/X11R6"
+        - "/usr/pkg"
+        - "/opt"
+      CMAKE_SYSTEM_LIBRARY_PATH:
+        - "/usr/lib/X11"
+  -
+    kind: "find_package-v1"
+    backtrace:
+      - "/home/sam/cmake-linux-x86/share/cmake-4.3/Modules/CMakeFindDependencyMacro.cmake:93 (find_package)"
+      - "/home/sam/cmake-linux-x86/share/cmake-4.3/Modules/CMakeFindDependencyMacro.cmake:125 (__find_dependency_common)"
+      - "build-conan/OpenSSLConfig.cmake:24 (find_dependency)"
+      - "/home/sam/cmake-linux-x86/share/cmake-4.3/Modules/CMakeFindDependencyMacro.cmake:93 (find_package)"
+      - "/home/sam/cmake-linux-x86/share/cmake-4.3/Modules/CMakeFindDependencyMacro.cmake:125 (__find_dependency_common)"
+      - "build-conan/mgclient-config.cmake:24 (find_dependency)"
+      - "CMakeLists.txt:10 (find_package)"
+    name: "ZLIB"
+    configs:
+      -
+        filename: "ZLIB.cps"
+        kind: "cps"
+      -
+        filename: "zlib.cps"
+        kind: "cps"
+      -
+        filename: "ZLIBConfig.cmake"
+        kind: "cmake"
+      -
+        filename: "zlib-config.cmake"
+        kind: "cmake"
+    version_request:
+      exact: false
+    settings:
+      required: "required_explicit"
+      quiet: false
+      global: false
+      policy_scope: true
+      bypass_provider: false
+      names:
+        - "ZLIB"
+      path_suffixes:
+        - ""
+      paths:
+        CMAKE_FIND_USE_CMAKE_PATH: true
+        CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+        CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+        CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+        CMAKE_FIND_USE_INSTALL_PREFIX: true
+        CMAKE_FIND_USE_PACKAGE_ROOT_PATH: true
+        CMAKE_FIND_USE_CMAKE_PACKAGE_REGISTRY: true
+        CMAKE_FIND_USE_SYSTEM_PACKAGE_REGISTRY: true
+        CMAKE_FIND_ROOT_PATH_MODE: "BOTH"
+    candidates:
+      -
+        path: "/home/sam/C_projects/code_graph/build-conan/CMakeFiles/pkgRedirects/ZLIBConfig.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/home/sam/C_projects/code_graph/build-conan/CMakeFiles/pkgRedirects/zlib-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/home/sam/C_projects/code_graph/build-conan/CMakeFiles/pkgRedirects/lib/x86_64-linux-gnu/cps/ZLIB.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "/home/sam/C_projects/code_graph/build-conan/CMakeFiles/pkgRedirects/lib/x86_64-linux-gnu/cps/zlib.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "/home/sam/C_projects/code_graph/build-conan/CMakeFiles/pkgRedirects/lib/cps/ZLIB.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "/home/sam/C_projects/code_graph/build-conan/CMakeFiles/pkgRedirects/lib/cps/zlib.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "/home/sam/C_projects/code_graph/build-conan/CMakeFiles/pkgRedirects/share/cps/ZLIB.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "/home/sam/C_projects/code_graph/build-conan/CMakeFiles/pkgRedirects/share/cps/zlib.cps"
+        mode: "cps"
+        reason: "no_exist"
+    found:
+      path: "/home/sam/C_projects/code_graph/build-conan/ZLIBConfig.cmake"
+      mode: "config"
+      version: "1.3.1"
+    search_context:
+      CMAKE_PREFIX_PATH:
+        - "/home/sam/C_projects/code_graph/build-conan"
+        - "/home/sam/C_projects/code_graph/.conan2/p/opensbaa576ceaa566/p/lib/cmake"
+      ENV{PATH}:
+        - "/home/sam/.elan/bin"
+        - "/home/sam/flutter/bin"
+        - "/home/linuxbrew/.linuxbrew/opt/dotnet@9/bin"
+        - "/home/sam/.local/bin"
+        - "/home/sam/.codex/tmp/arg0/codex-arg0ac0Dqp"
+        - "/home/sam/.nvm/versions/node/v24.14.0/lib/node_modules/@openai/codex/node_modules/@openai/codex-linux-x64/vendor/x86_64-unknown-linux-musl/path"
+        - "/opt/cling_2020-11-05_ROOT-ubuntu2004/bin"
+        - "/home/sam/.bun/bin"
+        - "/home/sam/flutter/bin"
+        - "/usr/local/cuda/bin"
+        - "/home/sam/.openfang/bin"
+        - "/home/linuxbrew/.linuxbrew/bin"
+        - "/home/linuxbrew/.linuxbrew/sbin"
+        - "/opt/cling_2020-11-05_ROOT-ubuntu2004/bin"
+        - "/home/sam/.bun/bin"
+        - "/home/sam/miniconda3/bin"
+        - "/home/sam/miniconda3/condabin"
+        - "/home/sam/flutter/bin"
+        - "/usr/local/cuda/bin"
+        - "/home/sam/.openfang/bin"
+        - "/home/linuxbrew/.linuxbrew/bin"
+        - "/home/linuxbrew/.linuxbrew/sbin"
+        - "/home/sam/.nvm/versions/node/v24.14.0/bin"
+        - "/home/sam/.juliaup/bin"
+        - "/home/sam/.elan/bin"
+        - "/home/sam/flutter/bin"
+        - "/home/linuxbrew/.linuxbrew/opt/dotnet@9/bin"
+        - "/home/sam/.local/bin"
+        - "/usr/local/sbin"
+        - "/usr/local/bin"
+        - "/usr/sbin"
+        - "/usr/bin"
+        - "/sbin"
+        - "/bin"
+        - "/usr/games"
+        - "/usr/local/games"
+        - "/snap/bin"
+        - "/snap/bin"
+        - "/home/sam/.dotnet/tools"
+        - "/home/sam/.local/bin"
+        - "/home/sam/.local/bin"
+        - "/home/sam/cmake-linux-x86/bin"
+        - "/home/sam/Android/Sdk/emulator"
+        - "/home/sam/Android/Sdk/platform-tools"
+        - "/home/sam/Android/Sdk/cmdline-tools/latest/bin"
+        - "/home/sam/.local/bin"
+        - "/home/sam/cmake-linux-x86/bin"
+        - "/home/sam/Android/Sdk/emulator"
+        - "/home/sam/Android/Sdk/platform-tools"
+        - "/home/sam/Android/Sdk/cmdline-tools/latest/bin"
+        - "/home/sam/.local/bin"
+      CMAKE_INSTALL_PREFIX: "/usr/local"
+      CMAKE_SYSTEM_PREFIX_PATH:
+        - "/usr/local"
+        - "/usr"
+        - "/"
+        - "/home/sam/cmake-linux-x86"
+        - "/usr/local"
+        - "/usr/X11R6"
+        - "/usr/pkg"
+        - "/opt"
+  -
+    kind: "find_package-v1"
+    backtrace:
+      - "/home/sam/cmake-linux-x86/share/cmake-4.3/Modules/CMakeFindDependencyMacro.cmake:93 (find_package)"
+      - "/home/sam/cmake-linux-x86/share/cmake-4.3/Modules/CMakeFindDependencyMacro.cmake:125 (__find_dependency_common)"
+      - "build-conan/mgclient-config.cmake:24 (find_dependency)"
+      - "CMakeLists.txt:10 (find_package)"
+    name: "OpenSSL"
+    configs:
+      -
+        filename: "OpenSSL.cps"
+        kind: "cps"
+      -
+        filename: "openssl.cps"
+        kind: "cps"
+      -
+        filename: "OpenSSLConfig.cmake"
+        kind: "cmake"
+      -
+        filename: "openssl-config.cmake"
+        kind: "cmake"
+    version_request:
+      exact: false
+    settings:
+      required: "required_explicit"
+      quiet: false
+      global: false
+      policy_scope: true
+      bypass_provider: false
+      names:
+        - "OpenSSL"
+      path_suffixes:
+        - ""
+      paths:
+        CMAKE_FIND_USE_CMAKE_PATH: true
+        CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+        CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+        CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+        CMAKE_FIND_USE_INSTALL_PREFIX: true
+        CMAKE_FIND_USE_PACKAGE_ROOT_PATH: true
+        CMAKE_FIND_USE_CMAKE_PACKAGE_REGISTRY: true
+        CMAKE_FIND_USE_SYSTEM_PACKAGE_REGISTRY: true
+        CMAKE_FIND_ROOT_PATH_MODE: "BOTH"
+    candidates:
+      -
+        path: "/home/sam/C_projects/code_graph/build-conan/CMakeFiles/pkgRedirects/OpenSSLConfig.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/home/sam/C_projects/code_graph/build-conan/CMakeFiles/pkgRedirects/openssl-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/home/sam/C_projects/code_graph/build-conan/CMakeFiles/pkgRedirects/lib/x86_64-linux-gnu/cps/OpenSSL.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "/home/sam/C_projects/code_graph/build-conan/CMakeFiles/pkgRedirects/lib/x86_64-linux-gnu/cps/openssl.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "/home/sam/C_projects/code_graph/build-conan/CMakeFiles/pkgRedirects/lib/cps/OpenSSL.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "/home/sam/C_projects/code_graph/build-conan/CMakeFiles/pkgRedirects/lib/cps/openssl.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "/home/sam/C_projects/code_graph/build-conan/CMakeFiles/pkgRedirects/share/cps/OpenSSL.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "/home/sam/C_projects/code_graph/build-conan/CMakeFiles/pkgRedirects/share/cps/openssl.cps"
+        mode: "cps"
+        reason: "no_exist"
+    found:
+      path: "/home/sam/C_projects/code_graph/build-conan/OpenSSLConfig.cmake"
+      mode: "config"
+      version: "3.6.1"
+    search_context:
+      CMAKE_PREFIX_PATH:
+        - "/home/sam/C_projects/code_graph/build-conan"
+        - "/home/sam/C_projects/code_graph/.conan2/p/opensbaa576ceaa566/p/lib/cmake"
+      ENV{PATH}:
+        - "/home/sam/.elan/bin"
+        - "/home/sam/flutter/bin"
+        - "/home/linuxbrew/.linuxbrew/opt/dotnet@9/bin"
+        - "/home/sam/.local/bin"
+        - "/home/sam/.codex/tmp/arg0/codex-arg0ac0Dqp"
+        - "/home/sam/.nvm/versions/node/v24.14.0/lib/node_modules/@openai/codex/node_modules/@openai/codex-linux-x64/vendor/x86_64-unknown-linux-musl/path"
+        - "/opt/cling_2020-11-05_ROOT-ubuntu2004/bin"
+        - "/home/sam/.bun/bin"
+        - "/home/sam/flutter/bin"
+        - "/usr/local/cuda/bin"
+        - "/home/sam/.openfang/bin"
+        - "/home/linuxbrew/.linuxbrew/bin"
+        - "/home/linuxbrew/.linuxbrew/sbin"
+        - "/opt/cling_2020-11-05_ROOT-ubuntu2004/bin"
+        - "/home/sam/.bun/bin"
+        - "/home/sam/miniconda3/bin"
+        - "/home/sam/miniconda3/condabin"
+        - "/home/sam/flutter/bin"
+        - "/usr/local/cuda/bin"
+        - "/home/sam/.openfang/bin"
+        - "/home/linuxbrew/.linuxbrew/bin"
+        - "/home/linuxbrew/.linuxbrew/sbin"
+        - "/home/sam/.nvm/versions/node/v24.14.0/bin"
+        - "/home/sam/.juliaup/bin"
+        - "/home/sam/.elan/bin"
+        - "/home/sam/flutter/bin"
+        - "/home/linuxbrew/.linuxbrew/opt/dotnet@9/bin"
+        - "/home/sam/.local/bin"
+        - "/usr/local/sbin"
+        - "/usr/local/bin"
+        - "/usr/sbin"
+        - "/usr/bin"
+        - "/sbin"
+        - "/bin"
+        - "/usr/games"
+        - "/usr/local/games"
+        - "/snap/bin"
+        - "/snap/bin"
+        - "/home/sam/.dotnet/tools"
+        - "/home/sam/.local/bin"
+        - "/home/sam/.local/bin"
+        - "/home/sam/cmake-linux-x86/bin"
+        - "/home/sam/Android/Sdk/emulator"
+        - "/home/sam/Android/Sdk/platform-tools"
+        - "/home/sam/Android/Sdk/cmdline-tools/latest/bin"
+        - "/home/sam/.local/bin"
+        - "/home/sam/cmake-linux-x86/bin"
+        - "/home/sam/Android/Sdk/emulator"
+        - "/home/sam/Android/Sdk/platform-tools"
+        - "/home/sam/Android/Sdk/cmdline-tools/latest/bin"
+        - "/home/sam/.local/bin"
+      CMAKE_INSTALL_PREFIX: "/usr/local"
+      CMAKE_SYSTEM_PREFIX_PATH:
+        - "/usr/local"
+        - "/usr"
+        - "/"
+        - "/home/sam/cmake-linux-x86"
+        - "/usr/local"
+        - "/usr/X11R6"
+        - "/usr/pkg"
+        - "/opt"
+  -
+    kind: "find_package-v1"
+    backtrace:
+      - "CMakeLists.txt:10 (find_package)"
+    name: "mgclient"
+    configs:
+      -
+        filename: "mgclient.cps"
+        kind: "cps"
+      -
+        filename: "mgclientConfig.cmake"
+        kind: "cmake"
+      -
+        filename: "mgclient-config.cmake"
+        kind: "cmake"
+    version_request:
+      exact: false
+    settings:
+      required: "required_explicit"
+      quiet: false
+      global: false
+      policy_scope: true
+      bypass_provider: false
+      names:
+        - "mgclient"
+      path_suffixes:
+        - ""
+      paths:
+        CMAKE_FIND_USE_CMAKE_PATH: true
+        CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+        CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+        CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+        CMAKE_FIND_USE_INSTALL_PREFIX: true
+        CMAKE_FIND_USE_PACKAGE_ROOT_PATH: true
+        CMAKE_FIND_USE_CMAKE_PACKAGE_REGISTRY: true
+        CMAKE_FIND_USE_SYSTEM_PACKAGE_REGISTRY: true
+        CMAKE_FIND_ROOT_PATH_MODE: "BOTH"
+    candidates:
+      -
+        path: "/home/sam/C_projects/code_graph/build-conan/CMakeFiles/pkgRedirects/mgclientConfig.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/home/sam/C_projects/code_graph/build-conan/CMakeFiles/pkgRedirects/mgclient-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/home/sam/C_projects/code_graph/build-conan/CMakeFiles/pkgRedirects/lib/x86_64-linux-gnu/cps/mgclient.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "/home/sam/C_projects/code_graph/build-conan/CMakeFiles/pkgRedirects/lib/cps/mgclient.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "/home/sam/C_projects/code_graph/build-conan/CMakeFiles/pkgRedirects/share/cps/mgclient.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "/home/sam/C_projects/code_graph/build-conan/mgclientConfig.cmake"
+        mode: "config"
+        reason: "no_exist"
+    found:
+      path: "/home/sam/C_projects/code_graph/build-conan/mgclient-config.cmake"
+      mode: "config"
+      version: "1.5.0"
+    search_context:
+      CMAKE_PREFIX_PATH:
+        - "/home/sam/C_projects/code_graph/build-conan"
+        - "/home/sam/C_projects/code_graph/.conan2/p/opensbaa576ceaa566/p/lib/cmake"
+      ENV{PATH}:
+        - "/home/sam/.elan/bin"
+        - "/home/sam/flutter/bin"
+        - "/home/linuxbrew/.linuxbrew/opt/dotnet@9/bin"
+        - "/home/sam/.local/bin"
+        - "/home/sam/.codex/tmp/arg0/codex-arg0ac0Dqp"
+        - "/home/sam/.nvm/versions/node/v24.14.0/lib/node_modules/@openai/codex/node_modules/@openai/codex-linux-x64/vendor/x86_64-unknown-linux-musl/path"
+        - "/opt/cling_2020-11-05_ROOT-ubuntu2004/bin"
+        - "/home/sam/.bun/bin"
+        - "/home/sam/flutter/bin"
+        - "/usr/local/cuda/bin"
+        - "/home/sam/.openfang/bin"
+        - "/home/linuxbrew/.linuxbrew/bin"
+        - "/home/linuxbrew/.linuxbrew/sbin"
+        - "/opt/cling_2020-11-05_ROOT-ubuntu2004/bin"
+        - "/home/sam/.bun/bin"
+        - "/home/sam/miniconda3/bin"
+        - "/home/sam/miniconda3/condabin"
+        - "/home/sam/flutter/bin"
+        - "/usr/local/cuda/bin"
+        - "/home/sam/.openfang/bin"
+        - "/home/linuxbrew/.linuxbrew/bin"
+        - "/home/linuxbrew/.linuxbrew/sbin"
+        - "/home/sam/.nvm/versions/node/v24.14.0/bin"
+        - "/home/sam/.juliaup/bin"
+        - "/home/sam/.elan/bin"
+        - "/home/sam/flutter/bin"
+        - "/home/linuxbrew/.linuxbrew/opt/dotnet@9/bin"
+        - "/home/sam/.local/bin"
+        - "/usr/local/sbin"
+        - "/usr/local/bin"
+        - "/usr/sbin"
+        - "/usr/bin"
+        - "/sbin"
+        - "/bin"
+        - "/usr/games"
+        - "/usr/local/games"
+        - "/snap/bin"
+        - "/snap/bin"
+        - "/home/sam/.dotnet/tools"
+        - "/home/sam/.local/bin"
+        - "/home/sam/.local/bin"
+        - "/home/sam/cmake-linux-x86/bin"
+        - "/home/sam/Android/Sdk/emulator"
+        - "/home/sam/Android/Sdk/platform-tools"
+        - "/home/sam/Android/Sdk/cmdline-tools/latest/bin"
+        - "/home/sam/.local/bin"
+        - "/home/sam/cmake-linux-x86/bin"
+        - "/home/sam/Android/Sdk/emulator"
+        - "/home/sam/Android/Sdk/platform-tools"
+        - "/home/sam/Android/Sdk/cmdline-tools/latest/bin"
+        - "/home/sam/.local/bin"
+      CMAKE_INSTALL_PREFIX: "/usr/local"
+      CMAKE_SYSTEM_PREFIX_PATH:
+        - "/usr/local"
+        - "/usr"
+        - "/"
+        - "/home/sam/cmake-linux-x86"
+        - "/usr/local"
+        - "/usr/X11R6"
+        - "/usr/pkg"
+        - "/opt"
+  -
+    kind: "find_package-v1"
+    backtrace:
+      - "CMakeLists.txt:11 (find_package)"
+    name: "nlohmann_json"
+    configs:
+      -
+        filename: "nlohmann_json.cps"
+        kind: "cps"
+      -
+        filename: "nlohmann_jsonConfig.cmake"
+        kind: "cmake"
+      -
+        filename: "nlohmann_json-config.cmake"
+        kind: "cmake"
+    version_request:
+      exact: false
+    settings:
+      required: "required_explicit"
+      quiet: false
+      global: false
+      policy_scope: true
+      bypass_provider: false
+      names:
+        - "nlohmann_json"
+      path_suffixes:
+        - ""
+      paths:
+        CMAKE_FIND_USE_CMAKE_PATH: true
+        CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+        CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+        CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+        CMAKE_FIND_USE_INSTALL_PREFIX: true
+        CMAKE_FIND_USE_PACKAGE_ROOT_PATH: true
+        CMAKE_FIND_USE_CMAKE_PACKAGE_REGISTRY: true
+        CMAKE_FIND_USE_SYSTEM_PACKAGE_REGISTRY: true
+        CMAKE_FIND_ROOT_PATH_MODE: "BOTH"
+    candidates:
+      -
+        path: "/home/sam/C_projects/code_graph/build-conan/CMakeFiles/pkgRedirects/nlohmann_jsonConfig.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/home/sam/C_projects/code_graph/build-conan/CMakeFiles/pkgRedirects/nlohmann_json-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/home/sam/C_projects/code_graph/build-conan/CMakeFiles/pkgRedirects/lib/x86_64-linux-gnu/cps/nlohmann_json.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "/home/sam/C_projects/code_graph/build-conan/CMakeFiles/pkgRedirects/lib/cps/nlohmann_json.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "/home/sam/C_projects/code_graph/build-conan/CMakeFiles/pkgRedirects/share/cps/nlohmann_json.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "/home/sam/C_projects/code_graph/build-conan/nlohmann_jsonConfig.cmake"
+        mode: "config"
+        reason: "no_exist"
+    found:
+      path: "/home/sam/C_projects/code_graph/build-conan/nlohmann_json-config.cmake"
+      mode: "config"
+      version: "3.12.0"
+    search_context:
+      CMAKE_PREFIX_PATH:
+        - "/home/sam/C_projects/code_graph/build-conan"
+        - "/home/sam/C_projects/code_graph/.conan2/p/opensbaa576ceaa566/p/lib/cmake"
+      ENV{PATH}:
+        - "/home/sam/.elan/bin"
+        - "/home/sam/flutter/bin"
+        - "/home/linuxbrew/.linuxbrew/opt/dotnet@9/bin"
+        - "/home/sam/.local/bin"
+        - "/home/sam/.codex/tmp/arg0/codex-arg0ac0Dqp"
+        - "/home/sam/.nvm/versions/node/v24.14.0/lib/node_modules/@openai/codex/node_modules/@openai/codex-linux-x64/vendor/x86_64-unknown-linux-musl/path"
+        - "/opt/cling_2020-11-05_ROOT-ubuntu2004/bin"
+        - "/home/sam/.bun/bin"
+        - "/home/sam/flutter/bin"
+        - "/usr/local/cuda/bin"
+        - "/home/sam/.openfang/bin"
+        - "/home/linuxbrew/.linuxbrew/bin"
+        - "/home/linuxbrew/.linuxbrew/sbin"
+        - "/opt/cling_2020-11-05_ROOT-ubuntu2004/bin"
+        - "/home/sam/.bun/bin"
+        - "/home/sam/miniconda3/bin"
+        - "/home/sam/miniconda3/condabin"
+        - "/home/sam/flutter/bin"
+        - "/usr/local/cuda/bin"
+        - "/home/sam/.openfang/bin"
+        - "/home/linuxbrew/.linuxbrew/bin"
+        - "/home/linuxbrew/.linuxbrew/sbin"
+        - "/home/sam/.nvm/versions/node/v24.14.0/bin"
+        - "/home/sam/.juliaup/bin"
+        - "/home/sam/.elan/bin"
+        - "/home/sam/flutter/bin"
+        - "/home/linuxbrew/.linuxbrew/opt/dotnet@9/bin"
+        - "/home/sam/.local/bin"
+        - "/usr/local/sbin"
+        - "/usr/local/bin"
+        - "/usr/sbin"
+        - "/usr/bin"
+        - "/sbin"
+        - "/bin"
+        - "/usr/games"
+        - "/usr/local/games"
+        - "/snap/bin"
+        - "/snap/bin"
+        - "/home/sam/.dotnet/tools"
+        - "/home/sam/.local/bin"
+        - "/home/sam/.local/bin"
+        - "/home/sam/cmake-linux-x86/bin"
+        - "/home/sam/Android/Sdk/emulator"
+        - "/home/sam/Android/Sdk/platform-tools"
+        - "/home/sam/Android/Sdk/cmdline-tools/latest/bin"
+        - "/home/sam/.local/bin"
+        - "/home/sam/cmake-linux-x86/bin"
+        - "/home/sam/Android/Sdk/emulator"
+        - "/home/sam/Android/Sdk/platform-tools"
+        - "/home/sam/Android/Sdk/cmdline-tools/latest/bin"
+        - "/home/sam/.local/bin"
+      CMAKE_INSTALL_PREFIX: "/usr/local"
+      CMAKE_SYSTEM_PREFIX_PATH:
+        - "/usr/local"
+        - "/usr"
+        - "/"
+        - "/home/sam/cmake-linux-x86"
+        - "/usr/local"
+        - "/usr/X11R6"
+        - "/usr/pkg"
+        - "/opt"
+...

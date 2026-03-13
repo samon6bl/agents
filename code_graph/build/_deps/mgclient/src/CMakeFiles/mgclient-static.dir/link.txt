@@ -1,0 +1,2 @@
+/usr/bin/ar qc libmgclient.a "CMakeFiles/mgclient-static.dir/mgallocator.c.o" "CMakeFiles/mgclient-static.dir/mgclient.c.o" "CMakeFiles/mgclient-static.dir/mgmessage.c.o" "CMakeFiles/mgclient-static.dir/mgsession.c.o" "CMakeFiles/mgclient-static.dir/mgsession-decoder.c.o" "CMakeFiles/mgclient-static.dir/mgsession-encoder.c.o" "CMakeFiles/mgclient-static.dir/mgtransport.c.o" "CMakeFiles/mgclient-static.dir/mgvalue.c.o" "CMakeFiles/mgclient-static.dir/linux/mgsocket.c.o"
+/usr/bin/ranlib libmgclient.a

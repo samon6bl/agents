@@ -1,0 +1,4 @@
+1770992977
+conandata.yml: 04a9c16d82d2b39a41fd84a9c541bbab
+conanfile.py: 11bf9109985c6bbe7d7e1edf3bfa29e1
+export_source/patches/1.5.0-0001-static-shared.build.patch: ca17dbb32e4881b85e1a0574cd21405f

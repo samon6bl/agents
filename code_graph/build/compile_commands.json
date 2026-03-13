@@ -1,0 +1,110 @@
+[
+{
+  "directory": "/home/sam/C_projects/code_graph/build/_deps/mgclient/src",
+  "command": "/usr/bin/cc -DMGCLIENT_ON_LINUX -DMGCLIENT_STATIC_DEFINE -DMGCLIENT_VERSION=\\\"1.5.0\\\" -I/tmp/mgclient-src/src -I/tmp/mgclient-src/include -I/home/sam/C_projects/code_graph/build/_deps/mgclient/src -O3 -DNDEBUG -std=gnu11 -Wall -Wextra -Wpedantic -o CMakeFiles/mgclient-static.dir/mgallocator.c.o -c /tmp/mgclient-src/src/mgallocator.c",
+  "file": "/tmp/mgclient-src/src/mgallocator.c",
+  "output": "_deps/mgclient/src/CMakeFiles/mgclient-static.dir/mgallocator.c.o"
+},
+{
+  "directory": "/home/sam/C_projects/code_graph/build/_deps/mgclient/src",
+  "command": "/usr/bin/cc -DMGCLIENT_ON_LINUX -DMGCLIENT_STATIC_DEFINE -DMGCLIENT_VERSION=\\\"1.5.0\\\" -I/tmp/mgclient-src/src -I/tmp/mgclient-src/include -I/home/sam/C_projects/code_graph/build/_deps/mgclient/src -O3 -DNDEBUG -std=gnu11 -Wall -Wextra -Wpedantic -o CMakeFiles/mgclient-static.dir/mgclient.c.o -c /tmp/mgclient-src/src/mgclient.c",
+  "file": "/tmp/mgclient-src/src/mgclient.c",
+  "output": "_deps/mgclient/src/CMakeFiles/mgclient-static.dir/mgclient.c.o"
+},
+{
+  "directory": "/home/sam/C_projects/code_graph/build/_deps/mgclient/src",
+  "command": "/usr/bin/cc -DMGCLIENT_ON_LINUX -DMGCLIENT_STATIC_DEFINE -DMGCLIENT_VERSION=\\\"1.5.0\\\" -I/tmp/mgclient-src/src -I/tmp/mgclient-src/include -I/home/sam/C_projects/code_graph/build/_deps/mgclient/src -O3 -DNDEBUG -std=gnu11 -Wall -Wextra -Wpedantic -o CMakeFiles/mgclient-static.dir/mgmessage.c.o -c /tmp/mgclient-src/src/mgmessage.c",
+  "file": "/tmp/mgclient-src/src/mgmessage.c",
+  "output": "_deps/mgclient/src/CMakeFiles/mgclient-static.dir/mgmessage.c.o"
+},
+{
+  "directory": "/home/sam/C_projects/code_graph/build/_deps/mgclient/src",
+  "command": "/usr/bin/cc -DMGCLIENT_ON_LINUX -DMGCLIENT_STATIC_DEFINE -DMGCLIENT_VERSION=\\\"1.5.0\\\" -I/tmp/mgclient-src/src -I/tmp/mgclient-src/include -I/home/sam/C_projects/code_graph/build/_deps/mgclient/src -O3 -DNDEBUG -std=gnu11 -Wall -Wextra -Wpedantic -o CMakeFiles/mgclient-static.dir/mgsession.c.o -c /tmp/mgclient-src/src/mgsession.c",
+  "file": "/tmp/mgclient-src/src/mgsession.c",
+  "output": "_deps/mgclient/src/CMakeFiles/mgclient-static.dir/mgsession.c.o"
+},
+{
+  "directory": "/home/sam/C_projects/code_graph/build/_deps/mgclient/src",
+  "command": "/usr/bin/cc -DMGCLIENT_ON_LINUX -DMGCLIENT_STATIC_DEFINE -DMGCLIENT_VERSION=\\\"1.5.0\\\" -I/tmp/mgclient-src/src -I/tmp/mgclient-src/include -I/home/sam/C_projects/code_graph/build/_deps/mgclient/src -O3 -DNDEBUG -std=gnu11 -Wall -Wextra -Wpedantic -o CMakeFiles/mgclient-static.dir/mgsession-decoder.c.o -c /tmp/mgclient-src/src/mgsession-decoder.c",
+  "file": "/tmp/mgclient-src/src/mgsession-decoder.c",
+  "output": "_deps/mgclient/src/CMakeFiles/mgclient-static.dir/mgsession-decoder.c.o"
+},
+{
+  "directory": "/home/sam/C_projects/code_graph/build/_deps/mgclient/src",
+  "command": "/usr/bin/cc -DMGCLIENT_ON_LINUX -DMGCLIENT_STATIC_DEFINE -DMGCLIENT_VERSION=\\\"1.5.0\\\" -I/tmp/mgclient-src/src -I/tmp/mgclient-src/include -I/home/sam/C_projects/code_graph/build/_deps/mgclient/src -O3 -DNDEBUG -std=gnu11 -Wall -Wextra -Wpedantic -o CMakeFiles/mgclient-static.dir/mgsession-encoder.c.o -c /tmp/mgclient-src/src/mgsession-encoder.c",
+  "file": "/tmp/mgclient-src/src/mgsession-encoder.c",
+  "output": "_deps/mgclient/src/CMakeFiles/mgclient-static.dir/mgsession-encoder.c.o"
+},
+{
+  "directory": "/home/sam/C_projects/code_graph/build/_deps/mgclient/src",
+  "command": "/usr/bin/cc -DMGCLIENT_ON_LINUX -DMGCLIENT_STATIC_DEFINE -DMGCLIENT_VERSION=\\\"1.5.0\\\" -I/tmp/mgclient-src/src -I/tmp/mgclient-src/include -I/home/sam/C_projects/code_graph/build/_deps/mgclient/src -O3 -DNDEBUG -std=gnu11 -Wall -Wextra -Wpedantic -o CMakeFiles/mgclient-static.dir/mgtransport.c.o -c /tmp/mgclient-src/src/mgtransport.c",
+  "file": "/tmp/mgclient-src/src/mgtransport.c",
+  "output": "_deps/mgclient/src/CMakeFiles/mgclient-static.dir/mgtransport.c.o"
+},
+{
+  "directory": "/home/sam/C_projects/code_graph/build/_deps/mgclient/src",
+  "command": "/usr/bin/cc -DMGCLIENT_ON_LINUX -DMGCLIENT_STATIC_DEFINE -DMGCLIENT_VERSION=\\\"1.5.0\\\" -I/tmp/mgclient-src/src -I/tmp/mgclient-src/include -I/home/sam/C_projects/code_graph/build/_deps/mgclient/src -O3 -DNDEBUG -std=gnu11 -Wall -Wextra -Wpedantic -o CMakeFiles/mgclient-static.dir/mgvalue.c.o -c /tmp/mgclient-src/src/mgvalue.c",
+  "file": "/tmp/mgclient-src/src/mgvalue.c",
+  "output": "_deps/mgclient/src/CMakeFiles/mgclient-static.dir/mgvalue.c.o"
+},
+{
+  "directory": "/home/sam/C_projects/code_graph/build/_deps/mgclient/src",
+  "command": "/usr/bin/cc -DMGCLIENT_ON_LINUX -DMGCLIENT_STATIC_DEFINE -DMGCLIENT_VERSION=\\\"1.5.0\\\" -I/tmp/mgclient-src/src -I/tmp/mgclient-src/include -I/home/sam/C_projects/code_graph/build/_deps/mgclient/src -O3 -DNDEBUG -std=gnu11 -Wall -Wextra -Wpedantic -o CMakeFiles/mgclient-static.dir/linux/mgsocket.c.o -c /tmp/mgclient-src/src/linux/mgsocket.c",
+  "file": "/tmp/mgclient-src/src/linux/mgsocket.c",
+  "output": "_deps/mgclient/src/CMakeFiles/mgclient-static.dir/linux/mgsocket.c.o"
+},
+{
+  "directory": "/home/sam/C_projects/code_graph/build/_deps/mgclient/src",
+  "command": "/usr/bin/cc -DMGCLIENT_ON_LINUX -DMGCLIENT_VERSION=\\\"1.5.0\\\" -Dmgclient_shared_EXPORTS -I/tmp/mgclient-src/src -I/tmp/mgclient-src/include -I/home/sam/C_projects/code_graph/build/_deps/mgclient/src -O3 -DNDEBUG -std=gnu11 -fPIC -fvisibility=hidden -Wall -Wextra -Wpedantic -o CMakeFiles/mgclient-shared.dir/mgallocator.c.o -c /tmp/mgclient-src/src/mgallocator.c",
+  "file": "/tmp/mgclient-src/src/mgallocator.c",
+  "output": "_deps/mgclient/src/CMakeFiles/mgclient-shared.dir/mgallocator.c.o"
+},
+{
+  "directory": "/home/sam/C_projects/code_graph/build/_deps/mgclient/src",
+  "command": "/usr/bin/cc -DMGCLIENT_ON_LINUX -DMGCLIENT_VERSION=\\\"1.5.0\\\" -Dmgclient_shared_EXPORTS -I/tmp/mgclient-src/src -I/tmp/mgclient-src/include -I/home/sam/C_projects/code_graph/build/_deps/mgclient/src -O3 -DNDEBUG -std=gnu11 -fPIC -fvisibility=hidden -Wall -Wextra -Wpedantic -o CMakeFiles/mgclient-shared.dir/mgclient.c.o -c /tmp/mgclient-src/src/mgclient.c",
+  "file": "/tmp/mgclient-src/src/mgclient.c",
+  "output": "_deps/mgclient/src/CMakeFiles/mgclient-shared.dir/mgclient.c.o"
+},
+{
+  "directory": "/home/sam/C_projects/code_graph/build/_deps/mgclient/src",
+  "command": "/usr/bin/cc -DMGCLIENT_ON_LINUX -DMGCLIENT_VERSION=\\\"1.5.0\\\" -Dmgclient_shared_EXPORTS -I/tmp/mgclient-src/src -I/tmp/mgclient-src/include -I/home/sam/C_projects/code_graph/build/_deps/mgclient/src -O3 -DNDEBUG -std=gnu11 -fPIC -fvisibility=hidden -Wall -Wextra -Wpedantic -o CMakeFiles/mgclient-shared.dir/mgmessage.c.o -c /tmp/mgclient-src/src/mgmessage.c",
+  "file": "/tmp/mgclient-src/src/mgmessage.c",
+  "output": "_deps/mgclient/src/CMakeFiles/mgclient-shared.dir/mgmessage.c.o"
+},
+{
+  "directory": "/home/sam/C_projects/code_graph/build/_deps/mgclient/src",
+  "command": "/usr/bin/cc -DMGCLIENT_ON_LINUX -DMGCLIENT_VERSION=\\\"1.5.0\\\" -Dmgclient_shared_EXPORTS -I/tmp/mgclient-src/src -I/tmp/mgclient-src/include -I/home/sam/C_projects/code_graph/build/_deps/mgclient/src -O3 -DNDEBUG -std=gnu11 -fPIC -fvisibility=hidden -Wall -Wextra -Wpedantic -o CMakeFiles/mgclient-shared.dir/mgsession.c.o -c /tmp/mgclient-src/src/mgsession.c",
+  "file": "/tmp/mgclient-src/src/mgsession.c",
+  "output": "_deps/mgclient/src/CMakeFiles/mgclient-shared.dir/mgsession.c.o"
+},
+{
+  "directory": "/home/sam/C_projects/code_graph/build/_deps/mgclient/src",
+  "command": "/usr/bin/cc -DMGCLIENT_ON_LINUX -DMGCLIENT_VERSION=\\\"1.5.0\\\" -Dmgclient_shared_EXPORTS -I/tmp/mgclient-src/src -I/tmp/mgclient-src/include -I/home/sam/C_projects/code_graph/build/_deps/mgclient/src -O3 -DNDEBUG -std=gnu11 -fPIC -fvisibility=hidden -Wall -Wextra -Wpedantic -o CMakeFiles/mgclient-shared.dir/mgsession-decoder.c.o -c /tmp/mgclient-src/src/mgsession-decoder.c",
+  "file": "/tmp/mgclient-src/src/mgsession-decoder.c",
+  "output": "_deps/mgclient/src/CMakeFiles/mgclient-shared.dir/mgsession-decoder.c.o"
+},
+{
+  "directory": "/home/sam/C_projects/code_graph/build/_deps/mgclient/src",
+  "command": "/usr/bin/cc -DMGCLIENT_ON_LINUX -DMGCLIENT_VERSION=\\\"1.5.0\\\" -Dmgclient_shared_EXPORTS -I/tmp/mgclient-src/src -I/tmp/mgclient-src/include -I/home/sam/C_projects/code_graph/build/_deps/mgclient/src -O3 -DNDEBUG -std=gnu11 -fPIC -fvisibility=hidden -Wall -Wextra -Wpedantic -o CMakeFiles/mgclient-shared.dir/mgsession-encoder.c.o -c /tmp/mgclient-src/src/mgsession-encoder.c",
+  "file": "/tmp/mgclient-src/src/mgsession-encoder.c",
+  "output": "_deps/mgclient/src/CMakeFiles/mgclient-shared.dir/mgsession-encoder.c.o"
+},
+{
+  "directory": "/home/sam/C_projects/code_graph/build/_deps/mgclient/src",
+  "command": "/usr/bin/cc -DMGCLIENT_ON_LINUX -DMGCLIENT_VERSION=\\\"1.5.0\\\" -Dmgclient_shared_EXPORTS -I/tmp/mgclient-src/src -I/tmp/mgclient-src/include -I/home/sam/C_projects/code_graph/build/_deps/mgclient/src -O3 -DNDEBUG -std=gnu11 -fPIC -fvisibility=hidden -Wall -Wextra -Wpedantic -o CMakeFiles/mgclient-shared.dir/mgtransport.c.o -c /tmp/mgclient-src/src/mgtransport.c",
+  "file": "/tmp/mgclient-src/src/mgtransport.c",
+  "output": "_deps/mgclient/src/CMakeFiles/mgclient-shared.dir/mgtransport.c.o"
+},
+{
+  "directory": "/home/sam/C_projects/code_graph/build/_deps/mgclient/src",
+  "command": "/usr/bin/cc -DMGCLIENT_ON_LINUX -DMGCLIENT_VERSION=\\\"1.5.0\\\" -Dmgclient_shared_EXPORTS -I/tmp/mgclient-src/src -I/tmp/mgclient-src/include -I/home/sam/C_projects/code_graph/build/_deps/mgclient/src -O3 -DNDEBUG -std=gnu11 -fPIC -fvisibility=hidden -Wall -Wextra -Wpedantic -o CMakeFiles/mgclient-shared.dir/mgvalue.c.o -c /tmp/mgclient-src/src/mgvalue.c",
+  "file": "/tmp/mgclient-src/src/mgvalue.c",
+  "output": "_deps/mgclient/src/CMakeFiles/mgclient-shared.dir/mgvalue.c.o"
+},
+{
+  "directory": "/home/sam/C_projects/code_graph/build/_deps/mgclient/src",
+  "command": "/usr/bin/cc -DMGCLIENT_ON_LINUX -DMGCLIENT_VERSION=\\\"1.5.0\\\" -Dmgclient_shared_EXPORTS -I/tmp/mgclient-src/src -I/tmp/mgclient-src/include -I/home/sam/C_projects/code_graph/build/_deps/mgclient/src -O3 -DNDEBUG -std=gnu11 -fPIC -fvisibility=hidden -Wall -Wextra -Wpedantic -o CMakeFiles/mgclient-shared.dir/linux/mgsocket.c.o -c /tmp/mgclient-src/src/linux/mgsocket.c",
+  "file": "/tmp/mgclient-src/src/linux/mgsocket.c",
+  "output": "_deps/mgclient/src/CMakeFiles/mgclient-shared.dir/linux/mgsocket.c.o"
+}
+]

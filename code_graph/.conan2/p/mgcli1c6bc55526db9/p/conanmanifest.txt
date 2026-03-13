@@ -1,0 +1,8 @@
+1770993094
+conaninfo.txt: 825953640e0cced434ee1b1281d93863
+include/mgclient-export.h: 3cf199d914de51797300ebe80c67a3cd
+include/mgclient-value.hpp: 6ea76a4fee107ae5de1729c110ef3193
+include/mgclient.h: b12fde9ac117d63a4d9717ff22a62498
+include/mgclient.hpp: 563ceb0f09c162f325b828545091a502
+lib/libmgclient.a: 814d2e347c11563c25b16a01c6d8dc1e
+licenses/LICENSE: 2ee41112a44fe7014dce33e26468ba93

@@ -1,0 +1,7 @@
+{
+	"InstallScripts" : 
+	[
+		"/home/sam/C_projects/code_graph/build-conan/cmake_install.cmake"
+	],
+	"Parallel" : false
+}
